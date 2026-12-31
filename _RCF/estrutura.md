@@ -28,6 +28,6 @@ A raiz Git contém administração, documentos e uma seleção de dados. O desti
 
 **E06.** A operação DEVE interromper escritores concorrentes, confirmar que as fontes continuam iguais, preparar saídas sem sobrescrever originais, validar conteúdo e referências e só então efetivar a troca. Falha DEVE restaurar arquivos e referências do lote, reter evidência de recuperação incompleta e impedir sucesso parcial. A segunda aplicação sobre as mesmas entradas DEVE produzir zero mudanças. [PENDENTE-CODIGO]
 
-**E07.** Identidade binária NÃO DEVE autorizar supressão de caminhos exigidos por sistemas, clones, discos, versões, coleções ou consumidores diferentes. Exclusão exige autorização específica, equivalência comprovada, sobrevivente funcional e zero dependência não resolvida. Ausência em um XML ou arquivo de hash isolado NÃO DEVE bastar. [PENDENTE-CODIGO]
+**E07.** Identidade binária NÃO DEVE autorizar supressão de caminhos exigidos por sistemas, clones, discos, versões, coleções ou consumidores diferentes. Exclusão exige autorização específica, equivalência comprovada, sobrevivente funcional e zero dependência não resolvida. Ausência em um XML ou arquivo de hash isolado NÃO DEVE bastar. [1e8e6f8]
 
 **E08.** O controle de versão DEVE comparar índice, alterações locais e ignorados antes e depois, selecionar caminhos explícitos e revisar o conteúdo preparado. Mudança preexistente fora do lote DEVE permanecer intacta. Inclusão de ativos exige finalidade e permissão de distribuição confirmadas. A licença do repositório não comprova esses direitos. [PENDENTE-CODIGO]

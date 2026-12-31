@@ -5,22 +5,22 @@ A descrição do fluxo identifica o código observado. Os requisitos numerados d
 
 ## Português e índice BR
 
-[bindBRs.ps1](../roms/bindBRs.ps1) usa PowerShell, sem parâmetros, a partir do local do script. Percorre arquivos por extensão, inclui nomes de controles `.sha256`, ignora diretórios de mídia, temporários e itens de sistema selecionados. Procura tokens como `BR`, `pt-br`, `Brazil`, `Brasil` e `Portuguese`. Limpa o título até o primeiro `[`, `(` ou ponto, agrupa pelo caminho, ordena, elimina repetições e substitui [brs.json](../roms/brs.json) por arquivo temporário UTF-8. Erros individuais permitem resultado parcial.
+[bindBRs.ps1](../roms/bindBRs.ps1) parte do local do script e seleciona sistemas com catálogo. Ignora controles avulsos, temporários, mídias e binários internos de Windows. Mantém pontos e acentos do título. A leitura aceita valores escalares legados. A escrita usa listas e recusa uma leitura que perderia títulos anteriores.
 
-**F01.** O índice DEVE representar diretórios como objetos e `arquivos` como lista de nomes únicos, inclusive para um só valor. O leitor DEVE aceitar a string unitária legada como lista de um elemento. Resolver sistema pelo primeiro segmento, conservar subpastas e distinguir homônimos. Uma varredura parcial NÃO DEVE substituir silenciosamente um índice completo. [PENDENTE-CODIGO]
+**F01.** O índice DEVE representar diretórios como objetos e `arquivos` como lista de nomes únicos, inclusive para um só valor. O leitor DEVE aceitar a string unitária legada como lista de um elemento. Resolver sistema pelo primeiro segmento, conservar subpastas e distinguir homônimos. Uma varredura parcial NÃO DEVE substituir silenciosamente um índice completo. [1e8e6f8]
 
 **F02.** O marcador DEVE ser tratado como indício nominal. Preservar `PT` e outras variantes explícitas, exigir confirmação de tradução quando houver ambiguidade e rejeitar inferência por substring ou título truncado em conflito. Uma execução de teste DEVE cobrir título com ponto, acento, duas subpastas homônimas, controle sem jogo e índice antigo com valor escalar. [PENDENTE-CODIGO]
 
 ## Normalização
 
-[NormalizaNomesROMs.ps1](../roms/NormalizaNomesROMs.ps1) usa `pwsh`, mutex global, diretório corrente como raiz de sistemas e índice BR junto ao script. Carrega árvores de integridade e catálogos filhos, enumera candidatos recursivamente, associa XML, calcula nomes, processa mídia, agrupa hashes, trata duplicatas e sincroniza controles e arquivos pendentes. A função de tradução externa existe sem chamada no fluxo principal.
+[NormalizaNomesROMs.ps1](../roms/NormalizaNomesROMs.ps1) separa cartuchos de mídia. A [manutenção](../MANUTENCAO.md) usa [acervo.py](../scripts/acervo.py) para datas, metadados e referências. [entrada.py](../scripts/entrada.py) compara conteúdo antes da importação. O histórico do fluxo anterior está no [diagnóstico](../.ia.rules/state/requests/FT-001/diagnostico.md).
 
 | Invocação observada | Efeito relevante |
 | --- | --- |
-| `-VerifyOnly` | Seleciona ramos de análise, inclusive se combinado com `-Fix`. Não comprova ausência de efeitos em qualquer ambiente |
-| Sem opções | Há caminhos de renomeação, deduplicação com remoção, atualização de XML e gravação de integridade |
-| `-Fix` | Acrescenta reparos, manutenção física de mídia e limpeza de órfãos |
-| `-WhatIf` | A declaração de suporte não garante proteção de todas as operações de arquivo |
+| `-VerifyOnly` | Simula também em combinação com `-Fix` |
+| Sem opções | Analisa sem gravar nomes, controles ou XML |
+| `-Fix` | Com sistemas explícitos, troca nomes de cartuchos elegíveis e sincroniza controles. Com `-Midias`, aplica somente o fluxo Python, sem recolhimento |
+| `-WhatIf` | Seleciona a simulação |
 
 **F03.** A execução DEVE delimitar raiz e sistemas por seleção positiva, excluir árvores de ferramentas, dependências e arquivos internos de jogos e respeitar as exceções por sistema. Com `-VerifyOnly`, o estado anterior e posterior DEVE ser idêntico, inclusive controles, bytes, nomes e XML, sem tradução remota. Falha de enumeração, XML inválido ou erro individual DEVE impedir aprovação pelo código de saída isolado. [PENDENTE-CODIGO]
 

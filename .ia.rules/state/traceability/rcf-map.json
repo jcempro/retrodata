@@ -4,24 +4,16 @@
   "entries": [
     {
       "artifacts": [
-        "roms/NormalizaNomesROMs.ps1",
-        "roms/atari2600/gamelist.xml",
-        "roms/fbneo/gamelist.xml",
-        "roms/megadrive/gamelist.xml",
-        "roms/n64/gamelist.xml",
-        "roms/nes/gamelist.xml",
-        "roms/ps2/gamelist.xml",
-        "roms/psx/gamelist.xml",
-        "roms/snes/gamelist.xml",
-        "roms/windows/gamelist.xml"
+        "scripts/catalogo.py",
+        "tests/test_acervo.py"
       ],
-      "commit": "",
+      "commit": "95b6098c986f12979947422218e6a3da31e8e6f8",
       "ft": "FT-002",
       "id": "2eb1b6e2647b918d2d008655",
       "line": 8,
       "rcf": "_RCF/catalogos.md",
       "sentenceSha256": "86d7be52a7a245655f5c735ea9e05f5910ab97edae1959133386418ca0e736b5",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -48,24 +40,19 @@
     },
     {
       "artifacts": [
-        "roms/NormalizaNomesROMs.ps1",
-        "roms/atari2600/gamelist.xml",
-        "roms/fbneo/gamelist.xml",
-        "roms/megadrive/gamelist.xml",
-        "roms/n64/gamelist.xml",
-        "roms/nes/gamelist.xml",
-        "roms/ps2/gamelist.xml",
-        "roms/psx/gamelist.xml",
-        "roms/snes/gamelist.xml",
-        "roms/windows/gamelist.xml"
+        "config/fontes.json",
+        "scripts/acervo.py",
+        "scripts/catalogo.py",
+        "scripts/consultar_steam.py",
+        "tests/test_acervo.py"
       ],
-      "commit": "",
+      "commit": "95b6098c986f12979947422218e6a3da31e8e6f8",
       "ft": "FT-002",
       "id": "8b944c0ebe4f2fb904cdc253",
       "line": 12,
       "rcf": "_RCF/catalogos.md",
       "sentenceSha256": "b68ffe8c07860dd201cd95a952dc24a45f0dd8efce649a7e589c50f36d57c66f",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -92,24 +79,17 @@
     },
     {
       "artifacts": [
-        "roms/NormalizaNomesROMs.ps1",
-        "roms/atari2600/gamelist.xml",
-        "roms/fbneo/gamelist.xml",
-        "roms/megadrive/gamelist.xml",
-        "roms/n64/gamelist.xml",
-        "roms/nes/gamelist.xml",
-        "roms/ps2/gamelist.xml",
-        "roms/psx/gamelist.xml",
-        "roms/snes/gamelist.xml",
-        "roms/windows/gamelist.xml"
+        "scripts/acervo.py",
+        "scripts/midias.py",
+        "tests/test_acervo.py"
       ],
-      "commit": "",
+      "commit": "95b6098c986f12979947422218e6a3da31e8e6f8",
       "ft": "FT-002",
       "id": "4b9fb2e3ff6397abf06fe918",
       "line": 18,
       "rcf": "_RCF/catalogos.md",
       "sentenceSha256": "185f79f364425ad01a28bd49921ac21d952e045abc58baa60ce76895e6514004",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -295,16 +275,17 @@
     },
     {
       "artifacts": [
-        ".gitignore",
-        "roms/NormalizaNomesROMs.ps1"
+        "scripts/acervo.py",
+        "scripts/midias.py",
+        "tests/test_acervo.py"
       ],
-      "commit": "",
+      "commit": "95b6098c986f12979947422218e6a3da31e8e6f8",
       "ft": "FT-002",
       "id": "892bbf8354a4d75137bd0d27",
       "line": 31,
       "rcf": "_RCF/estrutura.md",
       "sentenceSha256": "8fe493b13372a7da60fad4cc68910f9936cae0eba446dacb6102ab5f932b7050",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -325,15 +306,16 @@
       "artifacts": [
         "roms/NormalizaNomesROMs.ps1",
         "roms/bindBRs.ps1",
-        "roms/brs.json"
+        "roms/brs.json",
+        "tests/test_powershell.py"
       ],
-      "commit": "",
+      "commit": "95b6098c986f12979947422218e6a3da31e8e6f8",
       "ft": "FT-002",
       "id": "5dee8fd0031e37b1cce72131",
       "line": 10,
       "rcf": "_RCF/ferramentas.md",
       "sentenceSha256": "8cc5d532a504504762f8abcad6cea2c893eaf4ce94888f1f7467397ca3fc67b5",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
