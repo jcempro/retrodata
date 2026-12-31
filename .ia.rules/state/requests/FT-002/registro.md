@@ -10,6 +10,7 @@
 | [LocalWorker](adendo-02.md) | 0998fe4c3c3b2b7d96dbe69a26c3e45bc567d2340e0bc29bc12fab8be5c0570a |
 | [Versão 44](adendo-03.md) | 71ee45a3c0db9a9865f7313dd3372cf60dca6479d46261f3542eb9346e4a04d6 |
 | [Plataformas do repositório](adendo-04.md) | 1dfd7e2ac4e72b54e2c8aeb482cf5fdc5e5309378042fe8d3585399bff3f2072 |
+| [Automação determinística](adendo-05.md) | 450da3720e65249dd12fd15b0ba96af7474e9192f0857a56dddc303e3efab0ab |
 
 Base de execução `7e0d018bce` em dev. A remoção de Atari já constava de origin/dev antes do pedido. Sem alteração dessa árvore. Sem recusas locais. Gate oficial de código confirmou a autorização antes do arquivamento da FT normativa. O volume exFAT exige captura documental sem link físico.
 
@@ -18,3 +19,5 @@ O detalhamento da política de unicidade aplica E04–E08, C02, C05–C09 e F03�
 1. Medir por conteúdo e diretório nos oito catálogos, confrontar com a versão 44 e distinguir extensões de mídia, dependências e cópias sem vínculo. Não executar jogos nem terceiros.
 2. Testar entradas e falhas em cópia, corrigir dados e scripts com reversão e preservar originais, revisões e associações. Não deduzir autorização para descarte.
 3. Conferir a segunda passagem, contratos, referências e delta. Publicar em dev. Registrar separadamente o que depende do aparelho.
+
+[Resultados, pendências e melhorias propostas](validacao.md) · [Uso dos scripts](../../../../MANUTENCAO.md)
