@@ -1,5 +1,10 @@
 ﻿#!/usr/bin/env pwsh
 # encoding: utf-8
+# JeanCarloEM · https://github.com/jcempro/retrodata · RCF.md
+# MPL-2.0 https://www.mozilla.org/MPL/2.0/ · Uso sob licença, sem garantia.
+# F03–F08 · O contrato vigente limita a RFC histórica comentada abaixo.
+# Sem opções ou com -WhatIf, apenas verifica. -Midias isola a manutenção
+# dos catálogos. -Fix exige cópia de segurança e não autoriza descarte.
 
 <#
 .SYNOPSIS
@@ -1441,7 +1446,9 @@
 # FIX-BUG: expõe switches aceitos por main via PSBoundParameters
 param(
   [switch]$VerifyOnly,
-  [switch]$Fix
+  [switch]$Fix,
+  [switch]$Midias,
+  [string[]]$Sistemas
 )
 
 # ================= CONFIG =================
@@ -1470,7 +1477,7 @@ $MediaSubtagSet = [System.Collections.Generic.HashSet[string]]::new([StringCompa
   'image', 'thumbnail', 'marquee', 'video', 'manual', 'fanart',
   'titleshot', 'titlescreen', 'miximage', 'screenshot', 'cover',
   'backcover', 'boxart', 'boxback', 'wheel', 'logo', 'bezel',
-  'cartridge', 'physicalmedia', 'map', 'music'
+  'cartridge', 'physicalmedia', 'map', 'music', 'mix', 'extra1'
 ) | ForEach-Object { [void]$MediaSubtagSet.Add($_) }
 
 $MediaExtensionSet = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
@@ -1711,20 +1718,7 @@ function Format-NomeCanonico {
 
   if (-not $n) { return $null }
 
-  # FIX-BUG: remove marcadores técnicos RFC 7
-  $n = [regex]::Replace(
-    $n,
-    '(?i)\s*[\[\(]?\b(beta|proto|prototype|sample|demo|build|rev(?:ision)?)\b[^)\]]*[\)\]]?',
-    ''
-  )
-
-  # FIX-BUG: remove versões técnicas RFC 7
-  $n = [regex]::Replace(
-    $n,
-    '(?i)\bT\d+(\.\d+)?\b',
-    ''
-  )
-
+  # Beta, Demo e T2 também podem fazer parte do título.
   # Remoções controladas (conservador)
   # FIX-BUG: normaliza separadores ":" antes da sanitização
   $n = [regex]::Replace(
@@ -1824,7 +1818,7 @@ function Extract-Extensions {
 
   if ($exts.Count -eq 0) { return $null }
 
-  $baseIndex = $parts.Count - $exts.Count - 1
+  $baseIndex = $i # inclui extensões repetidas já consumidas
   if ($baseIndex -lt 0) { return $null }
 
   $baseName = ($parts[0..$baseIndex] -join '.')
@@ -2018,7 +2012,7 @@ function Initialize-BrsIndex {
           $systemName = $null
 
           if ($PathStack.Count -gt 0) {
-            $systemName = $PathStack[-1].ToLowerInvariant()
+            $systemName = ($PathStack -join '/').ToLowerInvariant()
           }
 
           if (-not $systemName) {
@@ -2029,7 +2023,7 @@ function Initialize-BrsIndex {
             $script:BrsIndex[$systemName] = @{}
           }
 
-          foreach ($item in $prop.Value) {
+          foreach ($item in @($prop.Value)) {
 
             if (-not ($item -is [string])) {
               continue
@@ -2037,7 +2031,7 @@ function Initialize-BrsIndex {
 
             $normalized = $item
 
-            $normalized = $normalized -replace '[\[\(\.].*$', ''
+            $normalized = $normalized -replace '[\[\(].*$', ''
             $normalized = $normalized.Trim().ToLowerInvariant()
 
             if (-not $normalized) {
@@ -2094,7 +2088,7 @@ function Test-BrsTranslatedRom {
     return $false
   }
 
-  $systemName = $segments[0].ToLowerInvariant()
+  $systemName = ($segments[0..($segments.Count - 2)] -join '/').ToLowerInvariant()
 
   if (-not $script:BrsIndex.ContainsKey($systemName)) {
     return $false
@@ -2102,7 +2096,7 @@ function Test-BrsTranslatedRom {
 
   $lookup = $BaseName
 
-  $lookup = $lookup -replace '[\[\(\.].*$', ''
+  $lookup = $lookup -replace '[\[\(].*$', ''
   $lookup = $lookup.Trim().ToLowerInvariant()
 
   if (-not $lookup) {
@@ -2138,6 +2132,8 @@ $script:PipelineState = @{
   DuplicateIndex  = @{}
   PendingXmlSave  = @{}
   PendingJsonSave = @{}
+  PendingBrsSave  = @{}
+  BrsIndexes      = @{}
 }
 
 function Get-RelativePathSafe {
@@ -2505,7 +2501,7 @@ function Write-Sha256File {
   Write-AtomicTextFile `
     -Path $shaPath `
     -Content $content `
-    -Encoding ([System.Text.Encoding]::ASCII)
+    -Encoding ([System.Text.UTF8Encoding]::new($false))
 }
 
 function Test-IsSpecialJsonPath {
@@ -2869,23 +2865,12 @@ function Load-JsonTrees {
       continue
     }
 
-    # FIX-BUG: cria JSON Tree ausente RFC 2
-    Get-ChildItem `
-      -LiteralPath $root `
-      -Directory `
-      -ErrorAction SilentlyContinue | ForEach-Object {
-
-      $jsonTreePath = Join-Path $_.FullName "$($_.Name).sha256.json"
-
-      if (-not (Test-Path -LiteralPath $jsonTreePath)) {
-
-        $emptyTree = [pscustomobject]@{}
-
-        $script:PipelineState.JsonTrees[$jsonTreePath] = $emptyTree
-
-        if (-not $script:VerifyOnlyMode) {
-          $script:PipelineState.PendingJsonSave[$jsonTreePath] = $true
-        }
+    # O leitor e o gravador compartilham a forma adjacente. Legado
+    # interno exige reconciliação antes de tocar no mesmo jogo.
+    foreach ($pasta in Get-ChildItem -LiteralPath $root -Directory -ErrorAction Stop) {
+      $legado = Join-Path $pasta.FullName "$($pasta.Name).sha256.json"
+      if (Test-Path -LiteralPath $legado) {
+        Write-Warning "JSON legado preservado e excluído da gravação: $legado"
       }
     }
 
@@ -2957,10 +2942,13 @@ function Load-Gamelists {
       Red `
       -forceNewLine
 
-    return
+    throw
   }
 
   $romRoots | Where-Object {
+    if ($script:Selecao -and $_.Name -notin $script:Selecao) { return $false }
+    if ($_.Attributes -band [IO.FileAttributes]::ReparsePoint) { return $false }
+    if (Test-Path -LiteralPath (Join-Path $_.FullName '.git')) { return $false }
 
     # FIX-BUG: restringe gamelist.xml ao root ROM imediato
     $_.Parent `
@@ -2975,6 +2963,9 @@ function Load-Gamelists {
   } | ForEach-Object {
 
     $xmlPath = Join-Path $_.FullName "gamelist.xml"
+    if ((Get-Item -LiteralPath $xmlPath).Attributes -band [IO.FileAttributes]::ReparsePoint) {
+      throw "Link de catálogo recusado: $xmlPath"
+    }
 
     if (-not (Test-Path -LiteralPath $xmlPath)) {
       return
@@ -2994,7 +2985,7 @@ function Load-Gamelists {
         Red `
         -forceNewLine
 
-      continue
+      throw
     }
   }
 }
@@ -3069,6 +3060,7 @@ function Save-PendingXml {
         "❌ XML_SAVE_FAIL :: $(Format-ExceptionCause $_ 'SAVE_GAMELIST_XML' $xmlPath)" `
         Red `
         -forceNewLine
+      throw
     }
   }
 }
@@ -3093,11 +3085,22 @@ function Initialize-SharedFileIndex {
   $script:PipelineState.DuplicateIndex = @{}
   $script:PipelineState.HashCache = @{}
 
-  Get-ChildItem `
-    -Recurse `
-    -File `
-    -ErrorAction SilentlyContinue | ForEach-Object {
-
+  # Somente cartuchos catalogados. Arcade, discos, ferramentas, prefixos,
+  # arquivos de suporte e conteúdo interno de jogos têm dependências próprias.
+  $candidatos = foreach ($xmlPath in $script:PipelineState.XmlMap.Keys) {
+    $pasta = Split-Path $xmlPath -Parent
+    if ((Split-Path $pasta -Leaf) -notin @('nes','snes','megadrive','n64')) { continue }
+    $permitidos = [Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+    foreach ($node in $script:PipelineState.XmlMap[$xmlPath].SelectNodes('/gameList/game/path')) {
+      [void]$permitidos.Add($node.InnerText.Trim())
+    }
+    Get-ChildItem -LiteralPath $pasta -File -ErrorAction Stop | Where-Object {
+      $permitidos.Contains('./' + $_.Name) -and
+      -not ($_.Attributes -band [IO.FileAttributes]::ReparsePoint) -and
+      $_.LinkType -ne 'HardLink'
+    }
+  }
+  $candidatos | ForEach-Object {
     $extLower = (Get-PathExtensionSafe -PathValue $_.Name).ToLowerInvariant()
 
     if (
@@ -3138,6 +3141,8 @@ function Resolve-XmlCorrelation {
 
   foreach ($xmlPath in $script:PipelineState.XmlMap.Keys) {
 
+    $sistema = Split-Path (Split-Path $xmlPath -Parent) -Leaf
+    if ($sistema -notin @('nes','snes','megadrive','n64')) { continue }
     $xml = $script:PipelineState.XmlMap[$xmlPath]
 
     foreach ($game in @($xml.SelectNodes("//game"))) {
@@ -3170,20 +3175,9 @@ function Resolve-XmlCorrelation {
             Yellow `
             -forceNewLine
 
-          # FIX-BUG: remove referência XML redundante somente em modo corretivo
-          if (
-            $script:FixMode `
-              -and `
-              -not $script:VerifyOnlyMode
-          ) {
+          # A mesma rota não garante equivalência dos metadados.
+          throw "Ambiguidade no catálogo: $relative"
 
-            Remove-XmlNode ([pscustomobject]@{
-                XmlNode = $game
-                XmlPath = $xmlPath
-              })
-          }
-
-          continue
         }
 
         $entry.XmlNode = $game
@@ -3196,18 +3190,8 @@ function Resolve-XmlCorrelation {
           Yellow `
           -forceNewLine
 
-        # FIX-BUG: remove referência XML órfã somente em modo corretivo
-        if (
-          $script:FixMode `
-            -and `
-            -not $script:VerifyOnlyMode
-        ) {
-
-          Remove-XmlNode ([pscustomobject]@{
-              XmlNode = $game
-              XmlPath = $xmlPath
-            })
-        }
+        # Uma ausência não autoriza excluir a ficha do jogo.
+        if (-not $script:VerifyOnlyMode) { throw "Referência não resolvida: $relative" }
       }
     }
   }
@@ -3235,6 +3219,10 @@ function Get-CanonicalName {
         $xmlName.InnerText
     ) {
       $resolvedBase = $xmlName.InnerText.Trim()
+      # Um título exportado com ".NES" não acrescenta outra extensão à ROM.
+      foreach ($extensao in $parsed.Extensions) {
+        $resolvedBase = $resolvedBase -replace ('\.' + [regex]::Escape($extensao) + '$'), ''
+      }
     }
 
     if (
@@ -3246,25 +3234,29 @@ function Get-CanonicalName {
     }
   }
 
-  if (-not $id) {
-    $id = Get-IdSeguro $resolvedBase
+  # Uma edição ou marcador conflitante fica para revisão. O índice BR
+  # é apenas um indício nominal e não confirma a tradução de outra ROM.
+  $ids = @($id, (Get-IdSeguro $rawBase), (Get-IdSeguro $resolvedBase)) |
+    Where-Object { $_ } | Sort-Object -Unique
+  $idiomas = @((Get-IdiomaSeguro $resolvedBase), (Get-IdiomaSeguro $rawBase)) |
+    Where-Object { $_ } | Sort-Object -Unique
+  $ambiguo = @($ids).Count -gt 1 -or @($idiomas).Count -gt 1
+  foreach ($texto in @($rawBase, $resolvedBase)) {
+    $nomes = [regex]::Matches($texto, '\(([^)]*)\)')
+    $marcas = [regex]::Matches($texto, '\[([^\]]*)\]')
+    if ($nomes.Count -gt 1 -or $marcas.Count -gt 1 -or
+        ($nomes.Count -and $nomes[0].Groups[1].Value -notin $ValidIdiomas) -or
+        ($marcas.Count -and $marcas[0].Groups[1].Value -notmatch '^\d+$') -or
+        $texto -match '\b(rev(?:ision)?|disc|disk|cd|disco|version|build|v)\s*[\d.]+') {
+      $ambiguo = $true
+    }
   }
-
-  # FIX-BUG: extrai idioma ANTES da sanitização estrutural
-  # FIX-BUG: extrai idioma ANTES da sanitização estrutural
-  $idioma = Get-IdiomaSeguro $resolvedBase
-
-  # FIX-BUG: integração RFC 18 brs.json
-  if (
-    (-not $idioma) `
-      -and `
-    (Test-BrsTranslatedRom `
-        -Entry $Entry `
-        -BaseName $resolvedBase)
-  ) {
-    $idioma = '(BR)'
+  if ($ambiguo -or ($id -and $id -notmatch '^\[\d+\]$')) {
+    Write-Warning "REVISAR_VARIANTE $($Entry.Relative)"
+    return $null
   }
-
+  $id = $ids
+  $idioma = $idiomas
   if ($idioma) {
     $idioma = "(" + $idioma.Trim('()').ToUpperInvariant() + ")"
   }
@@ -3958,63 +3950,12 @@ function Invoke-GlobalDeduplication {
         continue
       }
 
-      $eventName = if ($VerifyOnly) {
-        'DEDUP_PENDING'
-      }
-      else {
-        'DEDUP'
-      }
-
-      Write-InlineLog `
-        "🗑️ $eventName :: $(Get-RelativePathSafe $entry.File.FullName)" `
-        Yellow `
-        -forceNewLine
-
-      if ($VerifyOnly) {
-        continue
-      }
-
-      $sha = "$($entry.File.FullName).sha256"
-
-      try {
-
-        if (Test-Path -LiteralPath $sha) {
-
-          # FIX-BUG: remove hash pareado antes do arquivo deduplicado
-          Remove-Item `
-            -LiteralPath $sha `
-            -Force `
-            -ErrorAction Stop
-        }
-
-        Remove-Item `
-          -LiteralPath $entry.File.FullName `
-          -Force `
-          -ErrorAction Stop
-
-        if (Test-Path -LiteralPath $entry.File.FullName -PathType Leaf) {
-          throw "OP=DEDUP_REMOVE PATH=[$($entry.File.FullName)] CAUSE=arquivo redundante permaneceu após remoção"
-        }
-
-        $entry.Removed = $true
-
-        $mapKey = Get-FullPathSafe -PathValue $entry.File.FullName
-
-        [void]$script:PipelineState.FileMap.Remove($mapKey)
-
-        Remove-XmlNode $entry
-        Remove-JsonTreeEntry $entry.File.FullName
-      }
-      catch {
-
-        Write-InlineLog `
-          "❌ DEDUP_FAIL :: $(Format-ExceptionCause $_ 'DEDUP_REMOVE' $entry.File.FullName)" `
-          Red `
-          -forceNewLine
-      }
+      # E07. SHA-256 igual não equivale a permissão de descarte.
+      Write-Warning "DEDUP_REVIEW $($entry.Relative) -> $($keep.Relative) SHA256=$hash"
     }
   }
 }
+
 function Update-XmlPath {
   param(
     [object]$Entry,
@@ -4046,13 +3987,13 @@ function Update-XmlPath {
       -and `
       $currentDir -ne '.'
   ) {
-    $newRelative = "./$currentDir/$NewName"
+    $newRelative = "./$currentDir/$NewName".Replace('\', '/')
   }
   else {
     $newRelative = "./$NewName"
   }
 
-  if ($oldRelative -ne $newRelative) {
+  if ($oldRelative -cne $newRelative) {
 
     # PROTECAO: VerifyOnly não altera estado XML RFC 0
     if ($script:VerifyOnlyMode) {
@@ -4671,431 +4612,16 @@ function Test-MediaOrphanRemovalCandidate {
   return ($normalized -match $copyPattern)
 }
 
+# Concilia todas as referências por sistema antes de qualquer troca.
+# O script de catálogo também é responsável por backup e reversão.
 function Invoke-MediaMaintenance {
-  param(
-    [switch]$Fix,
-    [switch]$VerifyOnly,
-    [switch]$RemoveOrphans
-  )
-
-  $canMutate = (
-    $Fix `
-      -and `
-      -not $VerifyOnly
-  )
-
-  if (-not $canMutate) {
-
-    Write-InlineLog `
-      "⚠️ MEDIA_RFC19_ANALYSIS_ONLY :: -Fix ausente ou VerifyOnly ativo" `
-      Yellow `
-      -forceNewLine
-  }
-
-  $state = Get-GamelistMediaReferences
-
-  if ($state.ReferenceCount -eq 0) {
-    return
-  }
-
-  $mediaEntries = @()
-
-  foreach ($media in @($state.ByPath.Values | Sort-Object FullName)) {
-
-    try {
-
-      $hash = Get-FileHashCached $media.FullName
-
-      $ownerRef = @(
-        $media.Refs |
-        Sort-Object SortKey |
-        Select-Object -First 1
-      )[0]
-
-      $canonicalName = Get-MediaCanonicalFileName `
-        -Reference $ownerRef `
-        -FilePath $media.FullName `
-        -Hash $hash
-
-      if (-not $canonicalName) {
-
-        Write-InlineLog `
-          "❌ MEDIA_CANONICAL_FAIL :: OP=CANONICAL_MEDIA_NAME PATH=[$($media.FullName)] CAUSE=nome canônico vazio" `
-          Red `
-          -forceNewLine
-
-        continue
-      }
-
-      $targetPath = Get-FullPathSafe -PathValue (
-        (Join-Path (Split-Path $media.FullName -Parent) $canonicalName)
-      )
-
-      $targetExists = Test-Path `
-        -LiteralPath $targetPath `
-        -PathType Leaf
-
-      $targetHash = $null
-
-      if ($targetExists) {
-
-        $targetHash = Get-FileHashCached $targetPath
-
-        if (
-          -not $targetHash.Equals(
-            $hash,
-            [StringComparison]::OrdinalIgnoreCase
-          )
-        ) {
-
-          Write-InlineLog `
-            "❌ MEDIA_COLLISION :: $(Get-RelativePathSafe $targetPath)" `
-            Red `
-            -forceNewLine
-
-          continue
-        }
-      }
-
-      $targetRelative = ConvertTo-GamelistMediaPath `
-        -XmlPath $ownerRef.XmlPath `
-        -FilePath $targetPath
-
-      $mediaEntries += [pscustomobject]@{
-        FullName       = $media.FullName
-        Refs           = $media.Refs
-        Hash           = $hash
-        TargetPath     = $targetPath
-        TargetRelative = $targetRelative
-        TargetExists   = $targetExists
-        TargetHash     = $targetHash
-        TargetIsSource = $media.FullName.Equals(
-          $targetPath,
-          [StringComparison]::Ordinal
-        )
-      }
-    }
-    catch {
-
-      Write-InlineLog `
-        "❌ MEDIA_FAIL :: $(Format-ExceptionCause $_ 'ANALYZE_MEDIA' $media.FullName)" `
-        Red `
-        -forceNewLine
-    }
-  }
-
-  foreach ($group in @($mediaEntries | Group-Object Hash)) {
-
-    $entries = @($group.Group)
-
-    if ($entries.Count -eq 0) {
-      continue
-    }
-
-    $survivor = Select-MediaSurvivor $entries
-
-    if (-not $survivor) {
-      continue
-    }
-
-    $finalPath = $survivor.TargetPath
-    $finalExists = Test-Path `
-      -LiteralPath $finalPath `
-      -PathType Leaf
-
-    if ($finalExists) {
-
-      $finalHash = Get-FileHashCached $finalPath
-
-      if (
-        -not $finalHash.Equals(
-          $survivor.Hash,
-          [StringComparison]::OrdinalIgnoreCase
-        )
-      ) {
-
-        Write-InlineLog `
-          "❌ MEDIA_ABORT_COLLISION :: $(Get-RelativePathSafe $finalPath)" `
-          Red `
-          -forceNewLine
-
-        continue
-      }
-    }
-
-    $samePhysical = $survivor.FullName.Equals(
-      $finalPath,
-      [StringComparison]::OrdinalIgnoreCase
-    )
-
-    $sameExactPath = $survivor.FullName.Equals(
-      $finalPath,
-      [StringComparison]::Ordinal
-    )
-
-    if (-not $sameExactPath) {
-
-      $eventName = if ($canMutate) {
-        'MEDIA_RENAME'
-      }
-      else {
-        'MEDIA_RENAME_PENDING'
-      }
-
-      Write-InlineLog `
-        "✏️ $eventName :: $(Get-RelativePathSafe $survivor.FullName) -> $(Get-RelativePathSafe $finalPath)" `
-        DarkGreen `
-        -forceNewLine
-
-      if ($canMutate) {
-
-        try {
-
-          if ($finalExists -and -not $samePhysical) {
-            # PROTECAO: destino equivalente preservado contra sobrescrita
-          }
-          else {
-
-            $targetName = [IO.Path]::GetFileName($finalPath)
-            $sourceName = [IO.Path]::GetFileName($survivor.FullName)
-
-            $requiresCaseFix = (
-              $sourceName -ieq $targetName `
-                -and `
-                $sourceName -cne $targetName
-            )
-
-            if ($requiresCaseFix) {
-
-              $tempName = "$targetName.__media_rename_tmp__"
-              $tempPath = Join-Path `
-              (Split-Path $survivor.FullName -Parent) `
-                $tempName
-
-              if (Test-Path -LiteralPath $tempPath) {
-                throw "OP=MEDIA_RENAME_CASE_TEMP SOURCE=[$($survivor.FullName)] TARGET=[$tempPath] CAUSE=destino temporário já existe"
-              }
-
-              Rename-Item `
-                -LiteralPath $survivor.FullName `
-                -NewName $tempName `
-                -ErrorAction Stop
-
-              Rename-Item `
-                -LiteralPath $tempPath `
-                -NewName $targetName `
-                -ErrorAction Stop
-            }
-            else {
-
-              Rename-Item `
-                -LiteralPath $survivor.FullName `
-                -NewName $targetName `
-                -ErrorAction Stop
-            }
-
-            if (-not (Test-Path -LiteralPath $finalPath -PathType Leaf)) {
-              throw "OP=MEDIA_RENAME_VALIDATE SOURCE=[$($survivor.FullName)] TARGET=[$finalPath] CAUSE=destino ausente após Rename-Item"
-            }
-
-            $script:PipelineState.HashCache[$finalPath] = $survivor.Hash
-          }
-        }
-        catch {
-
-          Write-InlineLog `
-            "❌ MEDIA_RENAME_FAIL :: $(Format-ExceptionCause $_ 'RENAME_MEDIA' $survivor.FullName)" `
-            Red `
-            -forceNewLine
-
-          continue
-        }
-      }
-    }
-
-    $state.AllXmlRefs[$finalPath] = $true
-
-    foreach ($entry in $entries) {
-
-      foreach ($ref in @($entry.Refs | Sort-Object SortKey)) {
-
-        Set-MediaXmlReference `
-          -Reference $ref `
-          -NewFullPath $finalPath `
-          -CanMutate:$canMutate
-      }
-
-      if (
-        $entry.FullName.Equals(
-          $survivor.FullName,
-          [StringComparison]::OrdinalIgnoreCase
-        ) `
-          -and `
-          -not (
-          $finalExists `
-            -and `
-            -not $samePhysical
-        )
-      ) {
-        continue
-      }
-
-      if (
-        $entry.FullName.Equals(
-          $finalPath,
-          [StringComparison]::OrdinalIgnoreCase
-        )
-      ) {
-        continue
-      }
-
-      if (
-        -not (Test-Path `
-            -LiteralPath $entry.FullName `
-            -PathType Leaf)
-      ) {
-        continue
-      }
-
-      $eventName = if ($canMutate) {
-        'MEDIA_DEDUP'
-      }
-      else {
-        'MEDIA_DEDUP_PENDING'
-      }
-
-      Write-InlineLog `
-        "🗑️ $eventName :: $(Get-RelativePathSafe $entry.FullName)" `
-        Yellow `
-        -forceNewLine
-
-      if ($canMutate) {
-
-        try {
-
-          Remove-Item `
-            -LiteralPath $entry.FullName `
-            -Force `
-            -ErrorAction Stop
-        }
-        catch {
-
-          Write-InlineLog `
-            "❌ MEDIA_DEDUP_FAIL :: $(Format-ExceptionCause $_ 'DEDUP_MEDIA' $entry.FullName)" `
-            Red `
-            -forceNewLine
-        }
-      }
-    }
-  }
-
-  if (-not $RemoveOrphans) {
-    return
-  }
-
-  $referencedMediaHashes = @{}
-
-  foreach ($media in @($state.ByPath.Values | Sort-Object FullName)) {
-
-    if (
-      -not $media.FullName `
-        -or `
-      -not (Test-Path -LiteralPath $media.FullName -PathType Leaf)
-    ) {
-      continue
-    }
-
-    try {
-
-      $mediaHash = Get-FileHashCached $media.FullName
-      $referencedMediaHashes[$mediaHash] = $true
-    }
-    catch {
-
-      Write-InlineLog `
-        "❌ MEDIA_REF_HASH_FAIL :: $(Format-ExceptionCause $_ 'HASH_REFERENCED_MEDIA' $media.FullName)" `
-        Red `
-        -forceNewLine
-    }
-  }
-
-  foreach ($dir in @($state.MonitoredDirs.Keys | Sort-Object)) {
-
-    try {
-
-      $files = Get-ChildItem `
-        -LiteralPath $dir `
-        -File `
-        -ErrorAction Stop
-
-      foreach ($file in $files) {
-
-        $full = Get-FullPathSafe -PathValue $file.FullName
-        $extension = Get-PathExtensionSafe -PathValue $file.Name
-
-        if (-not $MediaExtensionSet.Contains($extension)) {
-          continue
-        }
-
-        if ($state.AllXmlRefs.ContainsKey($full)) {
-          continue
-        }
-
-        if (-not (Test-Path -LiteralPath $full -PathType Leaf)) {
-          continue
-        }
-
-        if (-not (Test-MediaOrphanRemovalCandidate $full)) {
-
-          Write-InlineLog `
-            "⚠️ MEDIA_ORPHAN_PRESERVED :: $(Get-RelativePathSafe $full)" `
-            Yellow `
-            -forceNewLine
-
-          continue
-        }
-
-        $orphanHash = Get-FileHashCached $full
-
-        if (-not $referencedMediaHashes.ContainsKey($orphanHash)) {
-
-          Write-InlineLog `
-            "⚠️ MEDIA_ORPHAN_PRESERVED_NO_EQUIV :: $(Get-RelativePathSafe $full)" `
-            Yellow `
-            -forceNewLine
-
-          continue
-        }
-
-        $eventName = if ($canMutate) {
-          'MEDIA_ORPHAN_REMOVE'
-        }
-        else {
-          'MEDIA_ORPHAN_PENDING'
-        }
-
-        Write-InlineLog `
-          "⚠️ $eventName :: $(Get-RelativePathSafe $full)" `
-          Yellow `
-          -forceNewLine
-
-        if ($canMutate) {
-
-          Remove-Item `
-            -LiteralPath $full `
-            -Force `
-            -ErrorAction Stop
-        }
-      }
-    }
-    catch {
-
-      Write-InlineLog `
-        "❌ MEDIA_ORPHAN_SCAN_FAIL :: $(Format-ExceptionCause $_ 'SCAN_MEDIA_ORPHANS' $dir)" `
-        Red `
-        -forceNewLine
-    }
-  }
+  param([switch]$Fix, [switch]$VerifyOnly, [string[]]$Sistemas)
+  $cli = Join-Path (Split-Path $PSScriptRoot -Parent) 'scripts/acervo.py'
+  $opcoes = @('-B','-X','utf8',$cli,'--midias')
+  foreach ($sistema in $Sistemas) { $opcoes += @('--sistema', $sistema) }
+  if ($Fix -and -not $VerifyOnly) { $opcoes += '--aplicar' }
+  & python @opcoes
+  if ($LASTEXITCODE -ne 0) { throw "Falha no catálogo ($LASTEXITCODE)." }
 }
 
 function Invoke-TranslateBatch {
@@ -5291,8 +4817,20 @@ function Write-InlineLog {
 function main {
   param(
     [switch]$VerifyOnly,
-    [switch]$Fix
+    [switch]$Fix,
+    [switch]$Midias,
+    [string[]]$Sistemas
   )
+  if ((Get-Location).Path -ne $PSScriptRoot) { throw 'Execute a partir da pasta roms do script.' }
+  $script:Selecao = $Sistemas
+  if ($Midias) {
+    Invoke-MediaMaintenance -VerifyOnly:$VerifyOnly -Fix:$Fix -Sistemas $Sistemas
+    return
+  }
+  if ($Fix -and -not $VerifyOnly -and (-not $Sistemas -or
+      @($Sistemas | Where-Object { $_ -notin @('nes','snes','megadrive','n64') }).Count)) {
+    throw 'Para renomear, informe -Sistemas com os cartuchos selecionados. Para catálogo, use -Midias.'
+  }
 
   $mutex = New-Object `
     System.Threading.Mutex(
@@ -5311,14 +4849,18 @@ function main {
     }
 
     $script:VerifyOnlyMode = $VerifyOnly
+    $falhas = 0
     $script:FixMode = $Fix
 
     Write-InlineLog "ℹ️ PIPELINE :: INITIALIZE" Cyan -forceNewLine
 
-    Load-JsonTrees
-    Load-BrsIndexes
+    # Cartuchos não usam árvores virtuais de prefixos Windows/Steam.
     Initialize-BrsIndex
     Load-Gamelists
+    if (-not $script:PipelineState.XmlMap.Count -or
+        ($Sistemas -and $script:PipelineState.XmlMap.Count -ne $Sistemas.Count)) {
+      throw 'Seleção de sistemas incompleta ou sem catálogos.'
+    }
     Initialize-SharedFileIndex
     Resolve-XmlCorrelation
 
@@ -5336,6 +4878,7 @@ function main {
 
       try {
 
+        $srcHash = $null
         $entry.Canonical = Get-CanonicalName $entry
 
         if (-not $entry.Canonical) {
@@ -5464,148 +5007,54 @@ function main {
           DarkGreen `
           -forceNewLine
 
-        $oldXmlPathValue = $null
-
-        if ($Entry.XmlNode) {
-
-          $pathNode = $Entry.XmlNode.SelectSingleNode("path")
-
-          if ($pathNode) {
-            $oldXmlPathValue = $pathNode.InnerText
-          }
-        }
-
-        Update-XmlPath `
-          -Entry $entry `
-          -NewName $newName
-
-        # FIX-BUG: normaliza descrição XML RFC objetivo
-        if ($entry.XmlNode) {
-
-          $descNode = $entry.XmlNode.SelectSingleNode('desc')
-
-          if (
-            $descNode `
-              -and `
-              $descNode.InnerText
-          ) {
-
-            $normalizedDesc = Format-DescriptionText(
-              $descNode.InnerText
-            )
-
-            if (
-              $normalizedDesc `
-                -and `
-                $normalizedDesc -cne $descNode.InnerText
-            ) {
-
-              if (-not $VerifyOnly) {
-
-                $descNode.InnerText = $normalizedDesc
-
-                $script:PipelineState.PendingXmlSave[
-                $Entry.XmlPath
-                ] = $true
-              }
-            }
-          }
-        }
-
         if (-not $VerifyOnly) {
-
+          # O caminho do XML só muda após a troca física validada.
+          # A transação é individual. Um erro interrompe o lote.
           $oldFullPath = $entry.File.FullName
-
-          $newFullPath = Join-Path `
-            $entry.File.DirectoryName `
-            $newName
-
-          # FIX BUG:
-          # Windows não diferencia case no filesystem.
-          # Renames apenas de capitalização exigem rename intermediário.
-
-          $requiresCaseFix = (
-            $currentName -ieq $newName `
-              -and `
-              $currentName -cne $newName
-          )
-
-          if ($requiresCaseFix) {
-
-            $__TAG_FORCE = ".__rename_tmp__"
-
-            $tempName = "$newName$__TAG_FORCE"
-
-            $tempPath = Join-Path `
-              $entry.File.DirectoryName `
-              $tempName
-
-            if (Test-Path -LiteralPath $tempPath) {
-              throw "OP=RENAME_CASE_TEMP SOURCE=[$oldFullPath] TARGET=[$tempPath] CAUSE=destino temporário já existe"
-            }
-
-            Rename-Item `
-              -LiteralPath $oldFullPath `
-              -NewName $tempName `
-              -ErrorAction Stop
-
-            Rename-Item `
-              -LiteralPath $tempPath `
-              -NewName $newName `
-              -ErrorAction Stop
+          $newFullPath = $targetPath
+          $pathNode = $entry.XmlNode.SelectSingleNode('path')
+          $oldXmlPathValue = $pathNode.InnerText
+          $originalHash = Get-FileHashCached $oldFullPath
+          $oldSha = "$oldFullPath.sha256"
+          $newSha = "$newFullPath.sha256"
+          $hasSha = Test-Path -LiteralPath $oldSha
+          $shaMovido = $false
+          if ($oldSha -ine $newSha -and (Test-Path -LiteralPath $newSha)) {
+            throw "Destino de controle ocupado: $newSha"
           }
-          else {
-
-            Rename-Item `
-              -LiteralPath $oldFullPath `
-              -NewName $newName `
-              -ErrorAction Stop
-          }
-
-          if (-not (Test-Path -LiteralPath $newFullPath)) {
-
-            # FIX-BUG: rollback XML pós-falha
-            if (
-              $Entry.XmlNode `
-                -and `
-                $oldXmlPathValue
-            ) {
-
-              $rollbackPathNode = $Entry.XmlNode.SelectSingleNode("path")
-
-              if ($rollbackPathNode) {
-                $rollbackPathNode.InnerText = $oldXmlPathValue
-              }
+          $atual = $oldFullPath
+          try {
+            # ExFAT exige um caminho intermediário para alteração de caixa.
+            if ($currentName -ieq $newName) {
+              $tmp = Join-Path $entry.File.DirectoryName ('.rom-' + [guid]::NewGuid() + '.tmp')
+              [IO.File]::Move($oldFullPath, $tmp)
+              $atual = $tmp
             }
-
-            throw "OP=RENAME_VALIDATE SOURCE=[$oldFullPath] TARGET=[$newFullPath] CAUSE=destino ausente após Rename-Item"
+            [IO.File]::Move($atual, $newFullPath)
+            $atual = $newFullPath
+            $srcHash = (Get-FileHash -LiteralPath $newFullPath -Algorithm SHA256 -ErrorAction Stop).Hash
+            if ($srcHash -ne $originalHash) { throw 'Conteúdo alterado durante a troca' }
+            if ($hasSha -and $oldSha -cne $newSha) {
+              [IO.File]::Move($oldSha, $newSha)
+              $shaMovido = $true
+            }
+            Update-XmlPath -Entry $entry -NewName $newName
+            Save-PendingXmlRealtime
+          }
+          catch {
+            $pathNode.InnerText = $oldXmlPathValue
+            [void]$script:PipelineState.PendingXmlSave.Remove($entry.XmlPath)
+            if ($shaMovido) { [IO.File]::Move($newSha, $oldSha) }
+            if ($atual -cne $oldFullPath) { [IO.File]::Move($atual, $oldFullPath) }
+            throw
           }
 
           $oldMapKey = Get-FullPathSafe -PathValue $oldFullPath
 
           $newMapKey = Get-FullPathSafe -PathValue $newFullPath
 
-          # FIX-BUG: garante hash estrutural disponível RFC 2/RFC 11
-          if (-not $srcHash) {
-            $srcHash = Get-FileHashCached $newFullPath
-          }          
-
-          # FIX-BUG: sincroniza JSON Tree pós-rename RFC 2
-          if (Test-IsSpecialJsonPath $oldFullPath) {
-            Remove-JsonTreeEntry $oldFullPath
-          }
-
-          if (Test-IsSpecialJsonPath $newFullPath) {
-
-            # FIX-BUG: garante hash válido pós-rename
-            if (-not $srcHash) {
-              $srcHash = Get-FileHashCached $newFullPath
-            }
-
-            Set-JsonTreeHashEntry `
-              -FilePath $newFullPath `
-              -Hash $srcHash
-          }
+          $script:PipelineState.HashCache.Remove($oldMapKey)
+          $script:PipelineState.HashCache[$newMapKey] = $srcHash
 
           $entry.File = Get-Item `
             -LiteralPath $newFullPath `
@@ -5622,30 +5071,20 @@ function main {
           $script:PipelineState.FileMap[
           $newMapKey
           ] = $entry
-
-          Save-PendingXmlRealtime
         }
       }
       catch {
+        $falhas++
 
         Write-InlineLog `
           "❌ NORMALIZE_FAIL :: $(Format-ExceptionCause $_ 'NORMALIZE_ENTRY' $entry.File.FullName)" `
           Red `
           -forceNewLine
+        if (-not $VerifyOnly) { throw }
       }
     }
 
-    # FIX-BUG: integra deduplicação e órfãos de mídia RFC 19
-    Invoke-MediaMaintenance `
-      -Fix:$Fix `
-      -VerifyOnly:$VerifyOnly
-
-    # ==========================================================
-    # HASH
-    # RFC:
-    # HASH APENAS APÓS CONVERGÊNCIA NOMINAL
-    # ==========================================================
-
+    # A fase de mídia é isolada da renomeação para não ler XML pendente.
     Build-SharedHashIndex
 
     # ==========================================================
@@ -5764,6 +5203,7 @@ function main {
         }
       }
       catch {
+        $falhas++
         Write-InlineLog `
           "❌ SHA_FAIL :: $(Format-ExceptionCause $_ 'SYNC_SHA256' $entry.File.FullName)" `
           Red `
@@ -5772,104 +5212,7 @@ function main {
     }
 
     # FIX-BUG: audita órfãos e divergências JSON Tree RFC 11.8
-    Invoke-JsonTreeIntegrityAudit `
-      -Fix:$Fix `
-      -VerifyOnly:$VerifyOnly
-
-    # ==========================================================
-    # HASH ÓRFÃO
-    # ==========================================================
-
-    Get-ChildItem `
-      -Recurse `
-      -File `
-      -Filter *.sha256 `
-      -ErrorAction SilentlyContinue | ForEach-Object {
-
-      $shaPath = $_.FullName
-
-      $target = $shaPath -replace '\.sha256$', ''
-
-      # PROTECAO: target ainda existe
-      if (Test-Path -LiteralPath $target) {
-        return
-      }
-
-      $parsedSha = ConvertFrom-Sha256 $shaPath
-
-      $correlated = $false
-
-      if ($parsedSha) {
-
-        $expectedPath = Join-Path `
-          $_.DirectoryName `
-          $parsedSha.FileName
-
-        # FIX-BUG: correlaciona rename legítimo RFC 10
-        if (Test-Path -LiteralPath $expectedPath) {
-          $correlated = $true
-        }
-
-        # FIX-BUG: correlaciona por SHA256 RFC 10
-        if (-not $correlated) {
-
-          foreach ($entry in $script:PipelineState.Files) {
-
-            if ($entry.Removed) {
-              continue
-            }
-
-            if (-not $entry.Hash) {
-              continue
-            }
-
-            if (
-              $entry.Hash.Equals(
-                $parsedSha.Hash,
-                [StringComparison]::OrdinalIgnoreCase
-              )
-            ) {
-              $correlated = $true
-              break
-            }
-          }
-        }
-      }
-
-      if ($correlated) {
-
-        Write-InlineLog `
-          "ℹ️ HASH_CORRELATED :: $(Get-RelativePathSafe $shaPath)" `
-          DarkCyan `
-          -forceNewLine
-
-        return
-      }
-
-      Write-InlineLog `
-        "⚠️ ORPHAN_HASH :: $(Get-RelativePathSafe $shaPath)" `
-        Yellow `
-        -forceNewLine
-
-      if ($Fix -and -not $VerifyOnly) {
-
-        Remove-Item `
-          -LiteralPath $shaPath `
-          -Force `
-          -ErrorAction Stop
-      }
-    }
-
-    # FIX-BUG: remove órfãos de mídia somente após convergência XML/hash
-    Invoke-MediaMaintenance `
-      -Fix:$Fix `
-      -VerifyOnly:$VerifyOnly `
-      -RemoveOrphans
-
-    # ==========================================================
-    # SAVE FINAL
-    # ==========================================================
-
+    # Não percorrer nem eliminar controles de outra plataforma.
     if (-not $VerifyOnly) {
 
       Save-PendingXml
@@ -5877,6 +5220,7 @@ function main {
       Save-PendingBrsIndexes
     }
 
+    if ($falhas) { throw "$falhas falha(s) na manutenção" }
     Write-InlineLog `
       "✔ PIPELINE :: COMPLETE" `
       Green `
@@ -5897,7 +5241,11 @@ if ($MyInvocation.InvocationName -ne '.') {
 
   try {
 
-    main @PSBoundParameters
+    $simular = $VerifyOnly -or $WhatIfPreference -or -not $Fix
+    if (-not $simular -and -not $PSCmdlet.ShouldProcess($PSScriptRoot, 'Aplicar manutenção selecionada')) {
+      $simular = $true
+    }
+    main -VerifyOnly:$simular -Fix:$Fix -Midias:$Midias -Sistemas $Sistemas
 
     exit 0
   }

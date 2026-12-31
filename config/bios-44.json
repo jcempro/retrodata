@@ -1,0 +1,40 @@
+{
+  "versao": 44,
+  "origem": "https://github.com/batocera-linux/batocera.linux/blob/44/package/batocera/core/batocera-scripts/scripts/batocera-systems",
+  "sistemas": {
+    "psx": {
+      "bios/psxonpsp660.bin": [
+        "c53ca5908936d412331790f4426c6c33"
+      ],
+      "bios/scph101.bin": [
+        "6e3735ff4c7dc899ee98981385f6f3d0"
+      ],
+      "bios/scph1001.bin": [
+        "dc2b9bf8da62ec93e868cfd29f0d067d",
+        "924e392ed05558ffdb115408c263dccf"
+      ],
+      "bios/scph5500.bin": [
+        "8dd7d5296a650fac7319bce665a6a53c"
+      ],
+      "bios/scph5501.bin": [
+        "490f666e1afb15b7362b406ed1cea246"
+      ],
+      "bios/scph5502.bin": [
+        "32736f17079d0b2b7024407c39bd3050"
+      ],
+      "bios/scph7001.bin": [
+        "1e68c231d0896b7eadcad1d7d8e76129"
+      ]
+    },
+    "ps2": {
+      "bios/ps2/ps2-0230a-20080220.bin": [
+        "21038400dc633070a78ad53090c53017"
+      ]
+    },
+    "neogeo": {
+      "bios/neogeo.zip": [
+        "dffb72f116d36d025068b23970a4f6df"
+      ]
+    }
+  }
+}

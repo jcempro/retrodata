@@ -1,6 +1,9 @@
 #!/usr/bin/env pwsh
 # shellcheck shell=powershell
 # encoding: utf-8
+# JeanCarloEM · https://github.com/jcempro/retrodata · RCF.md
+# MPL-2.0 https://www.mozilla.org/MPL/2.0/ · Uso sob licença, sem garantia.
+# FT-002 · F01–F02. A lista unitária mantém o mesmo tipo da lista múltipla.
 
 <#
 .SYNOPSIS
@@ -12,12 +15,12 @@
       * Windows PowerShell 5.1
       * PowerShell 7.4+
 
-  - Não requer parâmetros.
+  - Sem parâmetros atualiza o índice. -VerifyOnly e -WhatIf fazem simulação.
   - O script SEMPRE opera a partir do diretório onde o próprio script está localizado.
   - O script IGNORA:
       * o próprio brs.json
       * arquivos .ps1
-      * diretórios inacessíveis
+      * Acesso incompleto interrompe a operação.
       * links simbólicos problemáticos/reentrantes
 
   - Estrutura do JSON:
@@ -37,8 +40,8 @@
       * cada item da lista contém:
           - nome limpo
           - sem extensão
-          - truncado antes do primeiro:
-              "[" ou "(" ou "."
+          - truncado antes do primeiro marcador:
+              "[" ou "("
       * "(br)" é detectado no basename original
       * detecção é case-insensitive
 
@@ -53,6 +56,9 @@
 .NOTES
   O script NÃO aceita ser usado como biblioteca/importado.
 #>
+
+[CmdletBinding(SupportsShouldProcess)]
+param([switch]$VerifyOnly)
 
 Set-StrictMode -Version 2
 
@@ -202,17 +208,16 @@ function Get-CleanGameName {
     # Remove a partir do primeiro:
     # [
     # (
-    # .
     #
     # Ex:
     #   Zelda (BR) [Hack]
-    #   Mario.USA
+    #   Dr. Mario (BR)
     #
     # Resultado:
     #   Zelda
-    #   Mario
+    #   Dr. Mario
 
-    $match = [regex]::Match($name, '^[^\[\(\.]+')
+    $match = [regex]::Match($name, '^[^\[\(]+')
 
     if ($match.Success) {
       $name = $match.Value
@@ -269,66 +274,38 @@ function Ensure-DirectoryNode {
 # ENUMERAÇÃO SEGURA
 # ============================================================================
 
+# Percorre sistemas reais e interrompe em erro de acesso.
+# O índice nunca recebe uma tradução deduzida de um hash sem o arquivo.
 function Get-SafeFiles {
-  param(
-    [Parameter(Mandatory)]
-    [string] $Root
-  )
-
-  $results = New-Object System.Collections.ArrayList
-
-  try {
-
-    $items = Get-ChildItem `
-      -LiteralPath $Root `
-      -Recurse `
-      -File `
-      -Force `
-      -Attributes !ReparsePoint `
-      -ErrorAction SilentlyContinue
-
-    foreach ($item in $items) {
-
-      # PROTECAO: evita processamento de links/reparse remanescentes
-      if (
-        $item.Attributes -band [System.IO.FileAttributes]::ReparsePoint
-      ) {
-        continue
-      }
-
-      # Ignora arquivos temporários/sistema
-      if (
-        $item.Attributes -band [System.IO.FileAttributes]::Temporary
-      ) {
-        continue
-      }
-
-      if (
-        $item.Name -match '^(?i)(thumbs\.db|desktop\.ini)$'
-      ) {
-        continue
-      }      
-
-      try {
-
-        if (-not $item) {
-          continue
+  param([Parameter(Mandatory)][string] $Root)
+  $pendentes = [Collections.Generic.Stack[string]]::new()
+  foreach ($sistema in Get-ChildItem -LiteralPath $Root -Directory -Force -ErrorAction Stop) {
+    if ($sistema.Attributes -band [IO.FileAttributes]::ReparsePoint) { continue }
+    if (Test-Path -LiteralPath (Join-Path $sistema.FullName 'gamelist.xml') -PathType Leaf) {
+      $pendentes.Push($sistema.FullName)
+    }
+  }
+  if (-not $pendentes.Count) { throw 'Nenhum sistema com catálogo. Índice preservado.' }
+  while ($pendentes.Count) {
+    $pasta = $pendentes.Pop()
+    if (Test-Path -LiteralPath (Join-Path $pasta '.git')) { throw "Raiz aninhada: $pasta" }
+    $relativa = [IO.Path]::GetRelativePath($Root, $pasta) -split '[\\/]'
+    $windows = $relativa[0] -eq 'windows'
+    foreach ($item in Get-ChildItem -LiteralPath $pasta -Force -ErrorAction Stop) {
+      if ($item.Attributes -band [IO.FileAttributes]::ReparsePoint) { continue }
+      if ($windows -and (($item.PSIsContainer -and $relativa.Count -ge 2) -or
+          (-not $item.PSIsContainer -and $item.Extension -ne '.pc'))) { continue }
+      if ($item.PSIsContainer) {
+        if ($item.Name -notmatch '^(media|decorations|overlay|bezels|recycle.*|\.ffs_tmp|temp|tmp)$') {
+          $pendentes.Push($item.FullName)
         }
-
-        [void] $results.Add($item)
-
       }
-      catch {
-        Write-Log WARN "Falha ao processar item intermediário: $($_.Exception.Message)"
+      elseif ($item.Extension -ne '.sha256' -and $item.Extension -in $AllowedExtensions -and
+              -not ($item.Attributes -band [IO.FileAttributes]::Temporary)) {
+        $item
       }
     }
-
   }
-  catch {
-    Write-Log ERROR "Falha durante varredura recursiva: $($_.Exception.Message)"
-  }
-
-  return $results
 }
 
 # ============================================================================
@@ -417,7 +394,11 @@ foreach ($file in (Get-SafeFiles -Root $ScriptRoot)) {
     # NOME LIMPO
     # --------------------------------------------------------------------
 
-    $cleanName = Get-CleanGameName -BaseName $file.BaseName
+    $base = $file.BaseName
+    while ([IO.Path]::GetExtension($base) -in $AllowedExtensions) {
+      $base = [IO.Path]::GetFileNameWithoutExtension($base)
+    }
+    $cleanName = Get-CleanGameName -BaseName $base
 
     if ([string]::IsNullOrWhiteSpace($cleanName)) {
       Write-Log WARN "Nome inválido ignorado: $($file.FullName)"
@@ -468,7 +449,7 @@ foreach ($file in (Get-SafeFiles -Root $ScriptRoot)) {
     }
     catch {
 
-      Write-Log WARN (
+      throw (
         "Falha ao calcular path relativo: " +
         $file.FullName +
         " :: " +
@@ -529,7 +510,7 @@ foreach ($file in (Get-SafeFiles -Root $ScriptRoot)) {
 
   }
   catch {
-    Write-Log ERROR "Erro ao processar '$($file.FullName)': $($_.Exception.Message)"
+    throw "Erro ao processar $($file.FullName): $($_.Exception.Message)"
   }
 }
 
@@ -545,7 +526,7 @@ function Convert-ToOrderedStructure {
 
   if ($Node -is [System.Collections.IList]) {
 
-    return @(
+    return ,@(
       $Node |
       Sort-Object -Unique
     )
@@ -565,7 +546,24 @@ function Convert-ToOrderedStructure {
   return $Node
 }
 
+# Recusa também a perda de uma subpasta ou de um título, mesmo quando
+# o sistema continua presente. Aceita o formato escalar de índices antigos.
+function Test-IndexRetention {
+  param([hashtable]$Anterior, [hashtable]$Atual, [string]$Pasta)
+  foreach ($chave in $Anterior.Keys) {
+    if (-not $Atual.ContainsKey($chave)) { throw "Índice incompleto em $Pasta/$chave" }
+    if ($chave -eq 'arquivos') {
+      foreach ($titulo in @($Anterior[$chave])) {
+        if ($titulo -notin $Atual[$chave]) { throw "Título ausente em $Pasta - $titulo" }
+      }
+    } else {
+      Test-IndexRetention $Anterior[$chave] $Atual[$chave] "$Pasta/$chave"
+    }
+  }
+}
+
 $OrderedIndex = Convert-ToOrderedStructure $Index
+$tempFile = $null
 
 # ============================================================================
 # SERIALIZAÇÃO JSON
@@ -608,7 +606,21 @@ try {
   }
 
   # Escrita atômica
-  $tempFile = "$JsonPath.tmp"
+  if (-not $MatchedFiles -and (Test-Path -LiteralPath $JsonPath)) {
+    throw 'Nenhum título localizado. Índice anterior preservado.'
+  }
+  if ((Test-Path -LiteralPath $JsonPath) -and
+      [IO.File]::ReadAllText($JsonPath).Replace("`r`n","`n") -ceq $json) {
+    Write-Log OK 'Índice já atualizado.'
+    exit 0
+  }
+  # Uma sincronização parcial não retira sistemas inteiros do índice.
+  if (Test-Path -LiteralPath $JsonPath) {
+    $anterior = Get-Content -LiteralPath $JsonPath -Raw -Encoding UTF8 | ConvertFrom-Json -AsHashtable
+    Test-IndexRetention $anterior $Index 'roms'
+  }
+  if ($VerifyOnly -or -not $PSCmdlet.ShouldProcess($JsonPath, 'Atualizar índice BR')) { exit 0 }
+  $tempFile = "$JsonPath.$([guid]::NewGuid()).tmp"
 
   [System.IO.File]::WriteAllText(
     $tempFile,
@@ -631,7 +643,7 @@ catch {
 
   try {
 
-    if (Test-Path -LiteralPath $tempFile) {
+    if ($tempFile -and (Test-Path -LiteralPath $tempFile)) {
       Remove-Item -LiteralPath $tempFile -Force -ErrorAction SilentlyContinue
     }
 

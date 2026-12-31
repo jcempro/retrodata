@@ -19,6 +19,9 @@ desktop.ini
 *.ffs_db
 *.ffs_lock
 
+# Transações locais do acervo, com cópias de segurança e relatórios.
+/.retrodata-local/
+
 
 # ============================================================================
 # DIRETORIOS BATOCERA IGNORADOS
