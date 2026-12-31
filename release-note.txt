@@ -1,0 +1,22 @@
+Release v0.1.29
+
+- 5c72e8d chore: vincula issues ao release v0.1.29
+- 48075a5 chore: aciona release v0.1.29
+- b8cd86f chore: gera artefato v0.1.29
+- dbed41e chore: prepara release v0.1.29
+- fbd9d67 testes: protege a decisão de delegação e o isolamento do Supervisor (#32)
+- 797fa08 docs: vincula o RCF §32 à norma distribuída na FT-179 [skip rcf-trace]
+- d8fba33 norma: exige despacho compatível e prova de inadequação pelo Supervisor (#32)
+- 6aef588 rcf: exige delegação padrão ao Localworker e delimita exceções (#32)
+- 76e7a35 planejamento: consolida a issue 32 e a entrega v0.1.29
+- ca59641 chore: inicia issues aprovadas
+- 5eab40a chore: importa issues aprovadas
+- ce57e56 docs: apresenta recursos, diferenciais e uso do Axiotrel
+- 5893e62 planejamento: registra atualização do README na FT-177
+- c1e43eb docs: encerra FT-176 com provas da v0.1.28 e dos 14 despachos
+- 9beff99 ajuste: sincroniza governanca v0.1.28
+
+Issues corrigidas:
+- FT-178: github:Axiotrel/governance#32
+- FT-179: github:Axiotrel/governance#32
+- FT-180: github:Axiotrel/governance#32
