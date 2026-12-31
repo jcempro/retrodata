@@ -31,6 +31,8 @@ O resultado depende dos sistemas disponíveis. A presença do XML em um clone n�
 
 O [contrato local de acionamento](_RCF/sistemas.md) segue o caminho do catálogo ao arquivo Bash `.pc`, ao [windows.launcher.sh](roms/windows/windows.launcher.sh) e ao Wine. Os mapas `.sha256.json` são usados pela [conferência de integridade](scripts/windows_pc.py). Há exemplos de chamada, parâmetros, prefixos, controles opcionais e tratamento de falha. O [complemento do EmulationStation](system/configs/emulationstation/es_systems_retrodata.cfg) envia os encaminhadores locais ao emulador `sh` por meio do `batocera-launch`. Consulte a [ativação e o diagnóstico no Batocera 44](MANUTENCAO.md#ativação-no-batocera-44) antes de sincronizar o aparelho.
 
+O [script de homologação](system/configs/emulationstation/homologar_windows.py) verifica a instalação, os mapas do acervo, o Wine e o histórico no próprio aparelho, sem iniciar jogos. Consulte o [comando e a interpretação dos relatórios](MANUTENCAO.md#homologação-automatizada-do-windows-no-batocera-44).
+
 ## Documentação e manutenção
 
 Consulte o [guia de manutenção](MANUTENCAO.md) para conferir entradas de scrapers, reaproveitar mídias por SHA-256, completar metadados, testar BIOS e recuperar lotes. Na raiz, `python -B -X utf8 scripts/acervo.py --completar --midias` simula o plano offline sem escrever no acervo. A consulta à Steam é opcional. Veja os [resultados e pendências no Batocera 44](.ia.rules/state/requests/FT-002/validacao.md).

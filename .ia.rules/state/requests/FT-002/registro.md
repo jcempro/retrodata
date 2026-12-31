@@ -29,4 +29,4 @@ O detalhamento da política de unicidade aplica E04–E08, C02, C05–C09 e F03�
 
 [Segunda rodada de verificação](validacao-02.md) · [Contrato do Windows](../../../../_RCF/sistemas.md)
 
-[Verificação da integração Windows](windows-44.md)
+[Verificação da integração Windows](windows-44.md) · [Homologação automatizada](homologacao-44.md)

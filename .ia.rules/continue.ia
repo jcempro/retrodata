@@ -12,10 +12,11 @@ aceite=Referências íntegras, testes por sistema, sem perda ou mudança de bin�
   1/2 Proteger scripts e lançadores e testar em cópia isolada [concluído]
   2/2 Conciliar catálogos, derivados e mídias por conteúdo com reserva e repetição [concluído]
 3/3 Integração estendida e aceite no alvo [em andamento]
-  1/4 Conferir DAT de referência, mapas Windows, controles órfãos, datas qualificadas e cópia CCD [concluído]
-  2/4 Integrar comando do Windows ao frontend 44 e validar 22 encaminhadores em cópia [concluído]
-  3/4 Esclarecer bloqueio de segurança local de 81459, conjuntos de arcade, CRC e datas restantes [em andamento]
-  4/4 Confirmar DAT instalado e testar frontend, Wine, temas, CCD, saves e emuladores no Batocera 44 [pendente]
+  1/5 Conferir DAT de referência, mapas Windows, controles órfãos, datas qualificadas e cópia CCD [concluído]
+  2/5 Integrar comando do Windows ao frontend 44 e validar 22 encaminhadores em cópia [concluído]
+  3/5 Implementar e testar o diagnóstico offline por jogo, com relatórios locais e modo sem escrita [concluído]
+  4/5 Esclarecer bloqueio de segurança local de 81459, conjuntos de arcade, CRC e datas restantes [em andamento]
+  5/5 Confirmar DAT instalado e testar frontend, Wine, temas, CCD, saves e emuladores no Batocera 44 [pendente]
 decisoes=Scripts determinísticos. Wikidata e Steam opcionais. LocalWorker em leitura para ambiguidades. Preservar os originais e manter Atari fora dos commits. Sem merge antes da homologação.
-verificacoes=34 testes, 45 requisitos, 22 mapas e 22 encaminhamentos em cópia. Evidências em .ia.rules/state/requests/FT-002/windows-44.md e validacao-02.md. 188 controles em reserva e 26 datas pendentes.
-proximo=Preservar suspensão do ID 81459. Confirmar no aparelho versão, instalação da ponte e runner com --verificar. Homologar controles, som, vídeo, saves e saída pelo menu.
+verificacoes=46 testes, 46 requisitos, 22 pares .pc/EXE conferidos e uma suspensão. Evidências em .ia.rules/state/requests/FT-002/homologacao-44.md, windows-44.md e validacao-02.md. 188 controles em reserva e 26 datas pendentes.
+proximo=Preservar suspensão de 81459. Confirmar versão, instalação, mapas, runner e histórico no aparelho com homologar_windows.py. Homologar controles, som, vídeo, saves e saída pelo menu em perfil de teste.

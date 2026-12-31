@@ -61,9 +61,9 @@ Consulte o [RCF](RCF.md) e a [validação da FT-002](.ia.rules/state/requests/FT
 
 A árvore do projeto representa o conteúdo de `/userdata`. O [complemento de sistema](system/configs/emulationstation/es_systems_retrodata.cfg) troca apenas o comando de `windows` e usa o [despachante](system/configs/emulationstation/retrodata_windows.py). Não substitua `/usr/share/emulationstation/es_systems.cfg`. Se existir outro comando personalizado para Windows, compare as configurações antes de ativar a ponte.
 
-1. Com o frontend parado, preserve uma cópia de quaisquer arquivos homônimos no aparelho. Sincronize primeiro `roms/windows/windows.launcher.sh`, os arquivos `.pc` do catálogo, `gamelist.xml` e `system/configs/emulationstation/retrodata_windows.py` nos caminhos correspondentes de `/userdata`. Preserve os jogos e saves. O arquivo Bash compartilhado precisa ser executável na montagem. O Git já registra o modo `100755`. Se a montagem for `noexec`, o diagnóstico recusará a ativação.
+1. Com o frontend parado, preserve uma cópia de quaisquer arquivos homônimos no aparelho. Sincronize primeiro `roms/windows/windows.launcher.sh`, os arquivos `.pc` do catálogo, `gamelist.xml`, os mapas de integridade existentes e os dois scripts `retrodata_windows.py` e `homologar_windows.py` de `system/configs/emulationstation/` nos caminhos correspondentes de `/userdata`. Preserve os jogos e saves. O arquivo Bash compartilhado precisa ser executável na montagem. O Git já registra o modo `100755`. Se a montagem for `noexec`, o diagnóstico recusará a ativação.
 2. Coloque `system/configs/emulationstation/es_systems_retrodata.cfg` no mesmo diretório do despachante por último. Uma sincronização que leve apenas a pasta `roms` não instala o complemento.
-3. Na instalação de destino, execute a conferência abaixo. Ela não inicia jogos, não cria prefixos e não carrega `config.sh`.
+3. No aparelho, faça a [homologação automatizada](#homologação-automatizada-do-windows-no-batocera-44) para conferir a revisão antes de usar o launcher. A conferência breve abaixo também está disponível para instalações já validadas. Ela não inicia jogos, não cria prefixos e não carrega `config.sh`.
 
 ```sh
 /usr/bin/python3 -I -B /userdata/system/configs/emulationstation/retrodata_windows.py --verificar
@@ -75,6 +75,29 @@ O diagnóstico verifica versão, configuração de Windows, presença do comando
 5. Se houver regressão, retire somente `es_systems_retrodata.cfg` do conjunto de arquivos com extensão `.cfg`, restaure os arquivos anteriores que foram trocados e reinicie o frontend. O comando padrão volta a reger Windows. O retorno ao padrão não interpreta os arquivos Bash como pastas de jogo.
 
 [Relatório de integração e fontes da versão 44](.ia.rules/state/requests/FT-002/windows-44.md)
+
+## Homologação automatizada do Windows no Batocera 44
+
+Use o [diagnóstico](system/configs/emulationstation/homologar_windows.py) no terminal do aparelho, com o jogo fechado, após sincronizar a [integração](#ativação-no-batocera-44). É possível repetir a análise depois de uma sessão de teste pelo menu. O programa funciona offline com o Python da imagem. Não instala pacotes nem inicia o EmulationStation, o Wine ou os jogos.
+
+```sh
+/usr/bin/python3 -I -B /userdata/system/configs/emulationstation/homologar_windows.py
+```
+
+O terminal mostra o resultado e uma nova pasta em `/userdata/system/logs/retrodata-windows/`. Abra `diagnostico.txt` para localizar cada falha e a ação recomendada. Para automação, leia `diagnostico.json` ou acrescente `--stdout` ao comando para obter somente o JSON, sem gravar relatórios. O JSON inclui a instalação, os testes por jogo, os totais por estado e o código de saída. Em falha de publicação o JSON vai ao terminal e a mensagem de erro segue pela saída de erro. Pastas `.parcial-*` não são relatórios concluídos.
+
+| Saída | Como interpretar |
+| --- | --- |
+| 0 | A instalação e as verificações automáticas passaram. O histórico é evidência indireta. |
+| 1 | Houve falha técnica ou de gravação. Confira primeiro `sistema` e depois `jogos`. |
+| 3 | Há suspensão ou evidência pendente, sem outra falha. O ID 81459 permanece bloqueado, inclusive para leitura do EXE. |
+| 2 | O comando recebeu uma opção inválida. |
+
+O script confere os arquivos de configuração em disco, o plugin `sh` e o launcher antes de consultar o runner com `--verificar`. Não carrega `config.sh`, não importa registros e não executa o Winetricks. A presença dos opcionais é informativa. Para cada arquivo local `.pc`, confere o destino e as duas folhas do [mapa SHA-256](_RCF/sistemas.md). Preserve o mapa previamente validado ao sincronizar a pasta. Um mapa ausente ou divergente exige conferência com a origem. Diretórios `.pc` nativos ficam identificados à parte.
+
+A análise da sessão usa os marcadores nos últimos 128 KiB de `launch.log` e a data e o conteúdo de `.state`. Um prefixo ainda ausente é compatível com o primeiro uso. Sem evidência de sessão pelo menu, o histórico fica pendente. O log não é copiado. Os relatórios incluem nomes de jogos e caminhos locais. Confira esses dados antes de compartilhá-los.
+
+Distribua o diagnóstico, o despachante e o launcher da mesma revisão. Para mudar qualquer um dos dois componentes conferidos, revise o novo código e os testes antes de atualizar os SHA-256 fixados no diagnóstico. O hash do Python normaliza CRLF para LF. O Bash exige LF no arquivo original. O teste funcional de imagem, som, controles, saída e saves continua separado.
 
 ## Verificar Windows sem iniciar jogos
 
