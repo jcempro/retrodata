@@ -42,9 +42,24 @@ def gravar(caminho, dados, anterior):
         tmp.unlink(missing_ok=True)
 
 
-def aplicar(raiz, textos, formatos, reservas, pares):
+def transacao(raiz, textos, formatos, reservas, pares, controles=()):
+    """Serializa os escritores locais e preserva o marcador em interrupções."""
+    if not (textos or formatos or reservas or controles):
+        return None
+    local = filho(raiz, '.retrodata-local')
+    local.mkdir(exist_ok=True)
+    lock = local / 'em-aplicacao'
+    with lock.open('x') as f:
+        f.write(str(os.getpid()))
+    lote = aplicar(raiz, textos, formatos, reservas, pares, controles)
+    lock.unlink()
+    print('Backup', lote.relative_to(raiz))
+    return lote
+
+
+def aplicar(raiz, textos, formatos, reservas, pares, controles=()):
     """Guarda as entradas e o plano antes do primeiro efeito. Reverte falhas."""
-    if not (textos or formatos or reservas):
+    if not (textos or formatos or reservas or controles):
         return None
     local = filho(raiz, '.retrodata-local')
     local.mkdir(exist_ok=True)
@@ -59,7 +74,7 @@ def aplicar(raiz, textos, formatos, reservas, pares):
         exigir(destino.read_bytes() == antes == p.read_bytes(), p)
         plano.append(['texto', p.relative_to(raiz).as_posix(),
                       hashlib.sha256(antes).hexdigest(), hashlib.sha256(depois).hexdigest()])
-    for op, grupo in [('formato', formatos), ('reserva', reservas)]:
+    for op, grupo in [('formato', formatos), ('reserva', reservas), ('controle', controles)]:
         for src, dst, h in grupo:
             plano.append([op, src.relative_to(raiz).as_posix(), dst.relative_to(raiz).as_posix(), h])
     (lote / 'plano.json').write_text(json.dumps(plano, indent=2), encoding='utf-8')
@@ -76,6 +91,14 @@ def aplicar(raiz, textos, formatos, reservas, pares):
             gravar(p, depois, antes)
             escritos.append((p, antes, depois))
             exigir(p.read_bytes() == depois, p)
+        for src, manter, h in controles:
+            destino = lote / src.relative_to(raiz)
+            destino.parent.mkdir(parents=True, exist_ok=True)
+            exigir(not destino.exists() and not src.with_suffix('').exists(), src)
+            exigir(digest(src) == h and manter.is_file(), src)
+            src.rename(destino)
+            movidos.append((destino, src))
+            exigir(digest(destino) == h, destino)
         for src, manter, h in reservas:
             destino = lote / src.relative_to(raiz)
             destino.parent.mkdir(parents=True, exist_ok=True)
@@ -116,7 +139,8 @@ def executar(raiz, args):
     indice = fontes(origem, config)
     tracked = rastreados(raiz) if args.recolher or (args.midias and (raiz / '.git').exists()) else set()
     textos, formatos, reservas, pares, relatorio = [], [], [], [], {}
-    if args.consultar_steam:
+    if args.consultar_steam or args.consultar_wikidata:
+        from fontes_abertas import consultar_wikidata
         from consultar_steam import consultar
         # AppIDs são fornecidos pelo operador. Nenhuma busca aproximada.
         cache = {}
@@ -124,7 +148,13 @@ def executar(raiz, args):
             if item['sistema'] not in selecao or item.get('data') is not None:
                 continue
             url = item['origem']
-            if url not in cache:
+            if url.startswith('https://www.wikidata.org/'):
+                if not args.consultar_wikidata:
+                    continue
+                cache[url], item['revisao'] = consultar_wikidata(item)
+            elif not args.consultar_steam:
+                continue
+            elif url not in cache:
                 cache[url] = consultar(url)
             item['data'] = cache[url]
             print(url, item['data'])
@@ -169,15 +199,7 @@ def executar(raiz, args):
         print(path.relative_to(raiz))
     total = len(textos) + len(formatos) + len(reservas)
     if args.aplicar and total:
-        local = filho(raiz, '.retrodata-local')
-        local.mkdir(exist_ok=True)
-        lock = local / 'em-aplicacao'
-        # Interrupção deixa o marcador para inspeção antes de um novo lote.
-        with lock.open('x') as f:
-            f.write(str(os.getpid()))
-        lote = aplicar(raiz, textos, formatos, reservas, pares)
-        lock.unlink()
-        print('Backup', lote.relative_to(raiz))
+        transacao(raiz, textos, formatos, reservas, pares)
     print('Aplicações' if args.aplicar else 'Alterações previstas', total)
     return total
 
@@ -186,6 +208,7 @@ def argumentos(argv):
     """Só --aplicar autoriza escrita no acervo."""
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('--sistema', action='append', help='nome exato, repetível')
+    cli.add_argument('--consultar-wikidata', action='store_true', help='datas com plataforma e país explícitos')
     cli.add_argument('--consultar-steam', action='store_true', help='buscar datas sem cache por AppID configurado')
     cli.add_argument('--completar', action='store_true', help='importar campos ausentes do TXT local')
     cli.add_argument('--midias', action='store_true', help='unificar referências por SHA-256')

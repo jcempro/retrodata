@@ -29,14 +29,18 @@ de execução (dependências, registro, API gráfica, etc.).
 ENTRADA
 -------
 Uso:
-  windows.launcher.sh <GAME_DIR> [EXECUTAVEL]
+  windows.launcher.sh <GAME_DIR> [EXECUTAVEL [ARGUMENTOS...]]
 
 Parâmetros:
   GAME_DIR     Diretório raiz do jogo
   EXECUTAVEL   (Opcional) Caminho relativo ou absoluto do .exe
 
 Se EXECUTAVEL não for fornecido:
-  → O script tenta detectar automaticamente um .exe válido
+  → O script consulta GAME_EXE ou tenta localizar um .exe.
+  Os arquivos .pc deste projeto sempre informam o caminho relativo explícito.
+  De $3 em diante, cada argumento é encaminhado separadamente ao jogo.
+  Os mapas .sha256.json são lidos fora do Bash por scripts/windows_pc.py.
+  Contrato e exemplo de invocação em _RCF/sistemas.md, seção Windows.
 
 -------------------------------------------------------------------------------
 
@@ -78,7 +82,7 @@ FLUXO DE EXECUÇÃO
      c) detecção automática via find
 
    Filtros:
-     - ignora setup/install/unins/launcher
+     - ignora nomes iniciados por setup, install e unins
 
 4) Detecção de engine (com cache)
    Heurísticas:
@@ -243,7 +247,7 @@ set -Eeuo pipefail
 # INPUT
 # =========================
 if [ "$#" -lt 1 ]; then
-  echo "Uso: $0 <GAME_DIR> [EXECUTAVEL]"
+  echo "Uso: $0 <GAME_DIR> [EXECUTAVEL [ARGUMENTOS...]]"
   exit 1
 fi
 
@@ -342,8 +346,13 @@ log "[NET] online=$ONLINE"
 resolve_exe() {
   local exe="$1"
 
-  [ -f "$GAME_DIR/$exe" ] && { echo "$GAME_DIR/$exe"; return; }
-  [ -f "$exe" ] && { echo "$(cd "$(dirname "$exe")" && pwd)/$(basename "$exe")"; return; }
+  # Um nome relativo pertence ao jogo, mesmo que haja um homônimo no frontend.
+  if [[ "$exe" == /* ]]; then
+    [ -f "$exe" ] && { printf '%s\n' "$exe"; return; }
+  elif [[ "/$exe/" != */../* && -f "$GAME_DIR/$exe" ]]; then
+    printf '%s\n' "$GAME_DIR/$exe"
+    return
+  fi
 
   return 1
 }

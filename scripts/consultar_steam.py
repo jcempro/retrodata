@@ -51,6 +51,8 @@ def consultar(url):
 def conferir(caminho):
     """Retorna evidências em JSON. Divergência exige revisão antes de importar."""
     for item in fontes(caminho).values():
+        if not item['origem'].startswith('https://store.steampowered.com/'):
+            continue
         data = consultar(item['origem'])
         print(json.dumps({'origem': item['origem'], 'data': data}, ensure_ascii=False))
         exigir(data == item['data'], 'divergência entre fonte e registro local')

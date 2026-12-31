@@ -122,11 +122,18 @@ def fontes(caminho, config=None):
     indice = {}
     for item in config['jogos']:
         k = item['sistema'], item['id'], chave(item['titulo'])
-        exigir(k not in indice and item['origem'] and item['id'], f'fonte ambígua: {k}')
+        exigir(k not in indice and item['origem'] and (item['id'] or item.get('caminho')), f'fonte ambígua: {k}')
         if item.get('data') is not None:
             dt.date.fromisoformat(item['data'])
         indice[k] = item
     return indice
+
+
+def aplicavel(fonte, jogo):
+    """Vincula a evidência à região e ao caminho quando declarados."""
+    return (fonte and fonte.get('data') and
+            fonte.get('caminho', jogo['path']) == jogo['path'] and
+            fonte.get('regiao', jogo.get('region')) == jogo.get('region'))
 
 
 def datas(catalogo, sistema, indice, eventos):
@@ -140,7 +147,7 @@ def datas(catalogo, sistema, indice, eventos):
             continue
         k = jogo['@id'], chave(jogo['name'])
         fonte = indice.get((sistema, *k))
-        if not fonte or not fonte.get('data') or identidade[k] != 1:
+        if not aplicavel(fonte, jogo) or identidade[k] != 1:
             eventos.append(['revisar-data', jogo['path'], None])
             continue
         data = dt.date.fromisoformat(fonte['data'])
@@ -155,7 +162,7 @@ def datas(catalogo, sistema, indice, eventos):
         origem = 'gamelist.xml'
         if valor in ('00000000T000000', ''):
             fonte = indice.get((sistema, jogo['@id'], chave(jogo['name'])))
-            if not fonte or not fonte.get('data') or identidade[jogo['@id'], chave(jogo['name'])] != 1:
+            if not aplicavel(fonte, jogo) or identidade[jogo['@id'], chave(jogo['name'])] != 1:
                 eventos.append(['revisar-data', jogo['path'], valor])
                 continue
             data = dt.date.fromisoformat(fonte['data'])
@@ -227,6 +234,8 @@ def derivados(pasta, catalogo, datas_xml, midias, eventos):
     bruto = txt.read_bytes()
     linhas = bruto.decode('utf-8-sig').splitlines(True)
     titulo, alvo = '', None
+    # Só propaga novas datas verificadas para a ficha correspondente.
+    novas = {e[1] for e in eventos if e[0] == 'data' and e[2] is None}
     for i, linha in enumerate(linhas):
         prefixo, sep, valor = linha.rstrip('\r\n').partition(': ')
         if not sep:
@@ -241,6 +250,17 @@ def derivados(pasta, catalogo, datas_xml, midias, eventos):
             alvo = valor if valor in datas_xml else resolver(titulo, valor, False)
             if alvo:
                 novo = alvo
+                if alvo in novas and nomes[chave(titulo)] == [alvo] and linha.endswith('\n'):
+                    seguintes = []
+                    for prox in linhas[i+1:]:
+                        if prox.startswith(('collection: ', 'game: ')):
+                            break
+                        seguintes.append(prox)
+                    if not any(x.startswith('release:') for x in seguintes):
+                        quebra = '\r\n' if linha.endswith('\r\n') else '\n'
+                        linhas[i] = prefixo + sep + alvo + quebra + 'release: ' + datas_xml[alvo] + quebra
+                        eventos.append(['txt-data', alvo, datas_xml[alvo]])
+                        continue
             elif valor not in datas_xml:
                 eventos.append(['revisar-txt', valor])
         elif prefixo == 'release' and valor == '0000-00-00' and alvo in datas_xml:
