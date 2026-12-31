@@ -15,6 +15,7 @@
 | [Contrato do Windows](adendo-07.md) | 196c8ca89c4d0a7c837597a53535a158e2b19764b51c7205a1b7ba524ae5e64e |
 | [Contexto do launcher](adendo-08.md) | 9db4c2376f4e071ef98abb9ca0ba5ce5d2f3ad973a8d358f9c0aa16d3c2fcd45 |
 | [Integração no Batocera 44](adendo-09.md) | 02fa7c1ffd5e9d26e212b40e390496fd58126e7f422ba56a786221c6de362cd1 |
+| [Homologação automatizada](adendo-10.md) | 0095e7a798b0a6a321eae1a72d0be6fc92da8f1db00b7a97da3a87f6df7a7bf4 |
 
 Base de execução `7e0d018bce` em dev. A remoção de Atari já constava de origin/dev antes do pedido. Sem alteração dessa árvore. Sem recusas locais. Gate oficial de código confirmou a autorização antes do arquivamento da FT normativa. O volume exFAT exige captura documental sem link físico.
 

@@ -1,0 +1,1 @@
+Implemente um script de homologação automatizada no próprio Batocera 44, que verifique a integração do Windows, identifique falhas e gere um relatório de diagnóstico, preservando os originais e respeitando o RCF. Utilize localworker.
