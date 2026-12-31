@@ -550,6 +550,7 @@ rating: 0.60
 collection: nes
 game: SWEET HOME (BR).NES
 file: ./Sweet Home.Nes (BR) [1993].nes.7z
+release: 1989-12-15
 developer: CAPCOM
 publisher: CAPCOM
 genre: JOGOS DE RPG

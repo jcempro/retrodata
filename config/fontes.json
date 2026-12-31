@@ -7,6 +7,114 @@
       "titulo": "Phantom Breaker - Battle Grounds Ultimate (BR)",
       "origem": "https://store.steampowered.com/app/2067350/",
       "data": "2025-04-17"
+    },
+    {
+      "sistema": "snes",
+      "id": "19125",
+      "titulo": "MAGICAL POP'N [19125]",
+      "caminho": "./Magical Pop'n [19125].7z",
+      "origem": "https://www.wikidata.org/wiki/Q11340202",
+      "plataforma": "Q183259",
+      "regiao": "jp",
+      "pais": "Q17",
+      "wiki": "en",
+      "artigo": "Magical Pop'n",
+      "revisao": 2571178673,
+      "data": "1995-03-10"
+    },
+    {
+      "sistema": "snes",
+      "id": "64980",
+      "titulo": "SHIN KIDOU SENKI GUNDAM W - ENDLESS DUEL [64980].SMC",
+      "caminho": "./Shin Kidou Senki Gundam W - Endless Duel.Smc [64980].smc.7z",
+      "origem": "https://www.wikidata.org/wiki/Q2440245",
+      "plataforma": "Q183259",
+      "regiao": "jp",
+      "pais": "Q17",
+      "wiki": "en",
+      "artigo": "Shin Kidō Senki Gundam Wing: Endless Duel",
+      "revisao": 2570000767,
+      "data": "1996-03-29"
+    },
+    {
+      "sistema": "nes",
+      "id": "1993",
+      "titulo": "SWEET HOME (BR).NES",
+      "caminho": "./Sweet Home.Nes (BR) [1993].nes.7z",
+      "origem": "https://www.wikidata.org/wiki/Q1523333",
+      "plataforma": "Q491640",
+      "regiao": "jp",
+      "pais": "Q17",
+      "wiki": "en",
+      "artigo": "Sweet Home (video game)",
+      "revisao": 2572006929,
+      "data": "1989-12-15"
+    },
+    {
+      "sistema": "snes",
+      "id": "38819",
+      "titulo": "THE GREAT BATTLE 3 [38819].SMC",
+      "caminho": "./The Great Battle 3.Smc [38819].smc.7z",
+      "origem": "https://www.wikidata.org/wiki/Q11306510",
+      "plataforma": "Q183259",
+      "regiao": "jp",
+      "pais": "Q17",
+      "wiki": "ja",
+      "artigo": "ザ・グレイトバトルIII",
+      "revisao": 2571183163,
+      "data": "1993-03-26"
+    },
+    {
+      "sistema": "snes",
+      "id": "38820",
+      "titulo": "THE GREAT BATTLE 4 [38820].SMC",
+      "caminho": "./The Great Battle 4.Smc [38820].smc.7z",
+      "origem": "https://www.wikidata.org/wiki/Q11306513",
+      "plataforma": "Q183259",
+      "regiao": "jp",
+      "pais": "Q17",
+      "wiki": "ja",
+      "artigo": "ザ・グレイトバトルIV",
+      "revisao": 2575310027,
+      "data": "1994-12-17"
+    },
+    {
+      "sistema": "snes",
+      "id": "38822",
+      "titulo": "THE GREAT BATTLE 5 [38822].SMC",
+      "caminho": "./The Great Battle 5.Smc [38822].smc.7z",
+      "origem": "https://www.wikidata.org/wiki/Q11306515",
+      "plataforma": "Q183259",
+      "regiao": "jp",
+      "pais": "Q17",
+      "wiki": "ja",
+      "artigo": "ザ・グレイトバトルV",
+      "revisao": 2573810181,
+      "data": "1995-12-22"
+    },
+    {
+      "sistema": "windows",
+      "id": "322492",
+      "titulo": "NEVER ALONE (BR)",
+      "caminho": "./Never Alone (BR)/Never Alone (BR) [322492].pc",
+      "origem": "https://store.steampowered.com/app/295790/",
+      "data": "2014-11-18"
+    },
+    {
+      "sistema": "windows",
+      "id": "",
+      "titulo": "TUNIC (BR)",
+      "caminho": "./Tunic (BR)/Tunic (BR).pc",
+      "origem": "https://store.steampowered.com/app/553420/",
+      "data": "2022-03-16"
+    },
+    {
+      "sistema": "windows",
+      "id": "355028",
+      "titulo": "WULVERBLADE (USA)",
+      "caminho": "./Wulverblade (USA)/Wulverblade (USA) [355028].pc",
+      "origem": "https://store.steampowered.com/app/587180/",
+      "data": "2018-01-30"
     }
   ]
 }

@@ -524,6 +524,7 @@ rating: 0.80
 collection: snes
 game: MAGICAL POP'N [19125]
 file: ./Magical Pop'n [19125].7z
+release: 1995-03-10
 developer: POLESTAR
 publisher: PACK IN VIDEO
 genre: PLATAFORMA
@@ -697,6 +698,7 @@ rating: 0.60
 collection: snes
 game: SHIN KIDOU SENKI GUNDAM W - ENDLESS DUEL [64980].SMC
 file: ./Shin Kidou Senki Gundam W - Endless Duel.Smc [64980].smc.7z
+release: 1996-03-29
 developer: NATSUME
 publisher: BANDAI
 genre: LUTA / 2D, LUTA
@@ -1145,6 +1147,7 @@ rating: 0.60
 collection: snes
 game: THE GREAT BATTLE 3 [38819].SMC
 file: ./The Great Battle 3.Smc [38819].smc.7z
+release: 1993-03-26
 developer: SUN L
 publisher: BANPRESTO
 genre: BRIGA DE RUA
@@ -1169,6 +1172,7 @@ rating: 0.60
 collection: snes
 game: THE GREAT BATTLE 4 [38820].SMC
 file: ./The Great Battle 4.Smc [38820].smc.7z
+release: 1994-12-17
 developer: SUN L
 publisher: BANPRESTO
 genre: BRIGA DE RUA
@@ -1193,6 +1197,7 @@ rating: 0.80
 collection: snes
 game: THE GREAT BATTLE 5 [38822].SMC
 file: ./The Great Battle 5.Smc [38822].smc.7z
+release: 1995-12-22
 developer: SUN L
 publisher: BANPRESTO
 genre: BRIGA DE RUA

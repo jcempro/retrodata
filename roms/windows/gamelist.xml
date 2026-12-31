@@ -248,6 +248,7 @@
     <mix>./media/image/Never Alone (Br)-5AB5EF266684.png</mix>
     <fanart>./media/fanart/Never Alone (Br)-0658A4222A75.jpg</fanart>
     <titleshot>./media/image/Never Alone (Br)-B18710DA7D04.jpg</titleshot>
+    <releasedate>20141118T000000</releasedate>
   </game>
   <game id="81459">
     <path>./Phantom Breaker Battle Grounds Ultimate (BR)/Phantom Breaker - Battle Grounds Ultimate (BR) [81459].pc</path>
@@ -424,6 +425,7 @@ TENHA CORAGEM, PEQUENO! - MERGULHE EM COMBATES TÉCNICOS VARIADOS. DESVIE, BLOQU
     <cartridge>./media/image/Tunic (Br)-A293D45E6243.png</cartridge>
     <mix>./media/image/Tunic (Br)-9A02A5868CB7.png</mix>
     <fanart>./media/fanart/Tunic (Br)-FC399DCFE98E.jpg</fanart>
+    <releasedate>20220316T000000</releasedate>
   </game>
   <game id="355028">
     <path>./Wulverblade (USA)/Wulverblade (USA) [355028].pc</path>
@@ -441,5 +443,6 @@ TENHA CORAGEM, PEQUENO! - MERGULHE EM COMBATES TÉCNICOS VARIADOS. DESVIE, BLOQU
     <wheel>./media/image/Wulverblade (USA)-155A26815C2B.png</wheel>
     <screenshot>./media/screenshots/Wulverblade (USA)-2D5E112591D9.jpg</screenshot>
     <mix>./media/image/Wulverblade (USA)-CB5AC2CB0C21.png</mix>
+    <releasedate>20180130T000000</releasedate>
   </game>
 </gameList>

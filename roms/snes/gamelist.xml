@@ -612,6 +612,7 @@
     <boxback>./media/image/Magical Pop'n-7A8CCF365F47.png</boxback>
     <extra1>./media/extras/Magical Pop'n [19125]-extra1.png</extra1>
     <bezel>./media/image/Magical Pop'n-36FC3A41394A.png</bezel>
+    <releasedate>19950310T000000</releasedate>
   </game>
   <game id="2159">
     <path>./Mega Man X.Sfc [2159].sfc.7z</path>
@@ -805,6 +806,7 @@
     <boxback>./media/image/Shin Kidou Senki Gundam W - Endless Duel.Smc-47FF4F873B7B.png</boxback>
     <extra1>./media/extras/Shin Kidou Senki Gundam W - Endless Duel [64980].smc-extra1.png</extra1>
     <bezel>./media/image/Shin Kidou Senki Gundam W - Endless Duel.Smc-DD2C03B3E5F2.png</bezel>
+    <releasedate>19960329T000000</releasedate>
   </game>
   <game id="2242">
     <path>./Skyblazer.Sfc [2242].sfc.7z</path>
@@ -1318,6 +1320,7 @@
     <titleshot>./media/image/The Great Battle 3.Smc-84EDCEF35A2C.png</titleshot>
     <boxback>./media/image/The Great Battle 3.Smc-557C4709A81B.png</boxback>
     <extra1>./media/extras/The Great Battle 3 [38819].smc-extra1.png</extra1>
+    <releasedate>19930326T000000</releasedate>
   </game>
   <game id="38820">
     <path>./The Great Battle 4.Smc [38820].smc.7z</path>
@@ -1346,6 +1349,7 @@
     <boxback>./media/image/The Great Battle 4.Smc-B43362CCF175.png</boxback>
     <extra1>./media/extras/The Great Battle 4 [38820].smc-extra1.png</extra1>
     <bezel>./media/image/The Great Battle 4.Smc-2B2E7F4077CF.png</bezel>
+    <releasedate>19941217T000000</releasedate>
   </game>
   <game id="38822">
     <path>./The Great Battle 5.Smc [38822].smc.7z</path>
@@ -1373,6 +1377,7 @@
     <titleshot>./media/image/The Great Battle 5.Smc-C9ABEC2CDE86.png</titleshot>
     <boxback>./media/image/The Great Battle 5.Smc-AEAED24D526F.png</boxback>
     <extra1>./media/extras/The Great Battle 5 [38822].smc-extra1.png</extra1>
+    <releasedate>19951222T000000</releasedate>
   </game>
   <game id="2189">
     <path>./The Lion King.Smc [2189].smc.7z</path>

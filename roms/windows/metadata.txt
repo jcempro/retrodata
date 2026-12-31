@@ -301,6 +301,7 @@ rating:
 collection: windows
 game: NEVER ALONE (BR)
 file: ./Never Alone (BR)/Never Alone (BR) [322492].pc
+release: 2014-11-18
 developer: 
 publisher: 
 genre: QUEBRA-CABEÇAS, AÇÃO / AVENTURA, AÇÃO
@@ -525,6 +526,7 @@ rating:
 collection: windows
 game: TUNIC (BR)
 file: ./Tunic (BR)/Tunic (BR).pc
+release: 2022-03-16
 developer: TUNIC TEAM
 publisher: FINJI
 genre: ACTION, ADVENTURE
@@ -559,6 +561,7 @@ rating: 0.87
 collection: windows
 game: WULVERBLADE (USA)
 file: ./Wulverblade (USA)/Wulverblade (USA) [355028].pc
+release: 2018-01-30
 developer: DARKWIND MEDIA
 publisher: DARKWIND MEDIA
 genre: ACTION, ADVENTURE, BEAT 'EM UP
