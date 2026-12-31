@@ -331,7 +331,7 @@ genre: AÇÃO
 favorite: false
 description: 
 	"phantom breaker: battle grounds ultimate" é UM beat-'em-up DE rolagem lateral COM O coração DE UM JOGO DE luta, apresentando pixel ART nostálgico E O MAIS recente multijogador online multiplataforma. Experimente A maior E MAIS expansiva entrada DA série "phantom breaker: battle grounds" até hoje!
-release: 0000-00-00
+release: 2025-04-17
 players: 
 x-id: 81459
 assets.boxFront: ./media/image/Phantom Breaker - Battle Grounds Ultimate (Br)-B5487CE3C600.jpg

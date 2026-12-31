@@ -1,0 +1,7 @@
+#!/bin/bash
+# JeanCarloEM · https://github.com/jcempro/retrodata · RCF.md
+# MPL-2.0 https://www.mozilla.org/MPL/2.0/ · Uso sob licença, sem garantia.
+# Encaminha o caminho absoluto do jogo, alvo explícito e argumentos do frontend.
+set -eu
+dir="$(cd -- "$(dirname -- "$0")" && pwd -P)"
+exec "$dir/../windows.launcher.sh" "$dir" "FIGHT_N_RAGE.exe" "$@"

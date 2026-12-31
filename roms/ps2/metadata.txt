@@ -1,6 +1,6 @@
 collection: ps2
 game: Area 51 (USA)
-file: ./Area 51 (USA).chd
+file: ./Area 51 (USA) [22531].chd
 developer: Midway
 publisher: Midway
 genre: Tiro / Tiro Em 1ª Pessoa, Tiro
@@ -1117,7 +1117,7 @@ rating: 0.80
 
 collection: ps2
 game: Viewtiful Joe (USA)
-file: ./Viewtiful Joe (USA).chd
+file: ./Viewtiful Joe (USA) [22453].chd
 developer: Clover
 publisher: Capcom
 genre: Briga de rua
