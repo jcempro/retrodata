@@ -648,13 +648,13 @@
         "system/configs/emulationstation/retrodata_windows.py",
         "tests/test_homologacao.py"
       ],
-      "commit": "",
+      "commit": "1520ef44d2ffc929fbfbab6a5f39890569b02fda",
       "ft": "FT-002",
       "id": "809da9540740bf9edb7b1c6e",
       "line": 111,
       "rcf": "_RCF/sistemas.md",
       "sentenceSha256": "25998e38ef4f8a1cd1b003fe9227af85e166576a6b061d2eda75949a60dbe850",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
