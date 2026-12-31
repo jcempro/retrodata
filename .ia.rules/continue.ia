@@ -12,9 +12,10 @@ aceite=Referências íntegras, testes por sistema, sem perda ou mudança de bin�
   1/2 Proteger scripts e lançadores e testar em cópia isolada [concluído]
   2/2 Conciliar catálogos, derivados e mídias por conteúdo com reserva e repetição [concluído]
 3/3 Integração estendida e aceite no alvo [em andamento]
-  1/3 Conferir DAT de referência, mapas Windows, controles órfãos, datas qualificadas e cópia CCD [concluído]
-  2/3 Esclarecer bloqueio de segurança local de 81459, conjuntos de arcade, CRC e datas restantes [em andamento]
-  3/3 Confirmar DAT instalado e testar frontend, Wine, temas, CCD, saves e emuladores no Batocera 44 [pendente]
+  1/4 Conferir DAT de referência, mapas Windows, controles órfãos, datas qualificadas e cópia CCD [concluído]
+  2/4 Integrar comando do Windows ao frontend 44 e validar 22 encaminhadores em cópia [concluído]
+  3/4 Esclarecer bloqueio de segurança local de 81459, conjuntos de arcade, CRC e datas restantes [em andamento]
+  4/4 Confirmar DAT instalado e testar frontend, Wine, temas, CCD, saves e emuladores no Batocera 44 [pendente]
 decisoes=Scripts determinísticos. Wikidata e Steam opcionais. LocalWorker em leitura para ambiguidades. Preservar os originais e manter Atari fora dos commits. Sem merge antes da homologação.
-verificacoes=28 testes, 44 requisitos, 22 mapas conferidos, um ID excluído, 188 controles em reserva, 26 datas em revisão. Evidências em .ia.rules/state/requests/FT-002/validacao-02.md.
-proximo=Manter o ID 81459 sem execução até análise de segurança. Confirmar despachante e núcleos no alvo e comparar pendências sem substituir originais.
+verificacoes=34 testes, 45 requisitos, 22 mapas e 22 encaminhamentos em cópia. Evidências em .ia.rules/state/requests/FT-002/windows-44.md e validacao-02.md. 188 controles em reserva e 26 datas pendentes.
+proximo=Preservar suspensão do ID 81459. Confirmar no aparelho versão, instalação da ponte e runner com --verificar. Homologar controles, som, vídeo, saves e saída pelo menu.

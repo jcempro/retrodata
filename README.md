@@ -29,7 +29,7 @@ O resultado depende dos sistemas disponíveis. A presença do XML em um clone n�
 
 ## Windows
 
-O [contrato local de acionamento](_RCF/sistemas.md) segue o caminho do catálogo ao arquivo Bash `.pc`, ao [windows.launcher.sh](roms/windows/windows.launcher.sh) e ao Wine. Os mapas `.sha256.json` são usados pela [conferência de integridade](scripts/windows_pc.py). Há exemplos de chamada, parâmetros, prefixos, controles opcionais e tratamento de falha. A compatibilidade do despachante depende da configuração no aparelho.
+O [contrato local de acionamento](_RCF/sistemas.md) segue o caminho do catálogo ao arquivo Bash `.pc`, ao [windows.launcher.sh](roms/windows/windows.launcher.sh) e ao Wine. Os mapas `.sha256.json` são usados pela [conferência de integridade](scripts/windows_pc.py). Há exemplos de chamada, parâmetros, prefixos, controles opcionais e tratamento de falha. O [complemento do EmulationStation](system/configs/emulationstation/es_systems_retrodata.cfg) envia os encaminhadores locais ao emulador `sh` por meio do `batocera-launch`. Consulte a [ativação e o diagnóstico no Batocera 44](MANUTENCAO.md#ativação-no-batocera-44) antes de sincronizar o aparelho.
 
 ## Documentação e manutenção
 

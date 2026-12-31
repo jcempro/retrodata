@@ -57,6 +57,25 @@ Os lançadores Bash de Windows precisam do despachante instalado no alvo. Config
 
 Consulte o [RCF](RCF.md) e a [validação da FT-002](.ia.rules/state/requests/FT-002/validacao.md).
 
+## Ativação no Batocera 44
+
+A árvore do projeto representa o conteúdo de `/userdata`. O [complemento de sistema](system/configs/emulationstation/es_systems_retrodata.cfg) troca apenas o comando de `windows` e usa o [despachante](system/configs/emulationstation/retrodata_windows.py). Não substitua `/usr/share/emulationstation/es_systems.cfg`. Se existir outro comando personalizado para Windows, compare as configurações antes de ativar a ponte.
+
+1. Com o frontend parado, preserve uma cópia de quaisquer arquivos homônimos no aparelho. Sincronize primeiro `roms/windows/windows.launcher.sh`, os arquivos `.pc` do catálogo, `gamelist.xml` e `system/configs/emulationstation/retrodata_windows.py` nos caminhos correspondentes de `/userdata`. Preserve os jogos e saves. O arquivo Bash compartilhado precisa ser executável na montagem. O Git já registra o modo `100755`. Se a montagem for `noexec`, o diagnóstico recusará a ativação.
+2. Coloque `system/configs/emulationstation/es_systems_retrodata.cfg` no mesmo diretório do despachante por último. Uma sincronização que leve apenas a pasta `roms` não instala o complemento.
+3. Na instalação de destino, execute a conferência abaixo. Ela não inicia jogos, não cria prefixos e não carrega `config.sh`.
+
+```sh
+/usr/bin/python3 -I -B /userdata/system/configs/emulationstation/retrodata_windows.py --verificar
+```
+
+O diagnóstico verifica versão, configuração de Windows, presença do comando nativo e do emulador `sh`, modelo de cada arquivo e resolução do Wine. Código 0 indica verificações locais aprovadas. Código 3 indica entradas pendentes. O ID 81459 continua suspenso por segurança. Código 1 indica erro de instalação ou configuração. As definições nativas de pasta e de extensão são preservadas. Se a varredura também mostrar EXEs internos, escolha o `.pc`. A ponte recusa esses EXEs em pastas gerenciadas para não contornar o encaminhador.
+
+4. Reinicie o EmulationStation para recarregar a configuração. Em perfil de teste, abra pelo menu um jogo confiável já validado. Confira `launch.log` na pasta do título. A sessão nova deve registrar `[ROTA]`, `[WINE]` e `[RUN]`. Compare horários para não confundir o resultado com o de uma sessão antiga. Confira imagem, áudio, controle, saída para o menu e retomada do save em perfil separado. A configuração de controle é enviada ao `batocera-launch`. O emulador `sh` usa seu próprio tratamento de saída e não reproduz todas as opções do gerador Wine.
+5. Se houver regressão, retire somente `es_systems_retrodata.cfg` do conjunto de arquivos com extensão `.cfg`, restaure os arquivos anteriores que foram trocados e reinicie o frontend. O comando padrão volta a reger Windows. O retorno ao padrão não interpreta os arquivos Bash como pastas de jogo.
+
+[Relatório de integração e fontes da versão 44](.ia.rules/state/requests/FT-002/windows-44.md)
+
 ## Verificar Windows sem iniciar jogos
 
 O [contrato do Windows](_RCF/sistemas.md) contém o caminho exato, o exemplo de `.pc` e o formato do JSON. Execute `python -B -X utf8 scripts/windows_pc.py --detalhes --excluir-id 81459` para verificar o perfil desta instalação sem ler o executável sinalizado pelo Windows. O código 3 indica pendência. O número é o ID local do jogo, distinto do AppID. O parâmetro `--excluir-id` é repetível.
