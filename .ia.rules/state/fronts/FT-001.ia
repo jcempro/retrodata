@@ -1,5 +1,0 @@
-FT-001|nome=Contrato do acervo Batocera|tipo=implementacao_normativa|escopo=Técnico|criado_em=2026-12-31T15:10:18Z|prioridade=alta|status=concluido|validacao=pendente
-origem=.ia.rules/state/requests/FT-001/registro.md
-objetivo=Contrato e diagnóstico do acervo Batocera.
-resultado=RCF.md e README.md em b75c059804. Rastreio de 42 requisitos. Provas em .ia.rules/state/requests/FT-001/validacao.md.
-proximo=Validação do desenvolvedor. Preservar as 14 ausências locais de Atari e não iniciar FT-002 sem autorização própria.

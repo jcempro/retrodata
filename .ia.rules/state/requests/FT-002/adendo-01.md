@@ -1,0 +1,1 @@
+Identifque pontos de melhorias, features uteis que poderiam ser adicionadas.

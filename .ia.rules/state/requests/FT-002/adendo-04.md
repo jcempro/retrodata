@@ -1,0 +1,1 @@
+plataformas já existem a lista no próprio repositório, consulte.

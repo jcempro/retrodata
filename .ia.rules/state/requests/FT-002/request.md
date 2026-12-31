@@ -1,0 +1,2 @@
+Aprovo o RCF e autorizo a execução da FT-002. Prossiga com a regularização das inconsistências identificadas, respeitando a governança, preservando os ativos originais e mantendo as exclusões do Atari fora dos commits.
+Também faça refinamentos e aprimoramentos nos scripts, na forma como atuam, e nas políticas e lacunas que visam justamente manter assets unicos, evitando duplicidades, pois ainda há geração dubia/duplicada, ou repetida em pastas distintas.

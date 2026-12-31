@@ -1,0 +1,12 @@
+{
+  "schema": "agents-feature-history-index/v1",
+  "entries": [
+    {
+      "id": "FT-001",
+      "name": "Contrato do acervo Batocera",
+      "path": ".ia.rules/state/history/FT-001.ia",
+      "sha256": "c540885e020410fef819dd014f1fbf7ab38c0370cc7e5d9a4033aed43183283b",
+      "state": "validada"
+    }
+  ]
+}
