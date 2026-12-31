@@ -1,0 +1,672 @@
+{
+  "format": "agents-rcf-trace/v1",
+  "schema": 1,
+  "entries": [
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "roms/atari2600/gamelist.xml",
+        "roms/fbneo/gamelist.xml",
+        "roms/megadrive/gamelist.xml",
+        "roms/n64/gamelist.xml",
+        "roms/nes/gamelist.xml",
+        "roms/ps2/gamelist.xml",
+        "roms/psx/gamelist.xml",
+        "roms/snes/gamelist.xml",
+        "roms/windows/gamelist.xml"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "2eb1b6e2647b918d2d008655",
+      "line": 8,
+      "rcf": "_RCF/catalogos.md",
+      "sentenceSha256": "86d7be52a7a245655f5c735ea9e05f5910ab97edae1959133386418ca0e736b5",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "roms/atari2600/gamelist.xml",
+        "roms/fbneo/gamelist.xml",
+        "roms/megadrive/gamelist.xml",
+        "roms/n64/gamelist.xml",
+        "roms/nes/gamelist.xml",
+        "roms/ps2/gamelist.xml",
+        "roms/psx/gamelist.xml",
+        "roms/snes/gamelist.xml",
+        "roms/windows/gamelist.xml"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "9b5a251ed4c78e88e7282177",
+      "line": 10,
+      "rcf": "_RCF/catalogos.md",
+      "sentenceSha256": "c4a85057b56a807aaa087bf342d45c84d41d00cda89610719542f05e59012d32",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "roms/atari2600/gamelist.xml",
+        "roms/fbneo/gamelist.xml",
+        "roms/megadrive/gamelist.xml",
+        "roms/n64/gamelist.xml",
+        "roms/nes/gamelist.xml",
+        "roms/ps2/gamelist.xml",
+        "roms/psx/gamelist.xml",
+        "roms/snes/gamelist.xml",
+        "roms/windows/gamelist.xml"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "8b944c0ebe4f2fb904cdc253",
+      "line": 12,
+      "rcf": "_RCF/catalogos.md",
+      "sentenceSha256": "b68ffe8c07860dd201cd95a952dc24a45f0dd8efce649a7e589c50f36d57c66f",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "roms/atari2600/gamelist.xml",
+        "roms/fbneo/gamelist.xml",
+        "roms/megadrive/gamelist.xml",
+        "roms/n64/gamelist.xml",
+        "roms/nes/gamelist.xml",
+        "roms/ps2/gamelist.xml",
+        "roms/psx/gamelist.xml",
+        "roms/snes/gamelist.xml",
+        "roms/windows/gamelist.xml"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "d4643472d9bb17797863ad40",
+      "line": 14,
+      "rcf": "_RCF/catalogos.md",
+      "sentenceSha256": "bea05fcbacc9cc4c717c1d4d5746e5283aeb4c279525861b8398dafbe5acd606",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "roms/atari2600/gamelist.xml",
+        "roms/fbneo/gamelist.xml",
+        "roms/megadrive/gamelist.xml",
+        "roms/n64/gamelist.xml",
+        "roms/nes/gamelist.xml",
+        "roms/ps2/gamelist.xml",
+        "roms/psx/gamelist.xml",
+        "roms/snes/gamelist.xml",
+        "roms/windows/gamelist.xml"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "4b9fb2e3ff6397abf06fe918",
+      "line": 18,
+      "rcf": "_RCF/catalogos.md",
+      "sentenceSha256": "185f79f364425ad01a28bd49921ac21d952e045abc58baa60ce76895e6514004",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "roms/atari2600/gamelist.xml",
+        "roms/fbneo/gamelist.xml",
+        "roms/megadrive/gamelist.xml",
+        "roms/n64/gamelist.xml",
+        "roms/nes/gamelist.xml",
+        "roms/ps2/gamelist.xml",
+        "roms/psx/gamelist.xml",
+        "roms/snes/gamelist.xml",
+        "roms/windows/gamelist.xml"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "06c85b0bf1a6b20c6edd3f76",
+      "line": 20,
+      "rcf": "_RCF/catalogos.md",
+      "sentenceSha256": "e97a748936d7c8a01ccabba0306357c4867c3a8ca8079b27f54f79ba1271079f",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "roms/atari2600/gamelist.xml",
+        "roms/fbneo/gamelist.xml",
+        "roms/megadrive/gamelist.xml",
+        "roms/n64/gamelist.xml",
+        "roms/nes/gamelist.xml",
+        "roms/ps2/gamelist.xml",
+        "roms/psx/gamelist.xml",
+        "roms/snes/gamelist.xml",
+        "roms/windows/gamelist.xml"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "f0d69830b843f23c195e6b38",
+      "line": 22,
+      "rcf": "_RCF/catalogos.md",
+      "sentenceSha256": "d3eecec9e6830ce520a21a515b8f764d23899b8f34804161d7b6ad1919a16a01",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "roms/atari2600/gamelist.xml",
+        "roms/fbneo/gamelist.xml",
+        "roms/megadrive/gamelist.xml",
+        "roms/n64/gamelist.xml",
+        "roms/nes/gamelist.xml",
+        "roms/ps2/gamelist.xml",
+        "roms/psx/gamelist.xml",
+        "roms/snes/gamelist.xml",
+        "roms/windows/gamelist.xml"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "8123516fa8c54e1c7ed6ecfa",
+      "line": 26,
+      "rcf": "_RCF/catalogos.md",
+      "sentenceSha256": "898583378d7bdf2ea36df8e1c8b9e9ecfcb01419c6e298e630b0c041860d8c13",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/atari2600/atari2600_gamestick.csv",
+        "roms/atari2600/gamelist.xml",
+        "roms/fbneo/fbneo_gamestick.csv",
+        "roms/fbneo/gamelist.xml",
+        "roms/megadrive/gamelist.xml",
+        "roms/megadrive/megadrive_gamestick.csv",
+        "roms/n64/gamelist.xml",
+        "roms/n64/n64_gamestick.csv",
+        "roms/nes/gamelist.xml",
+        "roms/nes/nes_gamestick.csv",
+        "roms/ps2/gamelist.xml",
+        "roms/ps2/ps2_gamestick.csv",
+        "roms/psx/gamelist.xml",
+        "roms/psx/psx_gamestick.csv",
+        "roms/snes/gamelist.xml",
+        "roms/snes/snes_gamestick.csv",
+        "roms/windows/gamelist.xml",
+        "roms/windows/windows_gamestick.csv"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "433a14fab31b0a7b40dca93a",
+      "line": 28,
+      "rcf": "_RCF/catalogos.md",
+      "sentenceSha256": "25641535889bd885fa180f70824980d85c0ba7fad6a591e9f11ff7078a5c6742",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".gitignore",
+        "roms/NormalizaNomesROMs.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "1e2ce6b8c7646561747de616",
+      "line": 17,
+      "rcf": "_RCF/estrutura.md",
+      "sentenceSha256": "48d5f8680b16143b768dd90d6027c568d253522bdaaf2ae04222c2384abc71d1",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".gitignore",
+        "roms/NormalizaNomesROMs.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "09acbb0018b70f970a7fc150",
+      "line": 19,
+      "rcf": "_RCF/estrutura.md",
+      "sentenceSha256": "220ae3ddcb5f2e7c637147341fae728222504820c6499c4bde384f3833fe604b",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "media/musics/.gitkeep",
+        "music/.gitkeep",
+        "system/batocera.conf"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "cd2d76077f084fff6900842a",
+      "line": 21,
+      "rcf": "_RCF/estrutura.md",
+      "sentenceSha256": "d76f90266511a92b697e155b58993e58424af7345e767908675b8642fc1da0c8",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".gitignore",
+        "roms/NormalizaNomesROMs.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "326e62c25f1da6919ca85ac5",
+      "line": 25,
+      "rcf": "_RCF/estrutura.md",
+      "sentenceSha256": "12ac717777cb662817a7c464ab5189586a60ffc9398e082d53994787c46450aa",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".gitignore",
+        "roms/NormalizaNomesROMs.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "accd5e3a983e5c70b99f9a95",
+      "line": 27,
+      "rcf": "_RCF/estrutura.md",
+      "sentenceSha256": "d445bf703406da1a3fe891385eb55a5b53404d5524a909fc5c9c3df87abbc980",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".gitignore",
+        "roms/NormalizaNomesROMs.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "f92b2b50183468766710d36a",
+      "line": 29,
+      "rcf": "_RCF/estrutura.md",
+      "sentenceSha256": "f85f8c80675d8d4b7a2fdc07e7981cd4a5397ac95a7035a402824a331c76d0f9",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".gitignore",
+        "roms/NormalizaNomesROMs.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "892bbf8354a4d75137bd0d27",
+      "line": 31,
+      "rcf": "_RCF/estrutura.md",
+      "sentenceSha256": "8fe493b13372a7da60fad4cc68910f9936cae0eba446dacb6102ab5f932b7050",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".gitignore",
+        "roms/NormalizaNomesROMs.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "157fca3011c8cf88142ae9dd",
+      "line": 33,
+      "rcf": "_RCF/estrutura.md",
+      "sentenceSha256": "177981eed34465182be4a11c553cbb6386426316b536a229b294dbbbb7c1e7b8",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "roms/bindBRs.ps1",
+        "roms/brs.json"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "5dee8fd0031e37b1cce72131",
+      "line": 10,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "8cc5d532a504504762f8abcad6cea2c893eaf4ce94888f1f7467397ca3fc67b5",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "roms/bindBRs.ps1",
+        "roms/brs.json"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "85b3362dc3aed0fe7d5675eb",
+      "line": 12,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "832e6f9ea93b94024052a2486102bae1292d790132c570a21e1dbaa3d7133e35",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "30018446d3f026aa42e76175",
+      "line": 25,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "661290252de3410bb695b1b91c60a723f024d7157c02be65870dcce83dc119c7",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "8b8e0de0c8d5a6f1d4e4a464",
+      "line": 27,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "8df399e08b3e5b3801c01989d235a84c6432634e57c9453cd2e2a08b2a076c05",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "e86a3e0f8a0a67e9c78286a7",
+      "line": 29,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "cf44912c1de821fa91fc3f0ef4ae37c5831fd9f1d9c0e8ec8db3643ca6a64d5d",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "fac9e3cc7b983af737e0a871",
+      "line": 31,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "55e8f4ac2f0b3d66a9f29715c09864b4e98891ac498190bec1a75f884a07fa52",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "2d5c2e0fb8876f1dd11ab417",
+      "line": 33,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "6913fbb99a3dfb04795f4f2142668e731d6f6c50ccd786da2d7a70be7994b8e8",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "4b9b55bccd102eff35182983",
+      "line": 35,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "5bf4c52b20d01395b626494eaaf46ae8e93f4c5a25ac56dd4b7f6f0669680e37",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "roms/fbneo/rename.neogeo.ps1"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "d2c34039f2189e2949ff1b8f",
+      "line": 39,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "0b3ecbfad6bfdb0bf1650565054745eef0aac543be46cf1096907879d26def9f",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/ps2/gamelist.xml",
+        "roms/utilitários-conversor/CUE-GDI-ISO to CHD.bat"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "101be06af7b295a7699610f7",
+      "line": 41,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "ad0ec0b35dcf7134f931ddae33e3d69877b8574e3d20df12b04142b60b184590",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/windows/gamelist.xml",
+        "roms/windows/windows.launcher.sh"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "be221fe6743e49c8d3094f5a",
+      "line": 43,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "315ff81111dc9f5e9cb8ed742b67fdb8529d08aef04caf0d0c392c46d0314f23",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "system/batocera.conf"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "58a1a8c38b3c010e7c3ab0af",
+      "line": 6,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "1aebf08c4dc76b42786251d1454dcbc04c1b82a1ae4451b18aadf3b1879f7e66",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "system/batocera.conf"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "87a46c160edc06925640b42e",
+      "line": 8,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "1f7fa8f8a75b1843c24cd372bb2865c69fa4f026cf17fed33c7ad4e64213d93f",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "system/batocera.conf"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "abcf20664e88cc37a6442464",
+      "line": 10,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "7af21ce05d782b6db49db4b8fad71f942460b894da17866344b59021c96a23af",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/atari2600/gamelist.xml",
+        "roms/fbneo/gamelist.xml",
+        "roms/megadrive/gamelist.xml",
+        "roms/n64/gamelist.xml",
+        "roms/nes/gamelist.xml",
+        "roms/ps2/gamelist.xml",
+        "roms/psx/gamelist.xml",
+        "roms/snes/gamelist.xml",
+        "roms/windows/gamelist.xml"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "38c2747539e37439e88dc5d3",
+      "line": 22,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "772516a8d250e795fc8edca3532a0e2ab13755ee83ca84c7c065bfd6968504fb",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "roms/fbneo/gamelist.xml"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "14d1a5de309cc7fa30e0c6bf",
+      "line": 24,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "a44ffa77520c2839bbe98b691cb516a1aae1670a8f23ebfe1a9d414665ffcba2",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/ps2/gamelist.xml",
+        "roms/psx/gamelist.xml",
+        "system/batocera.conf"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "ababe3b4aac419a4fe974524",
+      "line": 26,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "5433d6663b35aa935ff8a851a8543b963ca1d56290ab927599b01c5869f9941a",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/windows/gamelist.xml",
+        "roms/windows/windows.launcher.sh"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "79c5ece06ae0945077d14fef",
+      "line": 28,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "184d03f0d79973811d45d8c765fd3ee08ef1204aef04e8db2ce466433c30fc11",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "system/batocera.conf"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "a4c92693665946aa2abfb34c",
+      "line": 32,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "d8b3df1ec4a3aa0ed3fadea5df7a44dd44e3b5857b4de93198924a1cee1ac82a",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "system/batocera.conf"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "e634a0044b8d85ed1246bd89",
+      "line": 34,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "034f1ece61f8fdc54f73f03278c159325d9acad0f168cfd5e8592437bcf49ef6",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "system/batocera.conf"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "5985d5022e98fbd8b935a0d5",
+      "line": 36,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "212b32693c089db725f6fb39b9e60cb3dba33e23cdbe0220c221a77541d2fd20",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "system/batocera.conf"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "812ec32873f2d211204338ee",
+      "line": 19,
+      "rcf": "RCF.md",
+      "sentenceSha256": "280d8a1511c6cac89ce40e92d6ab7ea3cbaea0955cd0d77bbe43a059107fee49",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "system/batocera.conf"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "ef20b93ce87ed0da654e9c73",
+      "line": 21,
+      "rcf": "RCF.md",
+      "sentenceSha256": "cffc399bbe3808d463e82bec395f73f7bbd18d2cb37e166523a1761374daf113",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "roms/NormalizaNomesROMs.ps1",
+        "system/batocera.conf"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "d7ebdfb9b5a51c03895f279d",
+      "line": 23,
+      "rcf": "RCF.md",
+      "sentenceSha256": "d34bfc9f7c9169d208cde65cc35b7778cd4b615babb6bf160a37cb2ac6934deb",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "README.md"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "bb0cfcb48d7f1a18ec6b39b0",
+      "line": 25,
+      "rcf": "RCF.md",
+      "sentenceSha256": "c0b2fbf3c6406e353498af6bc7fb294ffdddbc6e7c9d0bc86873dbc9c4d53596",
+      "state": "pending",
+      "syncCommit": ""
+    }
+  ]
+}

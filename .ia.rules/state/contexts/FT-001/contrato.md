@@ -1,1 +1,0 @@
-2/3 · Norma em andamento sob as regras do mestre após inventário. Traduzir requisitos em RCF.md e módulos por domínio, com guia e diagnóstico histórico. Restringir o delta às superfícies autorizadas, sem implementar código. Entregar à conferência os vínculos de cada regra com artefato e teste.

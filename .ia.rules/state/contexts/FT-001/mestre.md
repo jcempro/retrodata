@@ -1,1 +1,0 @@
-FT-001 · Plano de integração. 1 inventário → 2 contrato → 3 conferência por domínio, publicação em dev e pausa anterior à FT-002. Aplicam-se AGENTS, papel Final, ciclo de solicitação, estado, rastreabilidade, edição normativa, README e RCF. Aceite global pelas nove diretrizes e adendo com delta restrito e diagnóstico sem execução de jogos. A base é 390d2421af.

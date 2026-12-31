@@ -1,0 +1,36 @@
+<!-- JeanCarloEM · https://github.com/jcempro/retrodata · MPL-2.0 https://www.mozilla.org/MPL/2.0/ · Uso e distribuição sob os termos da licença, sem garantia. Referência RCF.md. -->
+# Sistemas, emuladores e BIOS
+
+## Perfil do alvo
+
+**S01.** Antes de alterar formatos ou opções, o perfil DEVE identificar versão do Batocera, arquitetura, dispositivo gráfico, sistema, emulador, núcleo, versão do conjunto quando aplicável e recursos do tema. A versão da governança, o canal de atualização e os arquivos presentes NÃO DEVEM servir como versão do Batocera. [PENDENTE-CODIGO]
+
+**S02.** A [configuração de usuário](https://www.wiki.batocera.org/batocera_conf_syntax) DEVE residir em `system/batocera.conf`. Conferir a opção reconhecida na versão alvo e, onde a chave admitir, a especialização global → sistema → jogo. A sessão de teste DEVE registrar o valor efetivo e eventuais opções transitórias de execução sem persistir ajustes de teste. Preservar comentários, chaves não relacionadas e preferências do usuário. Verificar duplicidade, suporte do núcleo e persistência após reinício. [PENDENTE-CODIGO]
+
+**S03.** Uma mudança de emulador DEVE conservar saves, controles, proporção, idioma, áudio e saída para o menu. Verificar antes e depois o início de um jogo, entrada pelo controle, som, imagem, gravação e retomada em perfil descartável. Falha, núcleo indisponível ou opção ignorada DEVE bloquear a promoção do ajuste e restaurar a configuração anterior. [PENDENTE-CODIGO]
+
+## Sistemas do acervo
+
+| Sistema | Evidência de identificação | Teste decisivo |
+| --- | --- | --- |
+| `megadrive`, `n64`, `nes`, `snes`, `atari2600` | Pasta de sistema e formato interno do cartucho, inclusive em contêiner | Núcleo aceita extensão externa e membro interno. Verificar região, revisão e tradução |
+| `fbneo` | Versão do núcleo, DAT, nome curto e composição do conjunto | Arquivo reconhecido, pais, clones, dispositivos e BIOS disponíveis |
+| `psx` | Disco simples ou conjunto, índice, pistas, região e BIOS | Leitura e troca de disco quando aplicável |
+| `ps2` | Seleção de PCSX2, imagem e firmware compatíveis | Inicialização no dispositivo e região previstos |
+| `windows` | Método de lançamento, executável, prefixo e dependências | Inicialização pelo menu, persistência e encerramento sem afetar outro prefixo |
+
+**S04.** Para cartuchos e novos sistemas, a entrada DEVE corresponder ao diretório e às extensões declaradas no alvo. Conferir membros do arquivo compactado e distinguir suporte, variante, tradução e jogo independente. Arquivo selecionável sem entrada, inclusive duas representações da mesma obra, DEVE ser classificado sem descarte automático. [PENDENTE-CODIGO]
+
+**S05.** [Arcade](https://wiki.batocera.org/arcade) e [FBNeo](https://wiki.batocera.org/systems:fbneo) DEVEM manter nomes curtos exigidos pelo DAT do núcleo, com o título legível no XML. Bloquear normalização genérica de ROMs de arcade. Validar formato real, nomes, tamanhos e checksums internos, modo merged, split ou não mesclado, relações com pais e BIOS. Coincidência parcial, sufixo de ID ou extensão renomeada NÃO DEVE justificar uma conversão. Arquivos de suporte exigidos, como `neogeo.zip` quando aplicável, dependem do local de busca efetivo do núcleo. [PENDENTE-CODIGO]
+
+**S06.** Para [PSX](https://wiki.batocera.org/systems:psx) e [PS2](https://wiki.batocera.org/systems:ps2), o conjunto DEVE preservar ordenação de discos, arquivos de índice e referências a pistas. Em CUE/BIN, verificar cada nome e faixa. Em M3U, cada caminho e sua ordem. Para CHD ou PBP, conferir formato, integridade e suporte do emulador selecionado. Um pacote `.7z` de PSX DEVE ficar sob revisão até comprovar suporte ou preparar uma derivação autorizada. [PENDENTE-CODIGO]
+
+**S07.** Para [Windows](https://wiki.batocera.org/systems:windows), o método padrão de pasta `<jogo>.pc` com `autorun.cmd` e `CMD=` apontando ao executável DEVE ser distinguido de um arquivo Bash com o mesmo sufixo. Integração personalizada exige prova do despachante no alvo, LF, sintaxe válida, caminhos independentes do diretório corrente e argumentos com espaços preservados. Cada jogo DEVE usar prefixo próprio e dependências explícitas. Não executar automaticamente instaladores, arquivos de registro ou comandos locais sem procedência e efeito validados. [PENDENTE-CODIGO]
+
+## Identificação de BIOS
+
+**S08.** O diagnóstico DEVE cruzar [verificação de BIOS do Batocera](https://wiki.batocera.org/add_games_bios), requisitos do núcleo e arquivos existentes. Registrar por requisito sistema, versão, região, obrigatoriedade ou grupo de alternativas, caminho e caixa exatos, algoritmo, referência e valor obtido. MD5 documentado identifica a versão esperada. SHA-256 local controla preservação. Um NÃO DEVE substituir o outro. [PENDENTE-CODIGO]
+
+**S09.** O resultado DEVE discriminar compatível, alternativa aceita, opcional ausente, obrigatório ausente, local divergente, conteúdo divergente ou inconclusivo. Por exemplo, no Batocera 39 o caminho verificado para PS2 é `bios/ps2/ps2-0230a-20080220.bin`. A regra das versões até 38 usa outros caminhos. NVM e MEC, configuração de máquina, bases DAT, patches e arte NÃO DEVEM ser confundidos com o firmware. [PENDENTE-CODIGO]
+
+**S10.** A regularização DEVE aproveitar material legítimo disponível, preservar alternativas e dados mutáveis e repetir a verificação no alvo após ajuste de associação ou localização. Nome igual com bytes distintos, mesma imagem em locais diferentes e ausência de referência confiável DEVEM gerar diagnóstico individual. Nenhuma dessas situações autoriza editar, baixar ou distribuir firmware. [PENDENTE-CODIGO]
