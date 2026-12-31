@@ -627,6 +627,23 @@
     },
     {
       "artifacts": [
+        "roms/windows/windows.launcher.sh",
+        "scripts/verificar_44.py",
+        "system/configs/emulationstation/es_systems_retrodata.cfg",
+        "system/configs/emulationstation/retrodata_windows.py",
+        "tests/test_windows_44.py"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "2b8d2858aa0d2b44a1f2a32c",
+      "line": 105,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "0761ebe970c3cb5030e419c2817df1a9397594a0626cb719ce5af61bb8983acd",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "roms/NormalizaNomesROMs.ps1",
         "system/batocera.conf"
       ],

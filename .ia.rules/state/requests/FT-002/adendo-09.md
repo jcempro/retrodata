@@ -1,0 +1,1 @@
+Verifique se o windows.launcher.sh e os arquivos .pc estão efetivamente integrados ao Batocera 44 e implemente o que faltar para garantir o acionamento correto dos jogos, respeitando o RCF e preservando os originais.
