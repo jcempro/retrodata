@@ -21,6 +21,7 @@ desktop.ini
 
 # Transações locais do acervo, com cópias de segurança e relatórios.
 /.retrodata-local/
+/system/logs/retrodata-windows/
 
 
 # ============================================================================
