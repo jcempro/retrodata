@@ -37,7 +37,7 @@ ALÉM DE VILGAX, VÁRIOS OUTROS VILÕES MEMORÁVEIS ​​DA SÉRIE APARECEM AO 
 release: 2010-03-12
 players: 1
 x-id: 22823
-assets.boxFront: ./media/image/Ben 10 - Alien Force, Vilgax Attacks-9378AE561C57.png
+assets.boxFront: ./media/extras/Ben 10 - Alien Force, Vilgax Attacks [22823]-extra1.png
 assets.boxBack: ./media/image/Ben 10 - Alien Force, Vilgax Attacks-998694C617BB.png
 assets.cartridge: ./media/image/Ben 10 - Alien Force, Vilgax Attacks-743315EF5780.png
 assets.marquee: 
@@ -64,7 +64,7 @@ O JOGADOR POSSUI TRÊS TIPOS DE ATAQUES: LEVES, PESADOS ​​E MOVIMENTOS ESPEC
 release: 2007-11-16
 players: 1-2
 x-id: 22717
-assets.boxFront: ./media/image/Ben 10 - Protector Of Earth-97EA06F40559.png
+assets.boxFront: ./media/extras/Ben 10 - Protector Of Earth [22717]-extra1.png
 assets.boxBack: ./media/image/Ben 10 - Protector Of Earth-08C0997CD88C.png
 assets.cartridge: ./media/image/Ben 10 - Protector Of Earth-B1EC47B89721.png
 assets.marquee: 
@@ -90,7 +90,7 @@ O JOGADOR ASSUME O CONTROLE DE BEN E PODE SE TRANSFORMAR EM UMA INFINIDADE DE AL
 release: 2011-02-11
 players: 1
 x-id: 22869
-assets.boxFront: ./media/image/Ben 10 - Ultimate Alien, Cosmic Destruction-94ED76CB2672.png
+assets.boxFront: ./media/extras/Ben 10 - Ultimate Alien, Cosmic Destruction [22869]-extra1.png
 assets.boxBack: ./media/image/Ben 10 - Ultimate Alien, Cosmic Destruction-25BE9725C15C.png
 assets.cartridge: ./media/image/Ben 10 - Ultimate Alien, Cosmic Destruction-FA990396E812.png
 assets.marquee: 
@@ -116,7 +116,7 @@ SÃO 13 ARMAS DE ÚLTIMA GERAÇÃO DISPONÍVEIS, E O DESTAQUE É O MOTOR FÍSICO
 release: 2006-02-24
 players: 1
 x-id: 22022
-assets.boxFront: ./media/image/Black-6EC952AE9F3E.png
+assets.boxFront: ./media/extras/Black [22022]-extra1.png
 assets.boxBack: ./media/image/Black-EF748D9CD7C1.png
 assets.cartridge: ./media/image/Black-3FF58B44FD95.png
 assets.marquee: ./media/image/Black-CDB24F7EBE56.png
@@ -166,7 +166,7 @@ description:
 release: 2003-02-14
 players: 2
 x-id: 22596
-assets.boxFront: ./media/image/Contra - Shattered Soldier (Br)-6F4F55CD9679.png
+assets.boxFront: ./media/extras/Contra - Shattered Soldier [22596]-extra1.png
 assets.boxBack: ./media/image/Contra - Shattered Soldier (Br)-7B685C1FB55D.png
 assets.cartridge: ./media/image/Contra - Shattered Soldier (Br)-C1A663C01C1F.png
 assets.marquee: 
@@ -192,7 +192,7 @@ A HISTÓRIA DO JOGO FOCA NA DESCOBERTA DE UMA SUBSTÂNCIA CHAMADA MOJO, QUE O DO
 release: 2007-10-12
 players: 1-2
 x-id: 22310
-assets.boxFront: ./media/image/Crash Of The Titans-70CD179BD41A.png
+assets.boxFront: ./media/extras/Crash Of The Titans [22310]-extra1.png
 assets.boxBack: ./media/image/Crash Of The Titans-2E5A12891CB6.png
 assets.cartridge: ./media/image/Crash Of The Titans-F5B9227800CC.png
 assets.marquee: 
@@ -217,7 +217,7 @@ description:
 release: 2004-10-08
 players: 1
 x-id: 22065
-assets.boxFront: ./media/image/Crash Twinsanity-95BAF3A1E33B.png
+assets.boxFront: ./media/extras/Crash Twinsanity [22065]-extra1.png
 assets.boxBack: ./media/image/Crash Twinsanity-3CA3F0423904.png
 assets.cartridge: ./media/image/Crash Twinsanity-7CEEC40E57B1.png
 assets.marquee: 
@@ -243,7 +243,7 @@ NO JOGO, OS JOGADORES ASSUMIRÃO O PAPEL DE REMY E REVIVERÃO ALGUNS DOS MOMENTO
 release: 2007-09-28
 players: 1-4
 x-id: 22255
-assets.boxFront: ./media/image/Disney Pixar Ratatouille-8FBCF021E49C.png
+assets.boxFront: ./media/extras/Disney Pixar Ratatouille [22255]-extra1.png
 assets.boxBack: ./media/image/Disney Pixar Ratatouille-9722EACA851D.png
 assets.cartridge: ./media/image/Disney Pixar Ratatouille-074B87432111.png
 assets.marquee: 
@@ -268,7 +268,7 @@ description:
 release: 2007-04-27
 players: 1
 x-id: 128570
-assets.boxFront: ./media/image/God Of War II-0FFEB9960DB5.png
+assets.boxFront: ./media/extras/God Of War II [128570]-extra1.png
 assets.boxBack: ./media/image/God Of War II-65796D15BAA6.png
 assets.cartridge: ./media/image/God Of War II-376366125DE1.png
 assets.marquee: 
@@ -293,7 +293,7 @@ description:
 release: 2005-07-08
 players: 1
 x-id: 21899
-assets.boxFront: ./media/image/God Of War-E915DE6516A0.png
+assets.boxFront: ./media/extras/God Of War [21899]-extra1.png
 assets.boxBack: ./media/image/God Of War-7A7074D43278.png
 assets.cartridge: ./media/image/God Of War-2E7D7D51B663.png
 assets.marquee: 
@@ -318,7 +318,7 @@ description:
 release: 2004-10-08
 players: 1-2
 x-id: 22764
-assets.boxFront: ./media/image/Gradius V (Br)-4598B794399B.png
+assets.boxFront: ./media/extras/Gradius V (BR)-extra1.png
 assets.boxBack: ./media/image/Gradius V (Br)-B4330586F805.png
 assets.cartridge: ./media/image/Gradius V (Br)-888006E70A78.png
 assets.marquee: 
@@ -343,7 +343,7 @@ description:
 release: 2002-03-22
 players: 1-2
 x-id: 21945
-assets.boxFront: ./media/image/Ico-E733F4FABA4D.png
+assets.boxFront: ./media/extras/Ico [21945]-extra1.png
 assets.boxBack: ./media/image/Ico-2B8ECC789F5A.png
 assets.cartridge: ./media/image/Ico-97BFDA5E5E1D.png
 assets.marquee: ./media/image/Ico-C9D2A6A23AFE.png
@@ -370,7 +370,7 @@ O CLÃ MALIGNO MÃO NEGRA, LIDERADO POR VALMONT — UM HOMEM POSSUÍDO POR UM DE
 release: 2004-10-01
 players: 1
 x-id: 22383
-assets.boxFront: ./media/image/Jackie Chan Adventures-B5222B0FDB6C.png
+assets.boxFront: ./media/extras/Jackie Chan Adventures [22383]-extra1.png
 assets.boxBack: ./media/image/Jackie Chan Adventures-14262C56D1A3.png
 assets.cartridge: ./media/image/Jackie Chan Adventures-07CEC1F9F82B.png
 assets.marquee: 
@@ -420,7 +420,7 @@ description:
 release: 2001-11-09
 players: 1
 x-id: 22356
-assets.boxFront: ./media/image/Klonoa 2 - Lunatea's Veil-64D3101D4542.png
+assets.boxFront: ./media/extras/Klonoa 2 - Lunatea's Veil [22356]-extra1.png
 assets.boxBack: ./media/image/Klonoa 2 - Lunatea's Veil-B7038A1A6666.png
 assets.cartridge: ./media/image/Klonoa 2 - Lunatea's Veil-076D1EE65088.png
 assets.marquee: 
@@ -472,7 +472,7 @@ description:
 release: 2004-02-13
 players: 1
 x-id: 22328
-assets.boxFront: ./media/image/Maximo Vs Army Of Zin-B1BFB001A992.png
+assets.boxFront: ./media/extras/Maximo Vs Army Of Zin [22328]-extra1.png
 assets.boxBack: ./media/image/Maximo Vs Army Of Zin-D092A76D6FA8.png
 assets.cartridge: ./media/image/Maximo Vs Army Of Zin-082D4BF010F9.png
 assets.marquee: 
@@ -498,7 +498,7 @@ description:
 release: 2005-02-11
 players: 1
 x-id: 22378
-assets.boxFront: ./media/image/Mega Man X8-3AED948DE195.png
+assets.boxFront: ./media/extras/Mega Man X8 [22378]-extra1.png
 assets.boxBack: ./media/image/Mega Man X8-47488585D73B.png
 assets.cartridge: ./media/image/Mega Man X8-FD71BF2A6E63.png
 assets.marquee: ./media/image/Mega Man X8-C58C0A4FAAAD.png
@@ -524,7 +524,7 @@ AÇÃO COOPERATIVA PARA DOIS JOGADORES ESTÁ DISPONÍVEL, E O JOGO TAMBÉM OFERE
 release: 2007-07-06
 players: 1-2
 x-id: 22507
-assets.boxFront: ./media/image/Metal Slug Anthology-F469A8998547.png
+assets.boxFront: ./media/extras/Metal Slug Anthology [22507]-extra1.png
 assets.boxBack: ./media/image/Metal Slug Anthology-03E6DFE01B20.png
 assets.cartridge: ./media/image/Metal Slug Anthology-683D7F2A4120.png
 assets.marquee: ./media/image/Metal Slug Anthology-847D24B2096B.png
@@ -550,7 +550,7 @@ O JOGO GIRA EM TORNO DE DOIS MEMBROS DO TEMPLO SHAOLIN: LIU KANG E KUNG LAO, ENQ
 release: 2005-09-30
 players: 1-2
 x-id: 22119
-assets.boxFront: ./media/image/Mortal Kombat - Shaolin Monks-1CAC4D78A47E.png
+assets.boxFront: ./media/extras/Mortal Kombat - Shaolin Monks [22119]-extra1.png
 assets.boxBack: ./media/image/Mortal Kombat - Shaolin Monks-14E6C04C6DC0.png
 assets.cartridge: ./media/image/Mortal Kombat - Shaolin Monks-3E15CEB0335B.png
 assets.marquee: 
@@ -575,7 +575,7 @@ description:
 release: 2004-11-19
 players: 
 x-id: 21908
-assets.boxFront: ./media/image/Need For Speed - Underground 2-B10280DA26B4.png
+assets.boxFront: ./media/extras/Need For Speed - Underground 2 [21908]-extra1.png
 assets.boxBack: ./media/image/Need For Speed - Underground 2-E4AAF5789A1D.png
 assets.cartridge: ./media/image/Need For Speed - Underground 2-BDBE7BFFD89F.png
 assets.marquee: 
@@ -600,7 +600,7 @@ description:
 release: 2005-02-25
 players: 1-2
 x-id: 23060
-assets.boxFront: ./media/image/Neo Contra-8B491CD87974.png
+assets.boxFront: ./media/extras/Neo Contra [23060]-extra1.png
 assets.boxBack: ./media/image/Neo Contra-0D842DAF1CC5.png
 assets.cartridge: ./media/image/Neo Contra-E4FE240BF514.png
 assets.marquee: 
@@ -624,7 +624,7 @@ description:
 	Nicktoons: attack OF THE toybots é UM JOGO DE plataforma DE rolagem lateral. Envolve personagens populares DE várias franquias nicktoons, COMO BOB esponja calça quadrada, timmy turner, jimmy neutron, gir, REN E tak. O professor calamitous alimenta SEU exército alimentando AS fadas COM hambúrgueres DE caranguejo. ISSO FAZ COM QUE ELES emitam UM gás que, quando misturado à energia fantasma, PODE alimentar robôs. Quando patrick STAR E BOB esponja calça quadrada entregam UMA grande quantidade DE hambúrgueres DE caranguejo EM UMA casa, todos são sugados E acidentalmente patrick é levado junto. Depois DE selecionar UM personagem, OS jogadores atravessam O interior DA fábrica DE brinquedos DO professor calamitous PARA lutar contra cópias malignas DE robôs DE SI mesmos.
 players: 2
 x-id: 22988
-assets.boxFront: ./media/image/Nicktoons - Attack Of The Toybots (USA)-F2F3E16C9C4B.png
+assets.boxFront: ./media/extras/Nicktoons - Attack of the Toybots (USA)-extra1.png
 assets.boxBack: ./media/image/Nicktoons - Attack Of The Toybots (USA)-A1129F6D3172.png
 assets.cartridge: ./media/image/Nicktoons - Attack Of The Toybots (USA)-2142C010260C.png
 assets.marquee: ./media/image/Nicktoons - Attack Of The Toybots (USA)-0BE6A3DDA15E.png
@@ -649,7 +649,7 @@ description:
 release: 2006-10-24
 players: 2
 x-id: 22897
-assets.boxFront: ./media/image/Nicktoons - Battle For Volcano Island (USA)-98F74D657852.png
+assets.boxFront: ./media/extras/Nicktoons - Battle for Volcano Island (USA)-extra1.png
 assets.boxBack: ./media/image/Nicktoons - Battle For Volcano Island (USA)-2FC75A5F0284.png
 assets.cartridge: ./media/image/Nicktoons - Battle For Volcano Island (USA)-ED6BC12622FA.png
 assets.marquee: ./media/image/Nicktoons - Battle For Volcano Island (USA)-E05F78F26F3A.png
@@ -674,7 +674,7 @@ description:
 release: 2001-07-06
 players: 1
 x-id: 22049
-assets.boxFront: ./media/image/Onimusha - Warlords-6EC1CBBFEFAA.png
+assets.boxFront: ./media/extras/Onimusha - Warlords [22049]-extra1.png
 assets.boxBack: ./media/image/Onimusha - Warlords-CD52FE9CBD5B.png
 assets.cartridge: ./media/image/Onimusha - Warlords-5BCDD06CD771.png
 assets.marquee: 
@@ -699,7 +699,7 @@ description:
 OS MODOS DE JOGO DISPONÍVEIS INCLUEM ARCADE (COM GRÁFICOS APRIMORADOS) E SATURNO, BEM COMO UM MODO FÁCIL QUE PODE SER CONCLUÍDO EM POUCOS MINUTOS. MODOS DE JOGO E TRAJES ADICIONAIS PODEM SER DESBLOQUEADOS E, COMO BÔNUS COMPLETAMENTE NÃO RELACIONADO, VOCÊ RECEBE UMA VERSÃO EMULADA DO PRIMEIRO JOGO DA SEGA: PERISCOPE, BEM COMO UMA GALERIA DE IMAGENS COMPLETA COM DESIGNS CONCEITUAIS E ARTE PROMOCIONAL.
 players: 1-2
 x-id: 135258
-assets.boxFront: ./media/image/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-0724B75209C5.png
+assets.boxFront: ./media/extras/Sega Ages 2500 Series Vol. 26 - Dynamite Deka [135258]-extra1.png
 assets.boxBack: ./media/image/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-196740D69890.png
 assets.cartridge: ./media/image/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-DB024C1D8164.png
 assets.marquee: ./media/image/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-DA43C704A1CF.png
@@ -724,7 +724,7 @@ description:
 release: 2006-02-17
 players: 1
 x-id: 21887
-assets.boxFront: ./media/image/Shadow Of The Colossus-08F54DBE8A48.png
+assets.boxFront: ./media/extras/Shadow Of The Colossus [21887]-extra1.png
 assets.boxBack: ./media/image/Shadow Of The Colossus-613CC8866581.png
 assets.cartridge: ./media/image/Shadow Of The Colossus-BB90BB75AAD1.png
 assets.marquee: 
@@ -824,7 +824,7 @@ description:
 release: 2007-10-02
 players: 2
 x-id: 22411
-assets.boxFront: ./media/image/Spider-Man - Friend Or Foe-B56A8B378570.png
+assets.boxFront: ./media/extras/Spider-Man - Friend Or Foe [22411]-extra1.png
 assets.boxBack: ./media/image/Spider-Man - Friend Or Foe-38EA4C65B8E0.png
 assets.cartridge: ./media/image/Spider-Man - Friend Or Foe-B7FABC0480E1.png
 assets.marquee: ./media/image/Spider-Man - Friend Or Foe-C81ACA85FE69.png
@@ -849,7 +849,7 @@ description:
 release: 2004-07-09
 players: 1
 x-id: 22100
-assets.boxFront: ./media/image/Spider-Man 2-1FF0CF6E944A.png
+assets.boxFront: ./media/extras/Spider-Man 2 [22100]-extra1.png
 assets.boxBack: ./media/image/Spider-Man 2-B34A4E72A31E.png
 assets.cartridge: ./media/image/Spider-Man 2-044304AA4494.png
 assets.marquee: 
@@ -899,7 +899,7 @@ description:
 release: 2004-04-16
 players: 1-2
 x-id: 127237
-assets.boxFront: ./media/image/Teenage Mutant Ninja Turtles (USA)-717D9E1DC46B.png
+assets.boxFront: ./media/extras/Teenage Mutant Ninja Turtles (USA)-extra1.png
 assets.boxBack: ./media/image/Teenage Mutant Ninja Turtles (USA)-CED04160CA1C.png
 assets.cartridge: ./media/image/Teenage Mutant Ninja Turtles (USA)-3F8167C7AE3C.png
 assets.marquee: ./media/image/Teenage Mutant Ninja Turtles (USA)-87AC35C4EA4E.png
@@ -924,7 +924,7 @@ description:
 release: 2005-02-24
 players: 1-2
 x-id: 21964
-assets.boxFront: ./media/image/Tekken 5-89012ECC8B6C.png
+assets.boxFront: ./media/extras/Tekken 5 [21964]-extra1.png
 assets.boxBack: ./media/image/Tekken 5-F811E615A036.png
 assets.cartridge: ./media/image/Tekken 5-6344775CC623.png
 assets.marquee: 
@@ -1025,7 +1025,7 @@ description:
 release: 2005-10-17
 players: 1-2
 x-id: 22047
-assets.boxFront: ./media/image/The Warriors-5C563C0F818E.png
+assets.boxFront: ./media/extras/The Warriors [22047]-extra1.png
 assets.boxBack: ./media/image/The Warriors-BEB4B03F26E8.png
 assets.cartridge: ./media/image/The Warriors-CBE0CB61F4A1.png
 assets.marquee: ./media/image/The Warriors-6C8AF57B7B56.png
@@ -1075,7 +1075,7 @@ description:
 release: 2005-11-25
 players: 1
 x-id: 22030
-assets.boxFront: ./media/image/True Crime - New York City-D10264A10A9C.png
+assets.boxFront: ./media/extras/True Crime - New York City [22030]-extra1.png
 assets.boxBack: ./media/image/True Crime - New York City-1D2B8D99191A.png
 assets.cartridge: ./media/image/True Crime - New York City-55AF85F839C8.png
 assets.marquee: 
@@ -1102,7 +1102,7 @@ HÁ VÁRIOS TIPOS DE COMBOS E GOLPES ESPECIAIS, ALÉM DE OBJETOS QUE PODEM SER U
 release: 2005-09-13
 players: 1-4
 x-id: 22586
-assets.boxFront: ./media/image/Urban Reign-F489985FA525.png
+assets.boxFront: ./media/extras/Urban Reign [22586]-extra1.png
 assets.boxBack: ./media/image/Urban Reign-3F1E0B7D2670.png
 assets.cartridge: ./media/image/Urban Reign-8F33D2045F78.png
 assets.marquee: 
@@ -1152,7 +1152,7 @@ description:
 release: 2004-10-22
 players: 
 x-id: 22598
-assets.boxFront: ./media/image/X-Men Legends (USA)-E33F53E7F569.png
+assets.boxFront: ./media/extras/X-Men Legends (USA)-extra1.png
 assets.boxBack: ./media/image/X-Men Legends (USA)-79EABB7BB118.png
 assets.cartridge: ./media/image/X-Men Legends (USA)-26E3A98622E7.png
 assets.marquee: 

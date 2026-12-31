@@ -25036,7 +25036,7 @@ assets.marquee: ./media/image/Simpsons-9AC803EF3C3E.png
 assets.screenshot: ./media/screenshots/Simpsons-31BB3B8EBF9C.png
 assets.video: ./media/videos/Simpsons-36AC1220745A.mp4
 assets.logo: ./media/image/Simpsons-9AC803EF3C3E.png
-assets.background: ./media/fanart/Simpsons-DA9D6D081DF0.png
+assets.background: ./media/fanart/Simpsons-DA9D6D081DF0.jpg
 assets.music: 
 assets.titlescreen: ./media/image/Simpsons-91CE5EF61E2C.png
 assets.bezel: ./media/image/Simpsons-47C2F20F8AA7.png

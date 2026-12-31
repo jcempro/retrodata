@@ -27,7 +27,7 @@
     <titleshot>./media/image/Area 51 (USA)-8904C7E68695.png</titleshot>
     <manual>./media/manuals/Area 51 (USA)-49BF360E36AC.pdf</manual>
     <boxback>./media/image/Area 51 (USA)-7C388DB1D3A9.png</boxback>
-    <extra1>./media/extras/Area 51 (USA)-extra1.png</extra1>
+    <extra1>./media/image/Area 51 (USA)-37212BD1FA63.png</extra1>
   </game>
   <game id="22823">
     <path>./Ben 10 - Alien Force, Vilgax Attacks [22823].chd</path>
@@ -45,13 +45,13 @@ ALÉM DE VILGAX, VÁRIOS OUTROS VILÕES MEMORÁVEIS ​​DA SÉRIE APARECEM AO 
     <players>1</players>
     <region>eu</region>
     <lang>it,es,de,fr,en</lang>
-    <image>./media/image/Ben 10 - Alien Force, Vilgax Attacks-9378AE561C57.png</image>
+    <image>./media/extras/Ben 10 - Alien Force, Vilgax Attacks [22823]-extra1.png</image>
     <video>./media/videos/Ben 10 - Alien Force, Vilgax Attacks-4303F3FE1DA1.mp4</video>
-    <thumbnail>./media/image/Ben 10 - Alien Force, Vilgax Attacks-9378AE561C57.png</thumbnail>
-    <boxart>./media/image/Ben 10 - Alien Force, Vilgax Attacks-9378AE561C57.png</boxart>
+    <thumbnail>./media/extras/Ben 10 - Alien Force, Vilgax Attacks [22823]-extra1.png</thumbnail>
+    <boxart>./media/extras/Ben 10 - Alien Force, Vilgax Attacks [22823]-extra1.png</boxart>
     <screenshot>./media/screenshots/Ben 10 - Alien Force, Vilgax Attacks-114C61F42977.png</screenshot>
     <cartridge>./media/image/Ben 10 - Alien Force, Vilgax Attacks-743315EF5780.png</cartridge>
-    <mix>./media/image/Ben 10 - Alien Force, Vilgax Attacks-9378AE561C57.png</mix>
+    <mix>./media/extras/Ben 10 - Alien Force, Vilgax Attacks [22823]-extra1.png</mix>
     <fanart>./media/fanart/Ben 10 - Alien Force, Vilgax Attacks-622B0AE53F45.jpg</fanart>
     <manual>./media/manuals/Ben 10 - Alien Force, Vilgax Attacks-8DE06BE166EF.pdf</manual>
     <boxback>./media/image/Ben 10 - Alien Force, Vilgax Attacks-998694C617BB.png</boxback>
@@ -72,13 +72,13 @@ O JOGADOR POSSUI TRÊS TIPOS DE ATAQUES: LEVES, PESADOS ​​E MOVIMENTOS ESPEC
     <players>1-2</players>
     <region>eu</region>
     <lang>it,es,de,fr,en</lang>
-    <image>./media/image/Ben 10 - Protector Of Earth-97EA06F40559.png</image>
+    <image>./media/extras/Ben 10 - Protector Of Earth [22717]-extra1.png</image>
     <video>./media/videos/Ben 10 - Protector Of Earth-A332B328FB20.mp4</video>
-    <thumbnail>./media/image/Ben 10 - Protector Of Earth-97EA06F40559.png</thumbnail>
-    <boxart>./media/image/Ben 10 - Protector Of Earth-97EA06F40559.png</boxart>
+    <thumbnail>./media/extras/Ben 10 - Protector Of Earth [22717]-extra1.png</thumbnail>
+    <boxart>./media/extras/Ben 10 - Protector Of Earth [22717]-extra1.png</boxart>
     <screenshot>./media/screenshots/Ben 10 - Protector Of Earth-A58327D8908F.png</screenshot>
     <cartridge>./media/image/Ben 10 - Protector Of Earth-B1EC47B89721.png</cartridge>
-    <mix>./media/image/Ben 10 - Protector Of Earth-97EA06F40559.png</mix>
+    <mix>./media/extras/Ben 10 - Protector Of Earth [22717]-extra1.png</mix>
     <fanart>./media/fanart/Ben 10 - Protector Of Earth-E74C1888D290.jpg</fanart>
     <titleshot>./media/image/Ben 10 - Protector Of Earth-DD21614A3E44.png</titleshot>
     <manual>./media/manuals/Ben 10 - Protector Of Earth-FDA812862632.pdf</manual>
@@ -99,13 +99,13 @@ O JOGADOR ASSUME O CONTROLE DE BEN E PODE SE TRANSFORMAR EM UMA INFINIDADE DE AL
     <players>1</players>
     <region>eu</region>
     <lang>it,es,de,fr,en</lang>
-    <image>./media/image/Ben 10 - Ultimate Alien, Cosmic Destruction-94ED76CB2672.png</image>
+    <image>./media/extras/Ben 10 - Ultimate Alien, Cosmic Destruction [22869]-extra1.png</image>
     <video>./media/videos/Ben 10 - Ultimate Alien, Cosmic Destruction-58CDEFA03154.mp4</video>
-    <thumbnail>./media/image/Ben 10 - Ultimate Alien, Cosmic Destruction-94ED76CB2672.png</thumbnail>
-    <boxart>./media/image/Ben 10 - Ultimate Alien, Cosmic Destruction-94ED76CB2672.png</boxart>
+    <thumbnail>./media/extras/Ben 10 - Ultimate Alien, Cosmic Destruction [22869]-extra1.png</thumbnail>
+    <boxart>./media/extras/Ben 10 - Ultimate Alien, Cosmic Destruction [22869]-extra1.png</boxart>
     <screenshot>./media/screenshots/Ben 10 - Ultimate Alien, Cosmic Destruction-AF8EFD544657.png</screenshot>
     <cartridge>./media/image/Ben 10 - Ultimate Alien, Cosmic Destruction-FA990396E812.png</cartridge>
-    <mix>./media/image/Ben 10 - Ultimate Alien, Cosmic Destruction-94ED76CB2672.png</mix>
+    <mix>./media/extras/Ben 10 - Ultimate Alien, Cosmic Destruction [22869]-extra1.png</mix>
     <fanart>./media/fanart/Ben 10 - Ultimate Alien, Cosmic Destruction-9E33E5A6F42F.jpg</fanart>
     <titleshot>./media/image/Ben 10 - Ultimate Alien, Cosmic Destruction-9C9CC79BF91D.png</titleshot>
     <manual>./media/manuals/Ben 10 - Ultimate Alien, Cosmic Destruction-36D0A24467E7.pdf</manual>
@@ -126,15 +126,15 @@ SÃO 13 ARMAS DE ÚLTIMA GERAÇÃO DISPONÍVEIS, E O DESTAQUE É O MOTOR FÍSICO
     <players>1</players>
     <region>eu,us</region>
     <lang>en,fr,de,es,it</lang>
-    <image>./media/image/Black-6EC952AE9F3E.png</image>
+    <image>./media/extras/Black [22022]-extra1.png</image>
     <video>./media/videos/Black-CDFB825B78B0.mp4</video>
-    <thumbnail>./media/image/Black-6EC952AE9F3E.png</thumbnail>
+    <thumbnail>./media/extras/Black [22022]-extra1.png</thumbnail>
     <marquee>./media/image/Black-CDB24F7EBE56.png</marquee>
     <wheel>./media/image/Black-CDB24F7EBE56.png</wheel>
-    <boxart>./media/image/Black-6EC952AE9F3E.png</boxart>
+    <boxart>./media/extras/Black [22022]-extra1.png</boxart>
     <screenshot>./media/screenshots/Black-907D5D653239.jpg</screenshot>
     <cartridge>./media/image/Black-3FF58B44FD95.png</cartridge>
-    <mix>./media/image/Black-6EC952AE9F3E.png</mix>
+    <mix>./media/extras/Black [22022]-extra1.png</mix>
     <fanart>./media/fanart/Black-7EEC8411031F.jpg</fanart>
     <titleshot>./media/image/Black-03E4E9D01A5E.jpg</titleshot>
     <manual>./media/manuals/Black-43AD1854234E.pdf</manual>
@@ -164,7 +164,7 @@ SÃO 13 ARMAS DE ÚLTIMA GERAÇÃO DISPONÍVEIS, E O DESTAQUE É O MOTOR FÍSICO
     <titleshot>./media/image/Burnout Dominator (Br)-1DF15DD12877.png</titleshot>
     <manual>./media/manuals/Burnout Dominator (Br)-663F8D688F2C.pdf</manual>
     <boxback>./media/image/Burnout Dominator (Br)-D39CD7FB00F6.png</boxback>
-    <extra1>./media/extras/Burnout Dominator (BR)-extra1.png</extra1>
+    <extra1>./media/image/Burnout Dominator (Br)-1351FC572B28.png</extra1>
   </game>
   <game id="22596">
     <path>./Contra - Shattered Soldier (BR) [22596].chd</path>
@@ -179,13 +179,13 @@ SÃO 13 ARMAS DE ÚLTIMA GERAÇÃO DISPONÍVEIS, E O DESTAQUE É O MOTOR FÍSICO
     <players>2</players>
     <region>eu</region>
     <lang>it,es,de,fr,en</lang>
-    <image>./media/image/Contra - Shattered Soldier (Br)-6F4F55CD9679.png</image>
+    <image>./media/extras/Contra - Shattered Soldier [22596]-extra1.png</image>
     <video>./media/videos/Contra - Shattered Soldier (Br)-F6A898F1CBD2.mp4</video>
-    <thumbnail>./media/image/Contra - Shattered Soldier (Br)-6F4F55CD9679.png</thumbnail>
-    <boxart>./media/image/Contra - Shattered Soldier (Br)-6F4F55CD9679.png</boxart>
+    <thumbnail>./media/extras/Contra - Shattered Soldier [22596]-extra1.png</thumbnail>
+    <boxart>./media/extras/Contra - Shattered Soldier [22596]-extra1.png</boxart>
     <screenshot>./media/screenshots/Contra - Shattered Soldier (Br)-C84ADBA31EB4.png</screenshot>
     <cartridge>./media/image/Contra - Shattered Soldier (Br)-C1A663C01C1F.png</cartridge>
-    <mix>./media/image/Contra - Shattered Soldier (Br)-6F4F55CD9679.png</mix>
+    <mix>./media/extras/Contra - Shattered Soldier [22596]-extra1.png</mix>
     <fanart>./media/fanart/Contra - Shattered Soldier (Br)-CE533425C456.jpg</fanart>
     <titleshot>./media/image/Contra - Shattered Soldier (Br)-FF678DD9D9D2.jpg</titleshot>
     <manual>./media/manuals/Contra - Shattered Soldier (Br)-6E995EE6A753.pdf</manual>
@@ -206,13 +206,13 @@ A HISTÓRIA DO JOGO FOCA NA DESCOBERTA DE UMA SUBSTÂNCIA CHAMADA MOJO, QUE O DO
     <players>1-2</players>
     <region>eu,us</region>
     <lang>fi,no,sv,en,da</lang>
-    <image>./media/image/Crash Of The Titans-70CD179BD41A.png</image>
+    <image>./media/extras/Crash Of The Titans [22310]-extra1.png</image>
     <video>./media/videos/Crash Of The Titans-23EA68F4EE0D.mp4</video>
-    <thumbnail>./media/image/Crash Of The Titans-70CD179BD41A.png</thumbnail>
-    <boxart>./media/image/Crash Of The Titans-70CD179BD41A.png</boxart>
+    <thumbnail>./media/extras/Crash Of The Titans [22310]-extra1.png</thumbnail>
+    <boxart>./media/extras/Crash Of The Titans [22310]-extra1.png</boxart>
     <screenshot>./media/screenshots/Crash Of The Titans-D02E99F07DB4.png</screenshot>
     <cartridge>./media/image/Crash Of The Titans-F5B9227800CC.png</cartridge>
-    <mix>./media/image/Crash Of The Titans-70CD179BD41A.png</mix>
+    <mix>./media/extras/Crash Of The Titans [22310]-extra1.png</mix>
     <fanart>./media/fanart/Crash Of The Titans-BD761C264B57.jpg</fanart>
     <titleshot>./media/image/Crash Of The Titans-A1D214ED916F.png</titleshot>
     <manual>./media/manuals/Crash Of The Titans-0E2BE13EF2EE.pdf</manual>
@@ -233,13 +233,13 @@ A HISTÓRIA DO JOGO FOCA NA DESCOBERTA DE UMA SUBSTÂNCIA CHAMADA MOJO, QUE O DO
     <players>1</players>
     <region>eu</region>
     <lang>it,es,de,fr,en,pt</lang>
-    <image>./media/image/Crash Twinsanity-95BAF3A1E33B.png</image>
+    <image>./media/extras/Crash Twinsanity [22065]-extra1.png</image>
     <video>./media/videos/Crash Twinsanity-666BA64E7CB8.mp4</video>
-    <thumbnail>./media/image/Crash Twinsanity-95BAF3A1E33B.png</thumbnail>
-    <boxart>./media/image/Crash Twinsanity-95BAF3A1E33B.png</boxart>
+    <thumbnail>./media/extras/Crash Twinsanity [22065]-extra1.png</thumbnail>
+    <boxart>./media/extras/Crash Twinsanity [22065]-extra1.png</boxart>
     <screenshot>./media/screenshots/Crash Twinsanity-29EA9130E219.png</screenshot>
     <cartridge>./media/image/Crash Twinsanity-7CEEC40E57B1.png</cartridge>
-    <mix>./media/image/Crash Twinsanity-95BAF3A1E33B.png</mix>
+    <mix>./media/extras/Crash Twinsanity [22065]-extra1.png</mix>
     <fanart>./media/fanart/Crash Twinsanity-24C9243EF4D9.jpg</fanart>
     <titleshot>./media/image/Crash Twinsanity-06772700CE37.png</titleshot>
     <manual>./media/manuals/Crash Twinsanity-B03EEA752EDB.pdf</manual>
@@ -259,13 +259,13 @@ NO JOGO, OS JOGADORES ASSUMIRÃO O PAPEL DE REMY E REVIVERÃO ALGUNS DOS MOMENTO
     <genreid>257</genreid>
     <players>1-4</players>
     <region>us</region>
-    <image>./media/image/Disney Pixar Ratatouille-8FBCF021E49C.png</image>
+    <image>./media/extras/Disney Pixar Ratatouille [22255]-extra1.png</image>
     <video>./media/videos/Disney Pixar Ratatouille-ACA414EEB523.mp4</video>
-    <thumbnail>./media/image/Disney Pixar Ratatouille-8FBCF021E49C.png</thumbnail>
-    <boxart>./media/image/Disney Pixar Ratatouille-8FBCF021E49C.png</boxart>
+    <thumbnail>./media/extras/Disney Pixar Ratatouille [22255]-extra1.png</thumbnail>
+    <boxart>./media/extras/Disney Pixar Ratatouille [22255]-extra1.png</boxart>
     <screenshot>./media/screenshots/Disney Pixar Ratatouille-EF0CE1632998.png</screenshot>
     <cartridge>./media/image/Disney Pixar Ratatouille-074B87432111.png</cartridge>
-    <mix>./media/image/Disney Pixar Ratatouille-8FBCF021E49C.png</mix>
+    <mix>./media/extras/Disney Pixar Ratatouille [22255]-extra1.png</mix>
     <fanart>./media/fanart/Disney Pixar Ratatouille-CC2F7CD8373B.jpg</fanart>
     <manual>./media/manuals/Disney Pixar Ratatouille-C67FF454B8F2.pdf</manual>
     <boxback>./media/image/Disney Pixar Ratatouille-9722EACA851D.png</boxback>
@@ -284,13 +284,13 @@ NO JOGO, OS JOGADORES ASSUMIRÃO O PAPEL DE REMY E REVIVERÃO ALGUNS DOS MOMENTO
     <genreid>263</genreid>
     <players>1</players>
     <region>us</region>
-    <image>./media/image/God Of War II-0FFEB9960DB5.png</image>
+    <image>./media/extras/God Of War II [128570]-extra1.png</image>
     <video>./media/videos/God Of War II-A3C08C1E9B8E.mp4</video>
-    <thumbnail>./media/image/God Of War II-0FFEB9960DB5.png</thumbnail>
-    <boxart>./media/image/God Of War II-0FFEB9960DB5.png</boxart>
+    <thumbnail>./media/extras/God Of War II [128570]-extra1.png</thumbnail>
+    <boxart>./media/extras/God Of War II [128570]-extra1.png</boxart>
     <screenshot>./media/screenshots/God Of War II-D25D23F67899.png</screenshot>
     <cartridge>./media/image/God Of War II-376366125DE1.png</cartridge>
-    <mix>./media/image/God Of War II-0FFEB9960DB5.png</mix>
+    <mix>./media/extras/God Of War II [128570]-extra1.png</mix>
     <fanart>./media/fanart/God Of War II-2B33C1902F16.jpg</fanart>
     <titleshot>./media/image/God Of War II-07B77EEAB52E.png</titleshot>
     <manual>./media/manuals/God Of War II-9CDC2A8BEE5C.pdf</manual>
@@ -313,13 +313,13 @@ NO JOGO, OS JOGADORES ASSUMIRÃO O PAPEL DE REMY E REVIVERÃO ALGUNS DOS MOMENTO
     <region>eu</region>
     <lang>it,es,de,fr,en</lang>
     <adult>true</adult>
-    <image>./media/image/God Of War-E915DE6516A0.png</image>
+    <image>./media/extras/God Of War [21899]-extra1.png</image>
     <video>./media/videos/God Of War-982D86AF1584.mp4</video>
-    <thumbnail>./media/image/God Of War-E915DE6516A0.png</thumbnail>
-    <boxart>./media/image/God Of War-E915DE6516A0.png</boxart>
+    <thumbnail>./media/extras/God Of War [21899]-extra1.png</thumbnail>
+    <boxart>./media/extras/God Of War [21899]-extra1.png</boxart>
     <screenshot>./media/screenshots/God Of War-D26A39F5694E.png</screenshot>
     <cartridge>./media/image/God Of War-2E7D7D51B663.png</cartridge>
-    <mix>./media/image/God Of War-E915DE6516A0.png</mix>
+    <mix>./media/extras/God Of War [21899]-extra1.png</mix>
     <fanart>./media/fanart/God Of War-8D2B360B6F7A.jpg</fanart>
     <titleshot>./media/image/God Of War-C4CA0667AEB9.png</titleshot>
     <manual>./media/manuals/God Of War-4BDD3D290399.pdf</manual>
@@ -340,13 +340,13 @@ NO JOGO, OS JOGADORES ASSUMIRÃO O PAPEL DE REMY E REVIVERÃO ALGUNS DOS MOMENTO
     <players>1-2</players>
     <region>eu</region>
     <lang>it,es,de,fr,en</lang>
-    <image>./media/image/Gradius V (Br)-4598B794399B.png</image>
+    <image>./media/extras/Gradius V (BR)-extra1.png</image>
     <video>./media/videos/Gradius V (Br)-7C7FC05B12DF.mp4</video>
-    <thumbnail>./media/image/Gradius V (Br)-4598B794399B.png</thumbnail>
-    <boxart>./media/image/Gradius V (Br)-4598B794399B.png</boxart>
+    <thumbnail>./media/extras/Gradius V (BR)-extra1.png</thumbnail>
+    <boxart>./media/extras/Gradius V (BR)-extra1.png</boxart>
     <screenshot>./media/screenshots/Gradius V (Br)-3FA47B981877.jpg</screenshot>
     <cartridge>./media/image/Gradius V (Br)-888006E70A78.png</cartridge>
-    <mix>./media/image/Gradius V (Br)-4598B794399B.png</mix>
+    <mix>./media/extras/Gradius V (BR)-extra1.png</mix>
     <fanart>./media/fanart/Gradius V (Br)-509A990FBBE9.jpg</fanart>
     <titleshot>./media/image/Gradius V (Br)-D7EDD1F2AF97.jpg</titleshot>
     <manual>./media/manuals/Gradius V (Br)-52AC764BF8E3.pdf</manual>
@@ -367,15 +367,15 @@ NO JOGO, OS JOGADORES ASSUMIRÃO O PAPEL DE REMY E REVIVERÃO ALGUNS DOS MOMENTO
     <players>1-2</players>
     <region>us,eu</region>
     <lang>en,fr,de,es,it</lang>
-    <image>./media/image/Ico-E733F4FABA4D.png</image>
+    <image>./media/extras/Ico [21945]-extra1.png</image>
     <video>./media/videos/Ico-F4A69E6F1718.mp4</video>
-    <thumbnail>./media/image/Ico-E733F4FABA4D.png</thumbnail>
+    <thumbnail>./media/extras/Ico [21945]-extra1.png</thumbnail>
     <marquee>./media/image/Ico-C9D2A6A23AFE.png</marquee>
     <wheel>./media/image/Ico-C9D2A6A23AFE.png</wheel>
-    <boxart>./media/image/Ico-E733F4FABA4D.png</boxart>
+    <boxart>./media/extras/Ico [21945]-extra1.png</boxart>
     <screenshot>./media/screenshots/Ico-B1CCF827A1D8.png</screenshot>
     <cartridge>./media/image/Ico-97BFDA5E5E1D.png</cartridge>
-    <mix>./media/image/Ico-E733F4FABA4D.png</mix>
+    <mix>./media/extras/Ico [21945]-extra1.png</mix>
     <fanart>./media/fanart/Ico-3308397FBA67.jpg</fanart>
     <titleshot>./media/image/Ico-D6F921F9BA8D.png</titleshot>
     <manual>./media/manuals/Ico-1FD65FC9920A.pdf</manual>
@@ -398,13 +398,13 @@ O CLÃ MALIGNO MÃO NEGRA, LIDERADO POR VALMONT — UM HOMEM POSSUÍDO POR UM DE
     <players>1</players>
     <region>eu</region>
     <lang>pt,nl,it,es,de,fr,en</lang>
-    <image>./media/image/Jackie Chan Adventures-B5222B0FDB6C.png</image>
+    <image>./media/extras/Jackie Chan Adventures [22383]-extra1.png</image>
     <video>./media/videos/Jackie Chan Adventures-A213EDC65714.mp4</video>
-    <thumbnail>./media/image/Jackie Chan Adventures-B5222B0FDB6C.png</thumbnail>
-    <boxart>./media/image/Jackie Chan Adventures-B5222B0FDB6C.png</boxart>
+    <thumbnail>./media/extras/Jackie Chan Adventures [22383]-extra1.png</thumbnail>
+    <boxart>./media/extras/Jackie Chan Adventures [22383]-extra1.png</boxart>
     <screenshot>./media/screenshots/Jackie Chan Adventures-DB1725EA516B.png</screenshot>
     <cartridge>./media/image/Jackie Chan Adventures-07CEC1F9F82B.png</cartridge>
-    <mix>./media/image/Jackie Chan Adventures-B5222B0FDB6C.png</mix>
+    <mix>./media/extras/Jackie Chan Adventures [22383]-extra1.png</mix>
     <fanart>./media/fanart/Jackie Chan Adventures-E472E83B20B7.jpg</fanart>
     <boxback>./media/image/Jackie Chan Adventures-14262C56D1A3.png</boxback>
     <extra1>./media/extras/Jackie Chan Adventures [22383]-extra1.png</extra1>
@@ -431,7 +431,7 @@ O CLÃ MALIGNO MÃO NEGRA, LIDERADO POR VALMONT — UM HOMEM POSSUÍDO POR UM DE
     <fanart>./media/fanart/Justice League Heroes (Br)-EB11F382208D.jpg</fanart>
     <manual>./media/manuals/Justice League Heroes (Br)-4C9AD8245B0B.pdf</manual>
     <boxback>./media/image/Justice League Heroes (Br)-3A4F1239C35E.png</boxback>
-    <extra1>./media/extras/Justice League Heroes (BR)-extra1.png</extra1>
+    <extra1>./media/image/Justice League Heroes (Br)-8CD0F3B78581.png</extra1>
   </game>
   <game id="22356">
     <path>./Klonoa 2 - Lunatea's Veil [22356].chd</path>
@@ -447,13 +447,13 @@ O CLÃ MALIGNO MÃO NEGRA, LIDERADO POR VALMONT — UM HOMEM POSSUÍDO POR UM DE
     <players>1</players>
     <region>eu</region>
     <lang>it,es,de,fr,en</lang>
-    <image>./media/image/Klonoa 2 - Lunatea's Veil-64D3101D4542.png</image>
+    <image>./media/extras/Klonoa 2 - Lunatea's Veil [22356]-extra1.png</image>
     <video>./media/videos/Klonoa 2 - Lunatea's Veil-1BDC0F108DF3.mp4</video>
-    <thumbnail>./media/image/Klonoa 2 - Lunatea's Veil-64D3101D4542.png</thumbnail>
-    <boxart>./media/image/Klonoa 2 - Lunatea's Veil-64D3101D4542.png</boxart>
+    <thumbnail>./media/extras/Klonoa 2 - Lunatea's Veil [22356]-extra1.png</thumbnail>
+    <boxart>./media/extras/Klonoa 2 - Lunatea's Veil [22356]-extra1.png</boxart>
     <screenshot>./media/screenshots/Klonoa 2 - Lunatea's Veil-D8E5EBA8FE9A.png</screenshot>
     <cartridge>./media/image/Klonoa 2 - Lunatea's Veil-076D1EE65088.png</cartridge>
-    <mix>./media/image/Klonoa 2 - Lunatea's Veil-64D3101D4542.png</mix>
+    <mix>./media/extras/Klonoa 2 - Lunatea's Veil [22356]-extra1.png</mix>
     <fanart>./media/fanart/Klonoa 2 - Lunatea's Veil-C06FCD6ED5A5.jpg</fanart>
     <titleshot>./media/image/Klonoa 2 - Lunatea's Veil-F3842B4619A4.png</titleshot>
     <manual>./media/manuals/Klonoa 2 - Lunatea's Veil-B4D95979FB8E.pdf</manual>
@@ -473,10 +473,10 @@ A DUPLA DINÂMICA ENTRA EM AÇÃO EM *LEGO BATMAN: THE VIDEOGAME*. NA CAMPANHA P
     <genre>BRIGA DE RUA, PLATAFORMA</genre>
     <genreid>263</genreid>
     <players>1-2</players>
-    <image>./media/image/Lego Batman-81DADA7B6049.png</image>
+    <image>./media/extras/Lego Batman [22024]-extra1.png</image>
     <video>./media/videos/Lego Batman-206ABDF4AE98.mp4</video>
     <screenshot>./media/screenshots/Lego Batman-0241F2829B99.png</screenshot>
-    <mix>./media/image/Lego Batman-81DADA7B6049.png</mix>
+    <mix>./media/extras/Lego Batman [22024]-extra1.png</mix>
     <fanart>./media/fanart/Lego Batman-51643E06A32B.jpg</fanart>
     <titleshot>./media/image/Lego Batman-88B48987B646.png</titleshot>
     <manual>./media/manuals/Lego Batman-5FB878672913.pdf</manual>
@@ -496,13 +496,13 @@ A DUPLA DINÂMICA ENTRA EM AÇÃO EM *LEGO BATMAN: THE VIDEOGAME*. NA CAMPANHA P
     <genreid>257</genreid>
     <players>1</players>
     <region>us</region>
-    <image>./media/image/Maximo Vs Army Of Zin-B1BFB001A992.png</image>
+    <image>./media/extras/Maximo Vs Army Of Zin [22328]-extra1.png</image>
     <video>./media/videos/Maximo Vs Army Of Zin-9300E530C9B1.mp4</video>
-    <thumbnail>./media/image/Maximo Vs Army Of Zin-B1BFB001A992.png</thumbnail>
-    <boxart>./media/image/Maximo Vs Army Of Zin-B1BFB001A992.png</boxart>
+    <thumbnail>./media/extras/Maximo Vs Army Of Zin [22328]-extra1.png</thumbnail>
+    <boxart>./media/extras/Maximo Vs Army Of Zin [22328]-extra1.png</boxart>
     <screenshot>./media/screenshots/Maximo Vs Army Of Zin-B22EA9888EB3.png</screenshot>
     <cartridge>./media/image/Maximo Vs Army Of Zin-082D4BF010F9.png</cartridge>
-    <mix>./media/image/Maximo Vs Army Of Zin-B1BFB001A992.png</mix>
+    <mix>./media/extras/Maximo Vs Army Of Zin [22328]-extra1.png</mix>
     <fanart>./media/fanart/Maximo Vs Army Of Zin-EA54311E9DA5.jpg</fanart>
     <titleshot>./media/image/Maximo Vs Army Of Zin-6FDCCCC43494.png</titleshot>
     <manual>./media/manuals/Maximo Vs Army Of Zin-6A2C4ED4A351.pdf</manual>
@@ -523,15 +523,15 @@ A DUPLA DINÂMICA ENTRA EM AÇÃO EM *LEGO BATMAN: THE VIDEOGAME*. NA CAMPANHA P
     <genreid>257</genreid>
     <players>1</players>
     <region>us</region>
-    <image>./media/image/Mega Man X8-3AED948DE195.png</image>
+    <image>./media/extras/Mega Man X8 [22378]-extra1.png</image>
     <video>./media/videos/Mega Man X8-66D63C51FE31.mp4</video>
-    <thumbnail>./media/image/Mega Man X8-3AED948DE195.png</thumbnail>
+    <thumbnail>./media/extras/Mega Man X8 [22378]-extra1.png</thumbnail>
     <marquee>./media/image/Mega Man X8-C58C0A4FAAAD.png</marquee>
     <wheel>./media/image/Mega Man X8-C58C0A4FAAAD.png</wheel>
-    <boxart>./media/image/Mega Man X8-3AED948DE195.png</boxart>
+    <boxart>./media/extras/Mega Man X8 [22378]-extra1.png</boxart>
     <screenshot>./media/screenshots/Mega Man X8-16CC7DBEB11E.png</screenshot>
     <cartridge>./media/image/Mega Man X8-FD71BF2A6E63.png</cartridge>
-    <mix>./media/image/Mega Man X8-3AED948DE195.png</mix>
+    <mix>./media/extras/Mega Man X8 [22378]-extra1.png</mix>
     <fanart>./media/fanart/Mega Man X8-81A5626A581E.jpg</fanart>
     <titleshot>./media/image/Mega Man X8-281C55CE7733.png</titleshot>
     <manual>./media/manuals/Mega Man X8-77F4D96D0680.pdf</manual>
@@ -551,15 +551,15 @@ AÇÃO COOPERATIVA PARA DOIS JOGADORES ESTÁ DISPONÍVEL, E O JOGO TAMBÉM OFERE
     <genreid>256</genreid>
     <players>1-2</players>
     <region>eu</region>
-    <image>./media/image/Metal Slug Anthology-F469A8998547.png</image>
+    <image>./media/extras/Metal Slug Anthology [22507]-extra1.png</image>
     <video>./media/videos/Metal Slug Anthology-4950B00CC666.mp4</video>
-    <thumbnail>./media/image/Metal Slug Anthology-F469A8998547.png</thumbnail>
+    <thumbnail>./media/extras/Metal Slug Anthology [22507]-extra1.png</thumbnail>
     <marquee>./media/image/Metal Slug Anthology-847D24B2096B.png</marquee>
     <wheel>./media/image/Metal Slug Anthology-847D24B2096B.png</wheel>
-    <boxart>./media/image/Metal Slug Anthology-F469A8998547.png</boxart>
+    <boxart>./media/extras/Metal Slug Anthology [22507]-extra1.png</boxart>
     <screenshot>./media/screenshots/Metal Slug Anthology-4007F523531B.png</screenshot>
     <cartridge>./media/image/Metal Slug Anthology-683D7F2A4120.png</cartridge>
-    <mix>./media/image/Metal Slug Anthology-F469A8998547.png</mix>
+    <mix>./media/extras/Metal Slug Anthology [22507]-extra1.png</mix>
     <fanart>./media/fanart/Metal Slug Anthology-45EEC4165D66.jpg</fanart>
     <titleshot>./media/image/Metal Slug Anthology-0C4E4394969A.png</titleshot>
     <manual>./media/manuals/Metal Slug Anthology-537BDEF04C48.pdf</manual>
@@ -580,13 +580,13 @@ O JOGO GIRA EM TORNO DE DOIS MEMBROS DO TEMPLO SHAOLIN: LIU KANG E KUNG LAO, ENQ
     <players>1-2</players>
     <region>eu</region>
     <lang>it,es,de,fr,en</lang>
-    <image>./media/image/Mortal Kombat - Shaolin Monks-1CAC4D78A47E.png</image>
+    <image>./media/extras/Mortal Kombat - Shaolin Monks [22119]-extra1.png</image>
     <video>./media/videos/Mortal Kombat - Shaolin Monks-C9D4E2B3BBDB.mp4</video>
-    <thumbnail>./media/image/Mortal Kombat - Shaolin Monks-1CAC4D78A47E.png</thumbnail>
-    <boxart>./media/image/Mortal Kombat - Shaolin Monks-1CAC4D78A47E.png</boxart>
+    <thumbnail>./media/extras/Mortal Kombat - Shaolin Monks [22119]-extra1.png</thumbnail>
+    <boxart>./media/extras/Mortal Kombat - Shaolin Monks [22119]-extra1.png</boxart>
     <screenshot>./media/screenshots/Mortal Kombat - Shaolin Monks-4EB7363F6DCD.png</screenshot>
     <cartridge>./media/image/Mortal Kombat - Shaolin Monks-3E15CEB0335B.png</cartridge>
-    <mix>./media/image/Mortal Kombat - Shaolin Monks-1CAC4D78A47E.png</mix>
+    <mix>./media/extras/Mortal Kombat - Shaolin Monks [22119]-extra1.png</mix>
     <fanart>./media/fanart/Mortal Kombat - Shaolin Monks-EA017CFAFF83.jpg</fanart>
     <titleshot>./media/image/Mortal Kombat - Shaolin Monks-92CF9B7B1BBD.png</titleshot>
     <manual>./media/manuals/Mortal Kombat - Shaolin Monks-D06ABC2525AD.pdf</manual>
@@ -607,13 +607,13 @@ O JOGO GIRA EM TORNO DE DOIS MEMBROS DO TEMPLO SHAOLIN: LIU KANG E KUNG LAO, ENQ
     <genreid>1537</genreid>
     <region>eu,us</region>
     <lang>en,fr,de,es,it,nl,sv,da</lang>
-    <image>./media/image/Need For Speed - Underground 2-B10280DA26B4.png</image>
+    <image>./media/extras/Need For Speed - Underground 2 [21908]-extra1.png</image>
     <video>./media/videos/Need For Speed - Underground 2-A3DBEBE4457D.mp4</video>
-    <thumbnail>./media/image/Need For Speed - Underground 2-B10280DA26B4.png</thumbnail>
-    <boxart>./media/image/Need For Speed - Underground 2-B10280DA26B4.png</boxart>
+    <thumbnail>./media/extras/Need For Speed - Underground 2 [21908]-extra1.png</thumbnail>
+    <boxart>./media/extras/Need For Speed - Underground 2 [21908]-extra1.png</boxart>
     <screenshot>./media/screenshots/Need For Speed - Underground 2-C38D6CB39D2A.png</screenshot>
     <cartridge>./media/image/Need For Speed - Underground 2-BDBE7BFFD89F.png</cartridge>
-    <mix>./media/image/Need For Speed - Underground 2-B10280DA26B4.png</mix>
+    <mix>./media/extras/Need For Speed - Underground 2 [21908]-extra1.png</mix>
     <fanart>./media/fanart/Need For Speed - Underground 2-6D3AF418F02F.jpg</fanart>
     <titleshot>./media/image/Need For Speed - Underground 2-4768C31AB758.png</titleshot>
     <manual>./media/manuals/Need For Speed - Underground 2-07D070CA9D7F.pdf</manual>
@@ -633,13 +633,13 @@ O JOGO GIRA EM TORNO DE DOIS MEMBROS DO TEMPLO SHAOLIN: LIU KANG E KUNG LAO, ENQ
     <genreid>257</genreid>
     <players>1-2</players>
     <region>us</region>
-    <image>./media/image/Neo Contra-8B491CD87974.png</image>
+    <image>./media/extras/Neo Contra [23060]-extra1.png</image>
     <video>./media/videos/Neo Contra-0FBC842A5FC5.mp4</video>
-    <thumbnail>./media/image/Neo Contra-8B491CD87974.png</thumbnail>
-    <boxart>./media/image/Neo Contra-8B491CD87974.png</boxart>
+    <thumbnail>./media/extras/Neo Contra [23060]-extra1.png</thumbnail>
+    <boxart>./media/extras/Neo Contra [23060]-extra1.png</boxart>
     <screenshot>./media/screenshots/Neo Contra-3A63425A9233.png</screenshot>
     <cartridge>./media/image/Neo Contra-E4FE240BF514.png</cartridge>
-    <mix>./media/image/Neo Contra-8B491CD87974.png</mix>
+    <mix>./media/extras/Neo Contra [23060]-extra1.png</mix>
     <fanart>./media/fanart/Neo Contra-E866AAFB785A.jpg</fanart>
     <manual>./media/manuals/Neo Contra-7505F6370578.pdf</manual>
     <boxback>./media/image/Neo Contra-0D842DAF1CC5.png</boxback>
@@ -656,15 +656,15 @@ O JOGO GIRA EM TORNO DE DOIS MEMBROS DO TEMPLO SHAOLIN: LIU KANG E KUNG LAO, ENQ
     <genreid>257</genreid>
     <players>2</players>
     <region>us</region>
-    <image>./media/image/Nicktoons - Attack Of The Toybots (USA)-F2F3E16C9C4B.png</image>
+    <image>./media/extras/Nicktoons - Attack of the Toybots (USA)-extra1.png</image>
     <video>./media/videos/Nicktoons - Attack Of The Toybots (USA)-06C2287AF234.mp4</video>
-    <thumbnail>./media/image/Nicktoons - Attack Of The Toybots (USA)-F2F3E16C9C4B.png</thumbnail>
+    <thumbnail>./media/extras/Nicktoons - Attack of the Toybots (USA)-extra1.png</thumbnail>
     <marquee>./media/image/Nicktoons - Attack Of The Toybots (USA)-0BE6A3DDA15E.png</marquee>
     <wheel>./media/image/Nicktoons - Attack Of The Toybots (USA)-0BE6A3DDA15E.png</wheel>
-    <boxart>./media/image/Nicktoons - Attack Of The Toybots (USA)-F2F3E16C9C4B.png</boxart>
+    <boxart>./media/extras/Nicktoons - Attack of the Toybots (USA)-extra1.png</boxart>
     <screenshot>./media/screenshots/Nicktoons - Attack Of The Toybots (USA)-73789AE2DFF0.png</screenshot>
     <cartridge>./media/image/Nicktoons - Attack Of The Toybots (USA)-2142C010260C.png</cartridge>
-    <mix>./media/image/Nicktoons - Attack Of The Toybots (USA)-F2F3E16C9C4B.png</mix>
+    <mix>./media/extras/Nicktoons - Attack of the Toybots (USA)-extra1.png</mix>
     <fanart>./media/fanart/Nicktoons - Attack Of The Toybots (USA)-4AF660342D75.jpg</fanart>
     <manual>./media/manuals/Nicktoons - Attack Of The Toybots (USA)-26232C9DD18B.pdf</manual>
     <boxback>./media/image/Nicktoons - Attack Of The Toybots (USA)-A1129F6D3172.png</boxback>
@@ -682,14 +682,14 @@ O JOGO GIRA EM TORNO DE DOIS MEMBROS DO TEMPLO SHAOLIN: LIU KANG E KUNG LAO, ENQ
     <genreid>257</genreid>
     <players>2</players>
     <region>us</region>
-    <image>./media/image/Nicktoons - Battle For Volcano Island (USA)-98F74D657852.png</image>
+    <image>./media/extras/Nicktoons - Battle for Volcano Island (USA)-extra1.png</image>
     <video>./media/videos/Nicktoons - Battle For Volcano Island (USA)-5C8BE1CF34F6.mp4</video>
-    <thumbnail>./media/image/Nicktoons - Battle For Volcano Island (USA)-98F74D657852.png</thumbnail>
+    <thumbnail>./media/extras/Nicktoons - Battle for Volcano Island (USA)-extra1.png</thumbnail>
     <marquee>./media/image/Nicktoons - Battle For Volcano Island (USA)-E05F78F26F3A.png</marquee>
     <wheel>./media/image/Nicktoons - Battle For Volcano Island (USA)-E05F78F26F3A.png</wheel>
-    <boxart>./media/image/Nicktoons - Battle For Volcano Island (USA)-98F74D657852.png</boxart>
+    <boxart>./media/extras/Nicktoons - Battle for Volcano Island (USA)-extra1.png</boxart>
     <cartridge>./media/image/Nicktoons - Battle For Volcano Island (USA)-ED6BC12622FA.png</cartridge>
-    <mix>./media/image/Nicktoons - Battle For Volcano Island (USA)-98F74D657852.png</mix>
+    <mix>./media/extras/Nicktoons - Battle for Volcano Island (USA)-extra1.png</mix>
     <titleshot>./media/image/Nicktoons - Battle For Volcano Island (USA)-A8739456B6D5.jpg</titleshot>
     <manual>./media/manuals/Nicktoons - Battle For Volcano Island (USA)-2B74EC690BE7.pdf</manual>
     <boxback>./media/image/Nicktoons - Battle For Volcano Island (USA)-2FC75A5F0284.png</boxback>
@@ -709,13 +709,13 @@ O JOGO GIRA EM TORNO DE DOIS MEMBROS DO TEMPLO SHAOLIN: LIU KANG E KUNG LAO, ENQ
     <players>1</players>
     <region>eu</region>
     <lang>de,fr,en</lang>
-    <image>./media/image/Onimusha - Warlords-6EC1CBBFEFAA.png</image>
+    <image>./media/extras/Onimusha - Warlords [22049]-extra1.png</image>
     <video>./media/videos/Onimusha - Warlords-EBAA524DBEE5.mp4</video>
-    <thumbnail>./media/image/Onimusha - Warlords-6EC1CBBFEFAA.png</thumbnail>
-    <boxart>./media/image/Onimusha - Warlords-6EC1CBBFEFAA.png</boxart>
+    <thumbnail>./media/extras/Onimusha - Warlords [22049]-extra1.png</thumbnail>
+    <boxart>./media/extras/Onimusha - Warlords [22049]-extra1.png</boxart>
     <screenshot>./media/screenshots/Onimusha - Warlords-930E304B10A2.png</screenshot>
     <cartridge>./media/image/Onimusha - Warlords-5BCDD06CD771.png</cartridge>
-    <mix>./media/image/Onimusha - Warlords-6EC1CBBFEFAA.png</mix>
+    <mix>./media/extras/Onimusha - Warlords [22049]-extra1.png</mix>
     <fanart>./media/fanart/Onimusha - Warlords-5750413493C2.jpg</fanart>
     <manual>./media/manuals/Onimusha - Warlords-EFD6563CF231.pdf</manual>
     <boxback>./media/image/Onimusha - Warlords-CD52FE9CBD5B.png</boxback>
@@ -732,15 +732,15 @@ OS MODOS DE JOGO DISPONÍVEIS INCLUEM ARCADE (COM GRÁFICOS APRIMORADOS) E SATUR
     <genreid>0</genreid>
     <players>1-2</players>
     <region>jp</region>
-    <image>./media/image/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-0724B75209C5.png</image>
+    <image>./media/extras/Sega Ages 2500 Series Vol. 26 - Dynamite Deka [135258]-extra1.png</image>
     <video>./media/videos/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-F13636FD55BF.mp4</video>
-    <thumbnail>./media/image/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-0724B75209C5.png</thumbnail>
+    <thumbnail>./media/extras/Sega Ages 2500 Series Vol. 26 - Dynamite Deka [135258]-extra1.png</thumbnail>
     <marquee>./media/image/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-DA43C704A1CF.png</marquee>
     <wheel>./media/image/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-DA43C704A1CF.png</wheel>
-    <boxart>./media/image/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-0724B75209C5.png</boxart>
+    <boxart>./media/extras/Sega Ages 2500 Series Vol. 26 - Dynamite Deka [135258]-extra1.png</boxart>
     <screenshot>./media/screenshots/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-0185AA318A90.png</screenshot>
     <cartridge>./media/image/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-DB024C1D8164.png</cartridge>
-    <mix>./media/image/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-0724B75209C5.png</mix>
+    <mix>./media/extras/Sega Ages 2500 Series Vol. 26 - Dynamite Deka [135258]-extra1.png</mix>
     <fanart>./media/fanart/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-002D4920E3EF.jpg</fanart>
     <titleshot>./media/image/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-B4132C1EBCF1.png</titleshot>
     <boxback>./media/image/Sega Ages 2500 Series Vol. 26 - Dynamite Deka-196740D69890.png</boxback>
@@ -759,13 +759,13 @@ OS MODOS DE JOGO DISPONÍVEIS INCLUEM ARCADE (COM GRÁFICOS APRIMORADOS) E SATUR
     <genreid>263</genreid>
     <players>1</players>
     <region>us</region>
-    <image>./media/image/Shadow Of The Colossus-08F54DBE8A48.png</image>
+    <image>./media/extras/Shadow Of The Colossus [21887]-extra1.png</image>
     <video>./media/videos/Shadow Of The Colossus-C499732C912C.mp4</video>
-    <thumbnail>./media/image/Shadow Of The Colossus-08F54DBE8A48.png</thumbnail>
-    <boxart>./media/image/Shadow Of The Colossus-08F54DBE8A48.png</boxart>
+    <thumbnail>./media/extras/Shadow Of The Colossus [21887]-extra1.png</thumbnail>
+    <boxart>./media/extras/Shadow Of The Colossus [21887]-extra1.png</boxart>
     <screenshot>./media/screenshots/Shadow Of The Colossus-0B98A1912D65.png</screenshot>
     <cartridge>./media/image/Shadow Of The Colossus-BB90BB75AAD1.png</cartridge>
-    <mix>./media/image/Shadow Of The Colossus-08F54DBE8A48.png</mix>
+    <mix>./media/extras/Shadow Of The Colossus [21887]-extra1.png</mix>
     <fanart>./media/fanart/Shadow Of The Colossus-849BF4FC72AA.jpg</fanart>
     <titleshot>./media/image/Shadow Of The Colossus-A88536AA70FF.png</titleshot>
     <manual>./media/manuals/Shadow Of The Colossus-254F6ED9BB5C.pdf</manual>
@@ -795,7 +795,7 @@ OS MODOS DE JOGO DISPONÍVEIS INCLUEM ARCADE (COM GRÁFICOS APRIMORADOS) E SATUR
     <titleshot>./media/image/Sly 3 - Honour Among Thieves (Br)-B8DBFE3B2455.jpg</titleshot>
     <manual>./media/manuals/Sly 3 - Honour Among Thieves (Br)-396DECDF1EC7.pdf</manual>
     <boxback>./media/image/Sly 3 - Honour Among Thieves (Br)-12B53BD64E43.png</boxback>
-    <extra1>./media/extras/Sly 3 - Honour Among Thieves (BR)-extra1.png</extra1>
+    <extra1>./media/image/Sly 3 - Honour Among Thieves (Br)-8B6992FFD2A1.png</extra1>
   </game>
   <game id="22573">
     <path>./Sonic Riders Zero Gravity (BR) [22573].chd</path>
@@ -819,7 +819,7 @@ OS MODOS DE JOGO DISPONÍVEIS INCLUEM ARCADE (COM GRÁFICOS APRIMORADOS) E SATUR
     <fanart>./media/fanart/Sonic Riders Zero Gravity (Br)-9FB1A13FC3FD.jpg</fanart>
     <manual>./media/manuals/Sonic Riders Zero Gravity (Br)-10B67DB39F62.pdf</manual>
     <boxback>./media/image/Sonic Riders Zero Gravity (Br)-9A9B5A8A3F2D.png</boxback>
-    <extra1>./media/extras/Sonic Riders Zero Gravity (BR)-extra1.png</extra1>
+    <extra1>./media/image/Sonic Riders Zero Gravity (Br)-E3D55CC6C78E.png</extra1>
   </game>
   <game id="22901">
     <path>./Speed Racer (BR) [22901].chd</path>
@@ -841,7 +841,7 @@ OS MODOS DE JOGO DISPONÍVEIS INCLUEM ARCADE (COM GRÁFICOS APRIMORADOS) E SATUR
     <mix>./media/image/Speed Racer (Br)-07E76AE44B77.png</mix>
     <fanart>./media/fanart/Speed Racer (Br)-893D289AAE25.jpg</fanart>
     <manual>./media/manuals/Speed Racer (Br)-F4E65BA69967.pdf</manual>
-    <extra1>./media/extras/Speed Racer (BR)-extra1.png</extra1>
+    <extra1>./media/image/Speed Racer (Br)-07E76AE44B77.png</extra1>
   </game>
   <game id="22411">
     <path>./Spider-Man - Friend Or Foe [22411].chd</path>
@@ -855,14 +855,14 @@ OS MODOS DE JOGO DISPONÍVEIS INCLUEM ARCADE (COM GRÁFICOS APRIMORADOS) E SATUR
     <genreid>257</genreid>
     <players>2</players>
     <region>us</region>
-    <image>./media/image/Spider-Man - Friend Or Foe-B56A8B378570.png</image>
+    <image>./media/extras/Spider-Man - Friend Or Foe [22411]-extra1.png</image>
     <video>./media/videos/Spider-Man - Friend Or Foe-A3E3D2028C23.mp4</video>
-    <thumbnail>./media/image/Spider-Man - Friend Or Foe-B56A8B378570.png</thumbnail>
+    <thumbnail>./media/extras/Spider-Man - Friend Or Foe [22411]-extra1.png</thumbnail>
     <marquee>./media/image/Spider-Man - Friend Or Foe-C81ACA85FE69.png</marquee>
     <wheel>./media/image/Spider-Man - Friend Or Foe-C81ACA85FE69.png</wheel>
-    <boxart>./media/image/Spider-Man - Friend Or Foe-B56A8B378570.png</boxart>
+    <boxart>./media/extras/Spider-Man - Friend Or Foe [22411]-extra1.png</boxart>
     <cartridge>./media/image/Spider-Man - Friend Or Foe-B7FABC0480E1.png</cartridge>
-    <mix>./media/image/Spider-Man - Friend Or Foe-B56A8B378570.png</mix>
+    <mix>./media/extras/Spider-Man - Friend Or Foe [22411]-extra1.png</mix>
     <fanart>./media/fanart/Spider-Man - Friend Or Foe-6983B0975EA2.jpg</fanart>
     <manual>./media/manuals/Spider-Man - Friend Or Foe-2F2CD2F94340.pdf</manual>
     <boxback>./media/image/Spider-Man - Friend Or Foe-38EA4C65B8E0.png</boxback>
@@ -880,13 +880,13 @@ OS MODOS DE JOGO DISPONÍVEIS INCLUEM ARCADE (COM GRÁFICOS APRIMORADOS) E SATUR
     <genreid>256</genreid>
     <players>1</players>
     <region>eu,us</region>
-    <image>./media/image/Spider-Man 2-1FF0CF6E944A.png</image>
+    <image>./media/extras/Spider-Man 2 [22100]-extra1.png</image>
     <video>./media/videos/Spider-Man 2-C651793D2F64.mp4</video>
-    <thumbnail>./media/image/Spider-Man 2-1FF0CF6E944A.png</thumbnail>
-    <boxart>./media/image/Spider-Man 2-1FF0CF6E944A.png</boxart>
+    <thumbnail>./media/extras/Spider-Man 2 [22100]-extra1.png</thumbnail>
+    <boxart>./media/extras/Spider-Man 2 [22100]-extra1.png</boxart>
     <screenshot>./media/screenshots/Spider-Man 2-461A2165A993.jpg</screenshot>
     <cartridge>./media/image/Spider-Man 2-044304AA4494.png</cartridge>
-    <mix>./media/image/Spider-Man 2-1FF0CF6E944A.png</mix>
+    <mix>./media/extras/Spider-Man 2 [22100]-extra1.png</mix>
     <fanart>./media/fanart/Spider-Man 2-6DB5F70D6AC8.jpg</fanart>
     <titleshot>./media/image/Spider-Man 2-28806DD8FD9A.jpg</titleshot>
     <manual>./media/manuals/Spider-Man 2-05CC726EDC62.pdf</manual>
@@ -904,10 +904,10 @@ OS MODOS DE JOGO DISPONÍVEIS INCLUEM ARCADE (COM GRÁFICOS APRIMORADOS) E SATUR
     <genre>PLATAFORMA</genre>
     <genreid>257</genreid>
     <players>1</players>
-    <image>./media/image/Spongebob Squarepants - Battle For Bikini Bottom (Br)-84861E55AE62.png</image>
+    <image>./media/extras/SpongeBob SquarePants - Battle for Bikini Bottom (BR)-extra1.png</image>
     <video>./media/videos/Spongebob Squarepants - Battle For Bikini Bottom (Br)-603C880F1236.mp4</video>
     <screenshot>./media/screenshots/Spongebob Squarepants - Battle For Bikini Bottom (Br)-B38148C2D120.png</screenshot>
-    <mix>./media/image/Spongebob Squarepants - Battle For Bikini Bottom (Br)-84861E55AE62.png</mix>
+    <mix>./media/extras/SpongeBob SquarePants - Battle for Bikini Bottom (BR)-extra1.png</mix>
     <fanart>./media/fanart/Spongebob Squarepants - Battle For Bikini Bottom (Br)-717564C7F7C4.jpg</fanart>
     <manual>./media/manuals/Spongebob Squarepants - Battle For Bikini Bottom (Br)-0D3B4E679B02.pdf</manual>
     <extra1>./media/extras/SpongeBob SquarePants - Battle for Bikini Bottom (BR)-extra1.png</extra1>
@@ -924,15 +924,15 @@ OS MODOS DE JOGO DISPONÍVEIS INCLUEM ARCADE (COM GRÁFICOS APRIMORADOS) E SATUR
     <genreid>262</genreid>
     <players>1-2</players>
     <region>us</region>
-    <image>./media/image/Teenage Mutant Ninja Turtles (USA)-717D9E1DC46B.png</image>
+    <image>./media/extras/Teenage Mutant Ninja Turtles (USA)-extra1.png</image>
     <video>./media/videos/Teenage Mutant Ninja Turtles (USA)-1B61F20DE795.mp4</video>
-    <thumbnail>./media/image/Teenage Mutant Ninja Turtles (USA)-717D9E1DC46B.png</thumbnail>
+    <thumbnail>./media/extras/Teenage Mutant Ninja Turtles (USA)-extra1.png</thumbnail>
     <marquee>./media/image/Teenage Mutant Ninja Turtles (USA)-87AC35C4EA4E.png</marquee>
     <wheel>./media/image/Teenage Mutant Ninja Turtles (USA)-87AC35C4EA4E.png</wheel>
-    <boxart>./media/image/Teenage Mutant Ninja Turtles (USA)-717D9E1DC46B.png</boxart>
+    <boxart>./media/extras/Teenage Mutant Ninja Turtles (USA)-extra1.png</boxart>
     <screenshot>./media/screenshots/Teenage Mutant Ninja Turtles (USA)-8290145673E8.jpg</screenshot>
     <cartridge>./media/image/Teenage Mutant Ninja Turtles (USA)-3F8167C7AE3C.png</cartridge>
-    <mix>./media/image/Teenage Mutant Ninja Turtles (USA)-717D9E1DC46B.png</mix>
+    <mix>./media/extras/Teenage Mutant Ninja Turtles (USA)-extra1.png</mix>
     <fanart>./media/fanart/Teenage Mutant Ninja Turtles (USA)-40A6CAB329C9.jpg</fanart>
     <manual>./media/manuals/Teenage Mutant Ninja Turtles (USA)-13B490AE4538.pdf</manual>
     <boxback>./media/image/Teenage Mutant Ninja Turtles (USA)-CED04160CA1C.png</boxback>
@@ -952,13 +952,13 @@ OS MODOS DE JOGO DISPONÍVEIS INCLUEM ARCADE (COM GRÁFICOS APRIMORADOS) E SATUR
     <players>1-2</players>
     <region>eu</region>
     <lang>it,es,de,fr,en</lang>
-    <image>./media/image/Tekken 5-89012ECC8B6C.png</image>
+    <image>./media/extras/Tekken 5 [21964]-extra1.png</image>
     <video>./media/videos/Tekken 5-ACB24E66E681.mp4</video>
-    <thumbnail>./media/image/Tekken 5-89012ECC8B6C.png</thumbnail>
-    <boxart>./media/image/Tekken 5-89012ECC8B6C.png</boxart>
+    <thumbnail>./media/extras/Tekken 5 [21964]-extra1.png</thumbnail>
+    <boxart>./media/extras/Tekken 5 [21964]-extra1.png</boxart>
     <screenshot>./media/screenshots/Tekken 5-20C6502E0C5B.png</screenshot>
     <cartridge>./media/image/Tekken 5-6344775CC623.png</cartridge>
-    <mix>./media/image/Tekken 5-89012ECC8B6C.png</mix>
+    <mix>./media/extras/Tekken 5 [21964]-extra1.png</mix>
     <fanart>./media/fanart/Tekken 5-007E2D2365E6.jpg</fanart>
     <manual>./media/manuals/Tekken 5-7DC679D3A837.pdf</manual>
     <boxback>./media/image/Tekken 5-F811E615A036.png</boxback>
@@ -975,10 +975,10 @@ OS MODOS DE JOGO DISPONÍVEIS INCLUEM ARCADE (COM GRÁFICOS APRIMORADOS) E SATUR
     <genre>PLATAFORMA</genre>
     <genreid>257</genreid>
     <players>1-2</players>
-    <image>./media/image/The Incredibles Rise Of The Underminer (Br)-84FEBD2EADB2.png</image>
+    <image>./media/extras/The Incredibles Rise Of The Underminer (BR)-extra1.png</image>
     <video>./media/videos/The Incredibles Rise Of The Underminer (Br)-C86B43E11CA2.mp4</video>
     <screenshot>./media/screenshots/The Incredibles Rise Of The Underminer (Br)-2225EA5A03E1.png</screenshot>
-    <mix>./media/image/The Incredibles Rise Of The Underminer (Br)-84FEBD2EADB2.png</mix>
+    <mix>./media/extras/The Incredibles Rise Of The Underminer (BR)-extra1.png</mix>
     <fanart>./media/fanart/The Incredibles Rise Of The Underminer (Br)-0130F0D308A6.jpg</fanart>
     <manual>./media/manuals/The Incredibles Rise Of The Underminer (Br)-5786B34A1D63.pdf</manual>
     <extra1>./media/extras/The Incredibles Rise Of The Underminer (BR)-extra1.png</extra1>
@@ -995,10 +995,10 @@ ESTA HISTÓRIA É BASEADA NA HISTÓRIA EM QUADRINHOS THE RED STAR, AMBIENTADA EM
     <genre>BRIGA DE RUA, SHOOT'EM UP</genre>
     <genreid>263</genreid>
     <players>2</players>
-    <image>./media/image/The Red Star-0482F2D18F6D.png</image>
+    <image>./media/extras/The Red Star [23326]-extra1.png</image>
     <video>./media/videos/The Red Star-8600486023C1.mp4</video>
     <screenshot>./media/screenshots/The Red Star-78DF032202B7.jpg</screenshot>
-    <mix>./media/image/The Red Star-0482F2D18F6D.png</mix>
+    <mix>./media/extras/The Red Star [23326]-extra1.png</mix>
     <manual>./media/manuals/The Red Star-4417E2E02B27.pdf</manual>
     <extra1>./media/extras/The Red Star [23326]-extra1.png</extra1>
   </game>
@@ -1025,7 +1025,7 @@ ESTA HISTÓRIA É BASEADA NA HISTÓRIA EM QUADRINHOS THE RED STAR, AMBIENTADA EM
     <titleshot>./media/image/The Simpsons Hit &amp; Run (Br)-E378A9F25D83.jpg</titleshot>
     <manual>./media/manuals/The Simpsons Hit &amp; Run (Br)-CB4D4582A679.pdf</manual>
     <boxback>./media/image/The Simpsons Hit &amp; Run (Br)-5F19D107D533.png</boxback>
-    <extra1>./media/extras/The Simpsons Hit &amp; Run (BR)-extra1.png</extra1>
+    <extra1>./media/image/The Simpsons Hit &amp; Run (Br)-C394D8E371FC.png</extra1>
   </game>
   <game id="22047">
     <path>./The Warriors [22047].chd</path>
@@ -1041,15 +1041,15 @@ ESTA HISTÓRIA É BASEADA NA HISTÓRIA EM QUADRINHOS THE RED STAR, AMBIENTADA EM
     <region>us</region>
     <lang>it,es,de,fr,en</lang>
     <adult>true</adult>
-    <image>./media/image/The Warriors-5C563C0F818E.png</image>
+    <image>./media/extras/The Warriors [22047]-extra1.png</image>
     <video>./media/videos/The Warriors-5D43D5E5381B.mp4</video>
-    <thumbnail>./media/image/The Warriors-5C563C0F818E.png</thumbnail>
+    <thumbnail>./media/extras/The Warriors [22047]-extra1.png</thumbnail>
     <marquee>./media/image/The Warriors-6C8AF57B7B56.png</marquee>
     <wheel>./media/image/The Warriors-6C8AF57B7B56.png</wheel>
-    <boxart>./media/image/The Warriors-5C563C0F818E.png</boxart>
+    <boxart>./media/extras/The Warriors [22047]-extra1.png</boxart>
     <screenshot>./media/screenshots/The Warriors-9C0F6706A6BC.png</screenshot>
     <cartridge>./media/image/The Warriors-CBE0CB61F4A1.png</cartridge>
-    <mix>./media/image/The Warriors-5C563C0F818E.png</mix>
+    <mix>./media/extras/The Warriors [22047]-extra1.png</mix>
     <fanart>./media/fanart/The Warriors-6DE207DB4F43.jpg</fanart>
     <titleshot>./media/image/The Warriors-9D31B5428035.jpg</titleshot>
     <manual>./media/manuals/The Warriors-885FE212EDA2.pdf</manual>
@@ -1070,11 +1070,11 @@ ESTA HISTÓRIA É BASEADA NA HISTÓRIA EM QUADRINHOS THE RED STAR, AMBIENTADA EM
     <region>eu</region>
     <lang>it,es,de,fr,en</lang>
     <adult>true</adult>
-    <image>./media/image/Timesplitters - Future Perfect-71D006470F94.png</image>
+    <image>./media/extras/Timesplitters - Future Perfect [22041]-extra1.png</image>
     <video>./media/videos/Timesplitters - Future Perfect-9F616F001F3A.mp4</video>
     <screenshot>./media/screenshots/Timesplitters - Future Perfect-4DF9CA2AAE0A.jpg</screenshot>
     <cartridge>./media/image/Timesplitters - Future Perfect-E3060BA9E26A.png</cartridge>
-    <mix>./media/image/Timesplitters - Future Perfect-71D006470F94.png</mix>
+    <mix>./media/extras/Timesplitters - Future Perfect [22041]-extra1.png</mix>
     <fanart>./media/fanart/Timesplitters - Future Perfect-5BCC1402EFB8.jpg</fanart>
     <titleshot>./media/image/Timesplitters - Future Perfect-AD0FA44734C7.png</titleshot>
     <manual>./media/manuals/Timesplitters - Future Perfect-89FB1D3B6693.pdf</manual>
@@ -1094,12 +1094,12 @@ ESTA HISTÓRIA É BASEADA NA HISTÓRIA EM QUADRINHOS THE RED STAR, AMBIENTADA EM
     <players>1</players>
     <region>eu,us</region>
     <adult>true</adult>
-    <image>./media/image/True Crime - New York City-D10264A10A9C.png</image>
+    <image>./media/extras/True Crime - New York City [22030]-extra1.png</image>
     <video>./media/videos/True Crime - New York City-6B358CDD4413.mp4</video>
-    <thumbnail>./media/image/True Crime - New York City-D10264A10A9C.png</thumbnail>
-    <boxart>./media/image/True Crime - New York City-D10264A10A9C.png</boxart>
+    <thumbnail>./media/extras/True Crime - New York City [22030]-extra1.png</thumbnail>
+    <boxart>./media/extras/True Crime - New York City [22030]-extra1.png</boxart>
     <cartridge>./media/image/True Crime - New York City-55AF85F839C8.png</cartridge>
-    <mix>./media/image/True Crime - New York City-D10264A10A9C.png</mix>
+    <mix>./media/extras/True Crime - New York City [22030]-extra1.png</mix>
     <fanart>./media/fanart/True Crime - New York City-8741D23002C1.jpg</fanart>
     <manual>./media/manuals/True Crime - New York City-1D7220D58F55.pdf</manual>
     <boxback>./media/image/True Crime - New York City-1D2B8D99191A.png</boxback>
@@ -1120,13 +1120,13 @@ HÁ VÁRIOS TIPOS DE COMBOS E GOLPES ESPECIAIS, ALÉM DE OBJETOS QUE PODEM SER U
     <players>1-4</players>
     <region>eu</region>
     <lang>it,es,de,fr,en</lang>
-    <image>./media/image/Urban Reign-F489985FA525.png</image>
+    <image>./media/extras/Urban Reign [22586]-extra1.png</image>
     <video>./media/videos/Urban Reign-23C626A14E35.mp4</video>
-    <thumbnail>./media/image/Urban Reign-F489985FA525.png</thumbnail>
-    <boxart>./media/image/Urban Reign-F489985FA525.png</boxart>
+    <thumbnail>./media/extras/Urban Reign [22586]-extra1.png</thumbnail>
+    <boxart>./media/extras/Urban Reign [22586]-extra1.png</boxart>
     <screenshot>./media/screenshots/Urban Reign-F3D278EEA415.png</screenshot>
     <cartridge>./media/image/Urban Reign-8F33D2045F78.png</cartridge>
-    <mix>./media/image/Urban Reign-F489985FA525.png</mix>
+    <mix>./media/extras/Urban Reign [22586]-extra1.png</mix>
     <fanart>./media/fanart/Urban Reign-BAF361767C8A.jpg</fanart>
     <manual>./media/manuals/Urban Reign-4ADFE98F3FAE.pdf</manual>
     <boxback>./media/image/Urban Reign-3F1E0B7D2670.png</boxback>
@@ -1155,7 +1155,7 @@ HÁ VÁRIOS TIPOS DE COMBOS E GOLPES ESPECIAIS, ALÉM DE OBJETOS QUE PODEM SER U
     <titleshot>./media/image/Viewtiful Joe (USA)-6616FA433AB9.png</titleshot>
     <manual>./media/manuals/Viewtiful Joe (USA)-3579897BB334.pdf</manual>
     <boxback>./media/image/Viewtiful Joe (USA)-09CF5AA52418.png</boxback>
-    <extra1>./media/extras/Viewtiful Joe (USA)-extra1.png</extra1>
+    <extra1>./media/image/Viewtiful Joe (USA)-5D69F3949DA0.png</extra1>
   </game>
   <game id="22598">
     <path>./X-Men Legends (USA) [22598].chd</path>
@@ -1168,13 +1168,13 @@ HÁ VÁRIOS TIPOS DE COMBOS E GOLPES ESPECIAIS, ALÉM DE OBJETOS QUE PODEM SER U
     <genre>JOGOS DE RPG</genre>
     <genreid>768</genreid>
     <region>us</region>
-    <image>./media/image/X-Men Legends (USA)-E33F53E7F569.png</image>
+    <image>./media/extras/X-Men Legends (USA)-extra1.png</image>
     <video>./media/videos/X-Men Legends (USA)-3AE2E0226533.mp4</video>
-    <thumbnail>./media/image/X-Men Legends (USA)-E33F53E7F569.png</thumbnail>
-    <boxart>./media/image/X-Men Legends (USA)-E33F53E7F569.png</boxart>
+    <thumbnail>./media/extras/X-Men Legends (USA)-extra1.png</thumbnail>
+    <boxart>./media/extras/X-Men Legends (USA)-extra1.png</boxart>
     <screenshot>./media/screenshots/X-Men Legends (USA)-BF20F32879D9.jpg</screenshot>
     <cartridge>./media/image/X-Men Legends (USA)-26E3A98622E7.png</cartridge>
-    <mix>./media/image/X-Men Legends (USA)-E33F53E7F569.png</mix>
+    <mix>./media/extras/X-Men Legends (USA)-extra1.png</mix>
     <fanart>./media/fanart/X-Men Legends (USA)-861AC7E1C46E.jpg</fanart>
     <titleshot>./media/image/X-Men Legends (USA)-3F56A9FB5B55.jpg</titleshot>
     <manual>./media/manuals/X-Men Legends (USA)-B783F75E23F6.pdf</manual>

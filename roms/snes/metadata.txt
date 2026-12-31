@@ -10,7 +10,7 @@ description:
 release: 1994-10-31
 players: 1
 x-id: 2279
-assets.boxFront: ./media/image/Ardy Lightfoot-F3CFB6CC06AB.png
+assets.boxFront: ./media/extras/Ardy Lightfoot-extra1.png
 assets.boxBack: ./media/image/Ardy Lightfoot-A53A5544C16E.png
 assets.cartridge: ./media/image/Ardy Lightfoot-027BF73694CC.png
 assets.marquee: ./media/image/Ardy Lightfoot-892569A894C0.png
@@ -35,7 +35,7 @@ description:
 release: 1993-09-30
 players: 1
 x-id: 2152
-assets.boxFront: ./media/image/Axelay.Sfc (USA).Sfc-39EB7A5AD861.png
+assets.boxFront: ./media/extras/Axelay.Sfc (USA).sfc-extra1.png
 assets.boxBack: ./media/image/Axelay.Sfc (USA).Sfc-3CE056D5D3C8.png
 assets.cartridge: ./media/image/Axelay.Sfc (USA).Sfc-70D3455089DC.png
 assets.marquee: ./media/image/Axelay.Sfc (USA).Sfc-44C5DA30E8FF.png
@@ -60,7 +60,7 @@ description:
 release: 1994-10-02
 players: 1
 x-id: 2662
-assets.boxFront: ./media/image/Bonkers.Sfc (Br).Sfc-57D9015DDD68.png
+assets.boxFront: ./media/extras/Bonkers.Sfc (BR).sfc-extra1.png
 assets.boxBack: ./media/image/Bonkers.Sfc (Br).Sfc-F46947AEF067.png
 assets.cartridge: ./media/image/Bonkers.Sfc (Br).Sfc-6A083ECCA2A3.png
 assets.marquee: ./media/image/Bonkers.Sfc (Br).Sfc-E850524EE9E8.png
@@ -85,7 +85,7 @@ description:
 release: 1992-04-06
 players: 1-2
 x-id: 19017
-assets.boxFront: ./media/image/Contra III - The Alien Wars.Sfc-A75CB03EE3A5.png
+assets.boxFront: ./media/extras/Contra III - The Alien Wars [19017].sfc-extra1.png
 assets.boxBack: ./media/image/Contra III - The Alien Wars.Sfc-12720D626AC6.png
 assets.cartridge: ./media/image/Contra III - The Alien Wars.Sfc-5B29A0F58BFC.png
 assets.marquee: ./media/image/Contra III - The Alien Wars.Sfc-97BFA5052CD7.png
@@ -110,7 +110,7 @@ description:
 release: 1995-11-14
 players: 1-2
 x-id: 2169
-assets.boxFront: ./media/image/Donkey Kong Country 2 - Diddy's Kong Quest.Sfc-EE7820B8BD20.png
+assets.boxFront: ./media/extras/Donkey Kong Country 2 - Diddy's Kong Quest [2169].sfc-extra1.png
 assets.boxBack: ./media/image/Donkey Kong Country 2 - Diddy's Kong Quest.Sfc-DDFFA3E7DC0B.png
 assets.cartridge: ./media/image/Donkey Kong Country 2 - Diddy's Kong Quest.Sfc-297C9D992C5A.png
 assets.marquee: 
@@ -160,7 +160,7 @@ description:
 release: 1994-11-18
 players: 1-2
 x-id: 2149
-assets.boxFront: ./media/image/Donkey Kong Country.Smc-26BA409FDD35.png
+assets.boxFront: ./media/extras/Donkey Kong Country [2149].smc-extra1.png
 assets.boxBack: ./media/image/Donkey Kong Country.Smc-73CF3312614F.png
 assets.cartridge: ./media/image/Donkey Kong Country.Smc-DB05D2DC9ECB.png
 assets.marquee: ./media/image/Donkey Kong Country.Smc-7B512F7E6DB4.png
@@ -185,7 +185,7 @@ description:
 release: 1996-01-25
 players: 1
 x-id: 2269
-assets.boxFront: ./media/image/Earthworm Jim 2.Sfc-7D5C08F26D84.png
+assets.boxFront: ./media/extras/Earthworm Jim 2 [2269].sfc-extra1.png
 assets.boxBack: ./media/image/Earthworm Jim 2.Sfc-FF8DBD8FB98E.png
 assets.cartridge: ./media/image/Earthworm Jim 2.Sfc-A4B248E1DC74.png
 assets.marquee: 
@@ -210,7 +210,7 @@ description:
 release: 1993-01-01
 players: 1-2
 x-id: 2386
-assets.boxFront: ./media/image/Final Fight 2.Smc-90BCB6D5FD25.png
+assets.boxFront: ./media/extras/Final Fight 2 [2386].smc-extra1.png
 assets.boxBack: ./media/image/Final Fight 2.Smc-81A33A6FE099.png
 assets.cartridge: ./media/image/Final Fight 2.Smc-1CEC0E0B8A0E.png
 assets.marquee: 
@@ -235,7 +235,7 @@ description:
 release: 1996-03-13
 players: 1-2
 x-id: 2284
-assets.boxFront: ./media/image/Final Fight 3.Smc-AA479D3DB8EF.png
+assets.boxFront: ./media/extras/Final Fight 3 [2284].smc-extra1.png
 assets.boxBack: ./media/image/Final Fight 3.Smc-39B5FCA7866C.png
 assets.cartridge: ./media/image/Final Fight 3.Smc-A06D37F1B3AD.png
 assets.marquee: 
@@ -260,7 +260,7 @@ description:
 release: 1993-11-01
 players: 1
 x-id: 2229
-assets.boxFront: ./media/image/Flashback.Smc-579B9A8690A9.png
+assets.boxFront: ./media/extras/Flashback [2229].smc-extra1.png
 assets.boxBack: ./media/image/Flashback.Smc-CB9263492952.png
 assets.cartridge: ./media/image/Flashback.Smc-8DDEBC9334B1.png
 assets.marquee: ./media/image/Flashback.Smc-FA17DB346A41.png
@@ -360,7 +360,7 @@ description:
 release: 1991-08-13
 players: 1-2
 x-id: 2361
-assets.boxFront: ./media/image/Gradius Iii.Smc-2CEAAB8CF95C.png
+assets.boxFront: ./media/extras/Gradius III [2361].smc-extra1.png
 assets.boxBack: ./media/image/Gradius Iii.Smc-BD9D9931C7C6.png
 assets.cartridge: ./media/image/Gradius Iii.Smc-A0D13A736D82.png
 assets.marquee: ./media/image/Gradius Iii.Smc-59B1C4465A05.png
@@ -384,7 +384,7 @@ description:
 	O segundo JOGO DA série great battle PARA super famicom QUE começou COM SD great battle EM 1990. Também FAZ parte DA compati HERO series, QUE re-imagina OS personagens gundam, ultraman E kamen rider COMO versões super deformadas (sd) DE parentes. Tamanhos. ISSO FOI PARA QUE OS personagens imensamente altos DE gundam E ultraman pudessem lutar AO LADO DE personagens kamen rider DE tamanho humano. LAST fighter TWIN SE afasta DA jogabilidade DE ação DE CIMA PARA baixo DE SD great battle COM UM formato DE LUTA DE rolagem lateral.
 players: 1-2
 x-id: 38818
-assets.boxFront: ./media/image/Great Battle 2 - Last Fighter Twin, The.Smc-408BD42AE2BC.png
+assets.boxFront: ./media/extras/Great Battle 2 - Last Fighter Twin, The [38818].smc-extra1.png
 assets.boxBack: ./media/image/Great Battle 2 - Last Fighter Twin, The.Smc-A92A1E681A63.png
 assets.cartridge: ./media/image/Great Battle 2 - Last Fighter Twin, The.Smc-E5697B7A5A9F.png
 assets.marquee: ./media/image/Great Battle 2 - Last Fighter Twin, The.Smc-60EBA23EEC13.png
@@ -409,7 +409,7 @@ description:
 release: 1995-09-21
 players: 1-2
 x-id: 2155
-assets.boxFront: ./media/image/Killer Instinct.Sfc-BBDAA8EF7A2B.png
+assets.boxFront: ./media/extras/Killer Instinct [2155].sfc-extra1.png
 assets.boxBack: ./media/image/Killer Instinct.Sfc-F342BEBD10D0.png
 assets.cartridge: ./media/image/Killer Instinct.Sfc-650B2BAEEB0A.png
 assets.marquee: 
@@ -434,7 +434,7 @@ description:
 release: 1994-08-01
 players: 1-2
 x-id: 2415
-assets.boxFront: ./media/image/King Of Dragons.Sfc-52041DA2238C.png
+assets.boxFront: ./media/extras/King Of Dragons [2415].sfc-extra1.png
 assets.boxBack: ./media/image/King Of Dragons.Sfc-0EE673620333.png
 assets.cartridge: ./media/image/King Of Dragons.Sfc-3D5BBF1BC87F.png
 assets.marquee: 
@@ -458,7 +458,7 @@ description:
 	Kishin douji zenki: batoru raiden é UM JOGO DE plataforma/ação visto DE perfil. Você carrega zenki COMO UM garotinho OU COMO UM verdadeiro superdemônio. O primeiro só PODE pular E socar, enquanto O último TEM UMA variedade DE movimentos especiais, COMO bolas DE fogo, ganchos PARA disparar UM tornado OU UM SOCO DE fogo. OS níveis são MAIS OU menos orientados PARA plataforma/exploração OU PURA ação dependendo DO personagem QUE você joga. Alguns níveis terminam COM O chefe habitual.
 players: 1-2
 x-id: 19109
-assets.boxFront: ./media/image/Kishin Douji Zenki - Battle Raiden.Sfc-A1BF592F0DCF.png
+assets.boxFront: ./media/extras/Kishin Douji Zenki - Battle Raiden [19109].sfc-extra1.png
 assets.boxBack: ./media/image/Kishin Douji Zenki - Battle Raiden.Sfc-5BD10A2B62B1.png
 assets.cartridge: ./media/image/Kishin Douji Zenki - Battle Raiden.Sfc-4DE693A921F9.png
 assets.marquee: ./media/image/Kishin Douji Zenki - Battle Raiden.Sfc-3D71E4AECCB2.png
@@ -483,7 +483,7 @@ description:
 release: 1994-04-01
 players: 1-2
 x-id: 2346
-assets.boxFront: ./media/image/Knights Of The Round-0031C9E28C89.png
+assets.boxFront: ./media/extras/Knights Of The Round [2346]-extra1.png
 assets.boxBack: ./media/image/Knights Of The Round-4184E10BDAA9.png
 assets.cartridge: ./media/image/Knights Of The Round-79BDB99FB255.png
 assets.marquee: 
@@ -508,7 +508,7 @@ description:
 release: 1992-09-24
 players: 1
 x-id: 2138
-assets.boxFront: ./media/image/Legend Of Zelda, The - A Link To The Past (Br).Smc-543060460DCE.png
+assets.boxFront: ./media/extras/Legend of Zelda, The - A Link to the Past (BR).smc-extra1.png
 assets.boxBack: ./media/image/Legend Of Zelda, The - A Link To The Past (Br).Smc-0A29F096093D.png
 assets.cartridge: ./media/image/Legend Of Zelda, The - A Link To The Past (Br).Smc-07C33DEACDFC.png
 assets.marquee: ./media/image/Legend Of Zelda, The - A Link To The Past (Br).Smc-0737F2B43579.png
@@ -532,7 +532,7 @@ description:
 	O REINO DE TOARU É UM LUGAR PRÓSPERO, PACÍFICO E FAMOSO POR SUA MAGIA. DENTRO DO CASTELO TOARU RESIDE A JOIA MÁGICA E REZA A LENDA QUE ELA CONCEDE A PESSOA QUE A SEGURAR UM GRANDE PODER MÁGICO. POR CONTA DISSO, ELA É SELADA DENTRO DO CASTELO PARA PREVENIR QUE CAIA NAS MÃOS ERRADAS. UMA NOITE, UMA FIGURA SOMBRIA E SEU EXÉRCITO DE MONSTROS INVADEM O CASTELO E ROUBAM A JOIA. ARMADO COM UMA ESPADA E PODERES MÁGICOS, A PRINCESA TOARU PARTE EM UMA JORNADA PARA RECUPERAR A JOIA E SALVAR O MUNDO.
 players: 1-5
 x-id: 19125
-assets.boxFront: ./media/image/Magical Pop'n-ADAE222E1A9C.png
+assets.boxFront: ./media/extras/Magical Pop'n [19125]-extra1.png
 assets.boxBack: ./media/image/Magical Pop'n-7A8CCF365F47.png
 assets.cartridge: ./media/image/Magical Pop'n-77B1C8420273.png
 assets.marquee: ./media/image/Magical Pop'n-AAA07A959BB4.png
@@ -557,7 +557,7 @@ description:
 release: 1994-08-25
 players: 1
 x-id: 2159
-assets.boxFront: ./media/image/Mega Man X.Sfc-09C67C59946A.png
+assets.boxFront: ./media/extras/Mega Man X [2159].sfc-extra1.png
 assets.boxBack: ./media/image/Mega Man X.Sfc-15124BA6AF34.png
 assets.cartridge: ./media/image/Mega Man X.Sfc-A9B10A878A91.png
 assets.marquee: 
@@ -582,7 +582,7 @@ description:
 release: 1995-07-12
 players: 1
 x-id: 2209
-assets.boxFront: ./media/image/Mega Man X2.Smc-DEF6BC335A1B.png
+assets.boxFront: ./media/extras/Mega Man X2 [2209].smc-extra1.png
 assets.boxBack: ./media/image/Mega Man X2.Smc-817F65256C61.png
 assets.cartridge: ./media/image/Mega Man X2.Smc-F0F147B979F4.png
 assets.marquee: 
@@ -607,7 +607,7 @@ description:
 release: 1996-07-25
 players: 1
 x-id: 2191
-assets.boxFront: ./media/image/Mega Man X3.Smc-FE8694EFA759.png
+assets.boxFront: ./media/extras/Mega Man X3 [2191].smc-extra1.png
 assets.boxBack: ./media/image/Mega Man X3.Smc-160BCC2BFFBF.png
 assets.cartridge: ./media/image/Mega Man X3.Smc-589D7444B5F9.png
 assets.marquee: ./media/image/Mega Man X3.Smc-6C844A10EF98.png
@@ -632,7 +632,7 @@ description:
 release: 1993-10-28
 players: 1-2
 x-id: 2178
-assets.boxFront: ./media/image/Mortal Kombat.Sfc-CB3E969450E8.png
+assets.boxFront: ./media/extras/Mortal Kombat [2178].sfc-extra1.png
 assets.boxBack: ./media/image/Mortal Kombat.Sfc-F7F523D9B8E5.png
 assets.cartridge: ./media/image/Mortal Kombat.Sfc-713EAA2638EA.png
 assets.marquee: 
@@ -656,7 +656,7 @@ description:
 	O JOGO é UMA mistura DE brigas E plataformas baseado NO mangá DE mesmo título sobre UM menino E SEUS amigos incomuns EM UMA ILHA tropical. O personagem DO jogador é shintaro, UM membro DO exército genma, enquanto ELE corre PELA ILHA PARA descobrir DE ONDE VEIO UM monte DE monstros invasores. Shintaro TEM UM movimento DE SOCO rápido E UM ataque DE RAIO carregado, E LUTA contra vários sub-chefes enquanto avança pelos níveis. Ocasionalmente, ELE também encontrará personagens DO mangá, incluindo tanno E itou, QUE são UM peixe travesti E UM caracol ROSA afeminado, respectivamente.
 players: 1
 x-id: 59600
-assets.boxFront: ./media/image/Papuwa-Kun-71C7E44FAAA2.png
+assets.boxFront: ./media/extras/Papuwa-Kun-extra1.png
 assets.boxBack: ./media/image/Papuwa-Kun-B7205825A38A.png
 assets.cartridge: 
 assets.marquee: 
@@ -705,7 +705,7 @@ description:
 	O ANO é 195 depois DA colonização, A guerra entre AS colônias espaciais E A terra começou. PARA DAR vantagem AOS colonos, ELES enviam 5 jovens soldados, treinados à perfeição, PARA A terra NOS gundams MAIS poderosos. COM SUA chegada, A maré DA guerra MUDA A medida QUE ELES batalham contra AS forças DA terra.
 players: 1-2
 x-id: 64980
-assets.boxFront: ./media/image/Shin Kidou Senki Gundam W - Endless Duel.Smc-36FCC0665D43.png
+assets.boxFront: ./media/extras/Shin Kidou Senki Gundam W - Endless Duel [64980].smc-extra1.png
 assets.boxBack: ./media/image/Shin Kidou Senki Gundam W - Endless Duel.Smc-47FF4F873B7B.png
 assets.cartridge: ./media/image/Shin Kidou Senki Gundam W - Endless Duel.Smc-231CF3EF565F.png
 assets.marquee: ./media/image/Shin Kidou Senki Gundam W - Endless Duel.Smc-9317E2F2840F.png
@@ -730,7 +730,7 @@ description:
 release: 1994-03-25
 players: 1
 x-id: 2242
-assets.boxFront: ./media/image/Skyblazer.Sfc-E567F7967F5C.png
+assets.boxFront: ./media/extras/Skyblazer [2242].sfc-extra1.png
 assets.boxBack: ./media/image/Skyblazer.Sfc-1775EFC5D4C9.png
 assets.cartridge: ./media/image/Skyblazer.Sfc-197FFD73A64A.png
 assets.marquee: 
@@ -755,7 +755,7 @@ description:
 release: 1994-04-26
 players: 1-2
 x-id: 2504
-assets.boxFront: ./media/image/Sonic Blast Man Ii.Smc-313FCB7CDAFB.png
+assets.boxFront: ./media/extras/Sonic Blast Man II [2504].smc-extra1.png
 assets.boxBack: ./media/image/Sonic Blast Man Ii.Smc-F7F3418BAAC0.png
 assets.cartridge: ./media/image/Sonic Blast Man Ii.Smc-732C32D1EEE3.png
 assets.marquee: 
@@ -780,7 +780,7 @@ description:
 release: 1993-01-01
 players: 1
 x-id: 88761
-assets.boxFront: ./media/image/Sonic Blast Man.Smc-E94D1CDA5F03.png
+assets.boxFront: ./media/extras/Sonic Blast Man [88761].smc-extra1.png
 assets.boxBack: ./media/image/Sonic Blast Man.Smc-FC2FB3F2C507.png
 assets.cartridge: ./media/image/Sonic Blast Man.Smc-025DE2D0EEEC.png
 assets.marquee: 
@@ -805,7 +805,7 @@ description:
 release: 1994-10-02
 players: 1
 x-id: 2418
-assets.boxFront: ./media/image/Sparkster.Sfc-AC1155194874.png
+assets.boxFront: ./media/extras/Sparkster [2418].sfc-extra1.png
 assets.boxBack: ./media/image/Sparkster.Sfc-14391C1516E1.png
 assets.cartridge: ./media/image/Sparkster.Sfc-C362103C54B6.png
 assets.marquee: ./media/image/Sparkster.Sfc-A069CDFD99EE.png
@@ -830,7 +830,7 @@ description:
 release: 1993-06-03
 players: 1
 x-id: 19196
-assets.boxFront: ./media/image/Starwing.Smc-164D585E7BE2.png
+assets.boxFront: ./media/extras/Starwing [19196].smc-extra1.png
 assets.boxBack: ./media/image/Starwing.Smc-DB5AFD82EC0D.png
 assets.cartridge: ./media/image/Starwing.Smc-71EBB31AF5CF.png
 assets.marquee: ./media/image/Starwing.Smc-B047D3F665B7.png
@@ -855,7 +855,7 @@ description:
 release: 1996-12-19
 players: 1-2
 x-id: 2215
-assets.boxFront: ./media/image/Street Fighter Alpha 2.Sfc-153DA90F82F6.png
+assets.boxFront: ./media/extras/Street Fighter Alpha 2 [2215].sfc-extra1.png
 assets.boxBack: ./media/image/Street Fighter Alpha 2.Sfc-E77C7D217B60.png
 assets.cartridge: ./media/image/Street Fighter Alpha 2.Sfc-8051EBD641D6.png
 assets.marquee: 
@@ -880,7 +880,7 @@ description:
 release: 1993-08-01
 players: 1-2
 x-id: 2176
-assets.boxFront: ./media/image/Street Fighter II Turbo.Sfc-0FE136B1D11A.png
+assets.boxFront: ./media/extras/Street Fighter II Turbo [2176].sfc-extra1.png
 assets.boxBack: ./media/image/Street Fighter II Turbo.Sfc-70AD7AA032E1.png
 assets.cartridge: ./media/image/Street Fighter II Turbo.Sfc-4A055342A3BF.png
 assets.marquee: ./media/image/Street Fighter II Turbo.Sfc-D63D1803EC2C.png
@@ -905,7 +905,7 @@ description:
 release: 1993-10-01
 players: 1-2
 x-id: 2292
-assets.boxFront: ./media/image/Sunset Riders.Sfc-EAC3E06872AB.png
+assets.boxFront: ./media/extras/Sunset Riders [2292].sfc-extra1.png
 assets.boxBack: ./media/image/Sunset Riders.Sfc-132D14352212.png
 assets.cartridge: ./media/image/Sunset Riders.Sfc-1DA1CB2956EA.png
 assets.marquee: 
@@ -930,7 +930,7 @@ description:
 release: 1995-01-01
 players: 1
 x-id: 2528
-assets.boxFront: ./media/image/Super Adventure Island Ii.Sfc-61E63F297800.png
+assets.boxFront: ./media/extras/Super Adventure Island II [2528].sfc-extra1.png
 assets.boxBack: ./media/image/Super Adventure Island Ii.Sfc-AE4A1603B1CF.png
 assets.cartridge: ./media/image/Super Adventure Island Ii.Sfc-8798CF8E49B7.png
 assets.marquee: 
@@ -955,7 +955,7 @@ description:
 release: 1992-11-19
 players: 1
 x-id: 2336
-assets.boxFront: ./media/image/Super Adventure Island.Sfc-1C6A435CA21F.png
+assets.boxFront: ./media/extras/Super Adventure Island [2336].sfc-extra1.png
 assets.boxBack: ./media/image/Super Adventure Island.Sfc-1CBEC65A20B4.png
 assets.cartridge: ./media/image/Super Adventure Island.Sfc-E007F7304CB0.png
 assets.marquee: ./media/image/Super Adventure Island.Sfc-AE96651BCD92.png
@@ -980,7 +980,7 @@ description:
 release: 1992-10-30
 players: 1
 x-id: 2241
-assets.boxFront: ./media/image/Super Aleste.Sfc-E683CD62B8AE.png
+assets.boxFront: ./media/extras/Super Aleste [2241].sfc-extra1.png
 assets.boxBack: ./media/image/Super Aleste.Sfc-3A9E2221BE51.png
 assets.cartridge: ./media/image/Super Aleste.Sfc-FA9F409FE4CC.png
 assets.marquee: ./media/image/Super Aleste.Sfc-F4094F1B1163.png
@@ -1005,7 +1005,7 @@ description:
 release: 1995-02-23
 players: 1-4
 x-id: 2322
-assets.boxFront: ./media/image/Super Bomberman 2.Smc-FAF67BAE57A9.png
+assets.boxFront: ./media/extras/Super Bomberman 2 [2322].smc-extra1.png
 assets.boxBack: ./media/image/Super Bomberman 2.Smc-D886A5028432.png
 assets.cartridge: ./media/image/Super Bomberman 2.Smc-40D13216CC8E.png
 assets.marquee: ./media/image/Super Bomberman 2.Smc-0E8DD5B6CFCD.png
@@ -1030,7 +1030,7 @@ description:
 release: 1992-11-23
 players: 1
 x-id: 2173
-assets.boxFront: ./media/image/Super Castlevania Iv.Smc-6481FE2E4620.png
+assets.boxFront: ./media/extras/Super Castlevania IV [2173].smc-extra1.png
 assets.boxBack: ./media/image/Super Castlevania Iv.Smc-1F6DC74DA2DE.png
 assets.cartridge: ./media/image/Super Castlevania Iv.Smc-6DB2EC5A6793.png
 assets.marquee: 
@@ -1054,7 +1054,7 @@ description:
 	SUPER NINJA KUN É UM JOGO DE AÇÃO/PLATAFORMA QUE PODE SER JOGADO POR 2 JOGADORES SIMULTANEAMENTE. É DE FATO UM REMAKE DO JOGO DE ARCADE DE 1984 NINJA KUN, MAS COM UMA DIREÇÃO DIGNA DO NINTENDO 16 BITS. VOCÊ CONTROLA UM (OU DOIS) PEQUENO NINJA DO LADO QUE DEVE CHEGAR AO FINAL DE CADA NÍVEL E LUTAR CONTRA UM CHEFE. SUA PROGRESSÃO É DIFICULTADA POR INÚMEROS INIMIGOS QUE ATACAM DE TODOS OS LADOS, MAS ELE PODE SE DEFENDER LANÇANDO SHURIKEN E SALTANDO SOBRE OS INIMIGOS PARA ATORDOÁ-LOS. TAMBÉM É POSSÍVEL CORRER PRESSIONANDO DUAS VEZES RAPIDAMENTE EM UMA DIREÇÃO. CADA INIMIGO ELIMINADO PROVOCA O APARECIMENTO DE UMA ALMA. COLETÁ-LOS PREENCHE UM CALIBRE ESPECIAL QUE LHE PERMITE INVOCAR UM PODER QUANDO ELE ESTÁ CHEIO. APÓS CADA NÍVEL, VOCÊ RECEBE UMA NOVA ARMA QUE PODE SER SUBSTITUÍDA PELO SHURIKEN A QUALQUER MOMENTO.
 players: 1-2
 x-id: 65133
-assets.boxFront: ./media/image/Super Ninja-Kun-D4677128AEE7.png
+assets.boxFront: ./media/extras/Super Ninja-Kun [65133]-extra1.png
 assets.boxBack: ./media/image/Super Ninja-Kun-E7E454D42EDA.png
 assets.cartridge: ./media/image/Super Ninja-Kun-C508E2F2863F.png
 assets.marquee: ./media/image/Super Ninja-Kun-D9F180269625.png
@@ -1079,7 +1079,7 @@ description:
 release: 1992-06-04
 players: 1
 x-id: 2157
-assets.boxFront: ./media/image/Super R-Type.Smc-F95320644E52.png
+assets.boxFront: ./media/extras/Super R-Type [2157].smc-extra1.png
 assets.boxBack: ./media/image/Super R-Type.Smc-37DA01F20037.png
 assets.cartridge: ./media/image/Super R-Type.Smc-229C32BD4AEC.png
 assets.marquee: 
@@ -1129,7 +1129,7 @@ description:
 release: 1994-11-01
 players: 1
 x-id: 2409
-assets.boxFront: ./media/image/The Death And Return Of Superman.Sfc-C82403E14618.png
+assets.boxFront: ./media/extras/The Death And Return Of Superman [2409].sfc-extra1.png
 assets.boxBack: ./media/image/The Death And Return Of Superman.Sfc-AC740308199A.png
 assets.cartridge: ./media/image/The Death And Return Of Superman.Sfc-CC5403C38946.png
 assets.marquee: 
@@ -1153,7 +1153,7 @@ description:
 	THE great battle III é UM JOGO DE LUTA COM rolagem apresentando F91 gundam, kamen rider, ultraman E O personagem original DA série great battle, fighter roar. O JOGO SE passa EM UM mundo DE fantasia E todos OS personagens USAM armas medievais NA batalha. O JOGO é O terceiro DA série DE jogos DE LUTA / TIRO great battle E O sétimo JOGO compati HERO series PARA O super famicom (de dezessete).
 players: 1-2
 x-id: 38819
-assets.boxFront: ./media/image/The Great Battle 3.Smc-28BACAA6BAF0.png
+assets.boxFront: ./media/extras/The Great Battle 3 [38819].smc-extra1.png
 assets.boxBack: ./media/image/The Great Battle 3.Smc-557C4709A81B.png
 assets.cartridge: ./media/image/The Great Battle 3.Smc-39CEC16F26D5.png
 assets.marquee: ./media/image/The Great Battle 3.Smc-0C4348B87A7A.png
@@ -1177,7 +1177,7 @@ description:
 	THE great battle IV é O quarto JOGO THE great battle DA grande compati HERO series, QUE VISA combinar OS heróis E vilões DE ultraman, gundam E kamen rider EM formato SD ONDE estão todos EM tamanho uniforme. THE great battle são OS jogos "principais" DA série HERO compati, apresentando jogabilidade DE ação 2D DE rolagem lateral padrão COM elementos DE TIRO E plataforma. OS jogadores podem alternar SEU personagem jogável entre OS três protagonistas DAS respectivas franquias DA série A qualquer momento. TEM SEUS próprios pontos fortes E fracos. A série recebeu MAIS UMA sequência DO super famicom EM 1995: THE great battle v. OS jogos futuros apareceriam EM sistemas separados.
 players: 1-2
 x-id: 38820
-assets.boxFront: ./media/image/The Great Battle 4.Smc-548A3458372A.png
+assets.boxFront: ./media/extras/The Great Battle 4 [38820].smc-extra1.png
 assets.boxBack: ./media/image/The Great Battle 4.Smc-B43362CCF175.png
 assets.cartridge: ./media/image/The Great Battle 4.Smc-B7FF761DD0EF.png
 assets.marquee: ./media/image/The Great Battle 4.Smc-DA6EBF74F06A.png
@@ -1201,7 +1201,7 @@ description:
 	THE great battle V é UM JOGO DE ação PARA O super famicom E O quinto JOGO DA subsérie THE great battle, QUE POR SUA VEZ FAZ parte DA maior série compati HERO QUE combina OS universos DE ultraman, kamen rider E SD gundam. ESTE JOGO mostra OS quatro personagens principais - ultraman, kamen rider, SD knight gundam E fighter ROAR - lutando contra SEUS inimigos habituais EM UM planeta DO velho oeste. OS níveis são divididos entre estágios DE ação/plataforma DE rolagem lateral 2D E estágios DE TIRO EM terceira pessoa QUE SE assemelham AOS DO popular WILD GUNS DE natsume.
 players: 1-2
 x-id: 38822
-assets.boxFront: ./media/image/The Great Battle 5.Smc-CC3A1CEF387F.png
+assets.boxFront: ./media/extras/The Great Battle 5 [38822].smc-extra1.png
 assets.boxBack: ./media/image/The Great Battle 5.Smc-AEAED24D526F.png
 assets.cartridge: ./media/image/The Great Battle 5.Smc-4C8C6E989D5D.png
 assets.marquee: ./media/image/The Great Battle 5.Smc-446C93ED1B6F.png
@@ -1226,7 +1226,7 @@ description:
 release: 1994-12-08
 players: 1
 x-id: 2189
-assets.boxFront: ./media/image/The Lion King.Smc-110C28A436B6.png
+assets.boxFront: ./media/extras/The Lion King [2189].smc-extra1.png
 assets.boxBack: ./media/image/The Lion King.Smc-A632CD0D71D9.png
 assets.cartridge: ./media/image/The Lion King.Smc-EC7F7FC1DF5A.png
 assets.marquee: ./media/image/The Lion King.Smc-E850E590D5A7.png
@@ -1276,7 +1276,7 @@ description:
 release: 1996-11-28
 players: 1-2
 x-id: 2196
-assets.boxFront: ./media/image/Ultimate Mortal Kombat 3.Sfc-D72E384FEC4E.png
+assets.boxFront: ./media/extras/Ultimate Mortal Kombat 3 [2196].sfc-extra1.png
 assets.boxBack: ./media/image/Ultimate Mortal Kombat 3.Sfc-4179D917B1AD.png
 assets.cartridge: ./media/image/Ultimate Mortal Kombat 3.Sfc-9E854506A19F.png
 assets.marquee: 
@@ -1301,7 +1301,7 @@ description:
 release: 1996-10-31
 players: 1-2
 x-id: 2252
-assets.boxFront: ./media/image/Wild Guns.Sfc-826E878590CB.png
+assets.boxFront: ./media/extras/Wild Guns [2252].sfc-extra1.png
 assets.boxBack: ./media/image/Wild Guns.Sfc-8B1296FC4FE6.png
 assets.cartridge: ./media/image/Wild Guns.Sfc-38EC91197307.png
 assets.marquee: 
@@ -1326,7 +1326,7 @@ description:
 release: 1996-09-29
 players: 1-8
 x-id: 2318
-assets.boxFront: ./media/image/Worms.Smc-60F8EE134BAF.png
+assets.boxFront: ./media/extras/Worms [2318].smc-extra1.png
 assets.boxBack: ./media/image/Worms.Smc-318DB2C27D21.png
 assets.cartridge: ./media/image/Worms.Smc-61218CC98A22.png
 assets.marquee: ./media/image/Worms.Smc-A7B944095B3C.png
@@ -1351,7 +1351,7 @@ description:
 release: 1994-01-27
 players: 1-2
 x-id: 19248
-assets.boxFront: ./media/image/Zombies.Sfc-A8B0080D3695.png
+assets.boxFront: ./media/extras/Zombies [19248].sfc-extra1.png
 assets.boxBack: ./media/image/Zombies.Sfc-43A618250879.png
 assets.cartridge: ./media/image/Zombies.Sfc-C57F573AA5E0.png
 assets.marquee: ./media/image/Zombies.Sfc-B63B670EA16F.png

@@ -10,7 +10,7 @@ description:
 release: 2001-05-18
 players: 1
 x-id: 19329
-assets.boxFront: ./media/image/Alone In The Dark - The New Nightmare (Br)-2226EACA592A.png
+assets.boxFront: ./media/extras/Alone In The Dark - The New Nightmare (BR) [19329]-extra1.png
 assets.boxBack: ./media/image/Alone In The Dark - The New Nightmare (Br)-92641EE432F3.png
 assets.cartridge: ./media/image/Alone In The Dark - The New Nightmare (Br)-F55DDE2821F6.png
 assets.marquee: ./media/image/Alone In The Dark - The New Nightmare (Br)-5C35306EA31D.png
@@ -35,7 +35,7 @@ description:
 release: 1997-11-01
 players: 1
 x-id: 19269
-assets.boxFront: ./media/image/Castlevania - Symphony Of The Night (Br)-9B4E7C21DCAE.png
+assets.boxFront: ./media/extras/Castlevania - Symphony Of The Night (BR) [19269]-extra1.png
 assets.boxBack: ./media/image/Castlevania - Symphony Of The Night (Br)-E8AEA0368555.png
 assets.cartridge: ./media/image/Castlevania - Symphony Of The Night (Br)-8EDD3B40922E.png
 assets.marquee: ./media/image/Castlevania - Symphony Of The Night (Br)-2F8722E65A94.png
@@ -61,7 +61,7 @@ A HISTÓRIA COMEÇA QUANDO UMA CIDADE É ATACADA POR DEMÔNIOS. AO TENTAR DETÊ-
 O JOGADOR CONTROLA RALPH USANDO AS SETAS DO DIRECIONAL E O BOTÃO DE PULO, MANOBRANDO-O EM MEIO A ARMADILHAS TRAIÇOEIRAS E PLATAFORMAS INSTÁVEIS. RALPH TAMBÉM PODE USAR SUA ESPADA PARA DERROTAR INIMIGOS. O PERSONAGEM NÃO POSSUI PONTOS DE VIDA: ELE TEM UM ESCUDO QUE O PROTEGE APENAS UMA VEZ, SENDO ATINGIDO NOVAMENTE, SOFRERÁ DANO FATAL.
 players: 1
 x-id: 105228
-assets.boxFront: ./media/image/Chippoke Ralph No Daibouken - The Adventure Of Little Ralph (Japan)-311D88A0A249.png
+assets.boxFront: ./media/extras/Chippoke Ralph No Daibouken - The Adventure Of Little Ralph (JAPAN) [105228]-extra1.png
 assets.boxBack: ./media/image/Chippoke Ralph No Daibouken - The Adventure Of Little Ralph (Japan)-E664278E71A5.png
 assets.cartridge: ./media/image/Chippoke Ralph No Daibouken - The Adventure Of Little Ralph (Japan)-B1743B347CE9.png
 assets.marquee: ./media/image/Chippoke Ralph No Daibouken - The Adventure Of Little Ralph (Japan)-E522B212E112.png
@@ -88,7 +88,7 @@ description:
 release: 1997-03-13
 players: 1-2
 x-id: 19993
-assets.boxFront: ./media/image/Contra - Legacy Of War (Br)-95873B7C6E5B.png
+assets.boxFront: ./media/extras/Contra - Legacy Of War (BR) [19993]-extra1.png
 assets.boxBack: ./media/image/Contra - Legacy Of War (Br)-5FEDC70CE3C9.png
 assets.cartridge: ./media/image/Contra - Legacy Of War (Br)-A53861B1EF38.png
 assets.marquee: 
@@ -113,7 +113,7 @@ description:
 release: 2000-05-31
 players: 1
 x-id: 102981
-assets.boxFront: ./media/image/Covert Ops - Nuclear Dawn (USA)-14AB43CF33BD.png
+assets.boxFront: ./media/extras/Covert Ops - Nuclear Dawn (USA) [102981]-extra1.png
 assets.boxBack: ./media/image/Covert Ops - Nuclear Dawn (USA)-996E55919B50.png
 assets.cartridge: ./media/image/Covert Ops - Nuclear Dawn (USA)-F31CA09B301A.png
 assets.marquee: ./media/image/Covert Ops - Nuclear Dawn (USA)-B46413200E23.png
@@ -196,7 +196,7 @@ EM UMA SUPERFÍCIE FUTURÍSTICA, UKA-UKA, QUE É A TAL MÁSCARA MALIGNA, BRIGA C
 release: 1998-12-11
 players: 1
 x-id: 19262
-assets.boxFront: ./media/image/Crash Bandicoot 3 - Warped (Br)-10D8AF0F8043.png
+assets.boxFront: ./media/extras/Crash Bandicoot 3 - Warped (BR) [19262]-extra1.png
 assets.boxBack: ./media/image/Crash Bandicoot 3 - Warped (Br)-96BCAF572657.png
 assets.cartridge: ./media/image/Crash Bandicoot 3 - Warped (Br)-F744CB0EA4F9.png
 assets.marquee: 
@@ -250,7 +250,7 @@ description:
 release: 1999-10-01
 players: 1
 x-id: 19252
-assets.boxFront: ./media/image/Dino Crisis (Br)-4B0EB5C92A91.png
+assets.boxFront: ./media/extras/Dino Crisis (BR) [19252]-extra1.png
 assets.boxBack: ./media/image/Dino Crisis (Br)-19D8DA7AF3B1.png
 assets.cartridge: ./media/image/Dino Crisis (Br)-A3E8BD7F7D18.png
 assets.marquee: ./media/image/Dino Crisis (Br)-D2AE99A77247.png
@@ -276,7 +276,7 @@ O JOGO POSSUI UM TOTAL DE 28 NÍVEIS, QUE VARIAM DE LOS ANGELES NA ÉPOCA PRESEN
 release: 1998-12-01
 players: 1-2
 x-id: 19364
-assets.boxFront: ./media/image/Duke Nukem - Time To Kill (Br)-D7D1689FE349.png
+assets.boxFront: ./media/extras/Duke Nukem - Time To Kill (BR) [19364]-extra1.png
 assets.boxBack: ./media/image/Duke Nukem - Time To Kill (Br)-5B7D3D9A7E3D.png
 assets.cartridge: ./media/image/Duke Nukem - Time To Kill (Br)-BDEE4C7DC2E4.png
 assets.marquee: ./media/image/Duke Nukem - Time To Kill (Br)-743E13E534DB.png
@@ -307,7 +307,7 @@ description:
 release: 1997-08-30
 players: 1-4
 x-id: 20005
-assets.boxFront: ./media/image/Fantastic Four (USA)-023D1717AC8D.png
+assets.boxFront: ./media/extras/Fantastic Four (USA) [20005]-extra1.png
 assets.boxBack: ./media/image/Fantastic Four (USA)-9E2C61BCBDD4.png
 assets.cartridge: ./media/image/Fantastic Four (USA)-0C421A680BC5.png
 assets.marquee: 
@@ -358,7 +358,7 @@ description:
 release: 1998-09-28
 players: 1-2
 x-id: 19482
-assets.boxFront: ./media/image/Future Cop - L.A.P.D (USA)-C6DCBB78607D.png
+assets.boxFront: ./media/extras/Future Cop - L.A.P.D (USA) [19482]-extra1.png
 assets.boxBack: ./media/image/Future Cop - L.A.P.D (USA)-C7F140F8801F.png
 assets.cartridge: ./media/image/Future Cop - L.A.P.D (USA)-3858081C84A0.png
 assets.marquee: 
@@ -384,7 +384,7 @@ description:
 release: 2001-02-23
 players: 1-4
 x-id: 19585
-assets.boxFront: ./media/image/Gekido - Urban Fighters (Br)-DC211F5BB972.png
+assets.boxFront: ./media/extras/Gekido - Urban Fighters (BR) [19585]-extra1.png
 assets.boxBack: ./media/image/Gekido - Urban Fighters (Br)-80773E841FE1.png
 assets.cartridge: ./media/image/Gekido - Urban Fighters (Br)-CE0481DB0CCB.png
 assets.marquee: ./media/image/Gekido - Urban Fighters (Br)-EC50BE0B358F.png
@@ -409,7 +409,7 @@ description:
 release: 1998-05-08
 players: 1-2
 x-id: 19295
-assets.boxFront: ./media/image/Gran Turismo (Br)-4DC561BEDD97.png
+assets.boxFront: ./media/extras/Gran Turismo (BR)-extra1.png
 assets.boxBack: ./media/image/Gran Turismo (Br)-96B59133D795.png
 assets.cartridge: ./media/image/Gran Turismo (Br)-C2A11DFE24F1.png
 assets.marquee: ./media/image/Gran Turismo (Br)-70B5C1B917AA.png
@@ -434,7 +434,7 @@ description:
 release: 1998-07-31
 players: 1
 x-id: 19312
-assets.boxFront: ./media/image/Heart Of Darkness (USA)-2A1FCC0A1A27.png
+assets.boxFront: ./media/extras/Heart Of Darkness (USA) [19312]-extra1.png
 assets.boxBack: ./media/image/Heart Of Darkness (USA)-336251C4809A.png
 assets.cartridge: ./media/image/Heart Of Darkness (USA)-2B1A22684944.png
 assets.marquee: ./media/image/Heart Of Darkness (USA)-6E678D44AD59.png
@@ -460,7 +460,7 @@ PORÉM, SEGUINDO NA BUSCA DE SEU AVÔ, ELE ACABA NUM BECO SEM SAÍDA, DE ONDE EL
 release: 2000-01-01
 players: 1
 x-id: 19491
-assets.boxFront: ./media/image/Jackie Chan Stuntmaster (Br)-9E6BD6CDF473.png
+assets.boxFront: ./media/extras/Jackie Chan Stuntmaster (BR) [19491]-extra1.png
 assets.boxBack: ./media/image/Jackie Chan Stuntmaster (Br)-3C5320763378.png
 assets.cartridge: ./media/image/Jackie Chan Stuntmaster (Br)-56CE5E679F37.png
 assets.marquee: 
@@ -485,7 +485,7 @@ description:
 release: 1998-06-05
 players: 1
 x-id: 19468
-assets.boxFront: ./media/image/Klonoa - Door To Phantomile (USA)-4D4E36CA7F2C.png
+assets.boxFront: ./media/extras/Klonoa - Door To Phantomile (USA) [19468]-extra1.png
 assets.boxBack: ./media/image/Klonoa - Door To Phantomile (USA)-DD299AB462E9.png
 assets.cartridge: ./media/image/Klonoa - Door To Phantomile (USA)-C6C7C33219A5.png
 assets.marquee: 
@@ -510,7 +510,7 @@ description:
 release: 1999-09-03
 players: 1
 x-id: 19290
-assets.boxFront: ./media/image/Legacy Of Kain - Soul Reaver (Br)-61316B0E245A.png
+assets.boxFront: ./media/extras/Legacy Of Kain - Soul Reaver (BR)-extra1.png
 assets.boxBack: ./media/image/Legacy Of Kain - Soul Reaver (Br)-ACBD7FB22398.png
 assets.cartridge: ./media/image/Legacy Of Kain - Soul Reaver (Br)-A2451D0D07F2.png
 assets.marquee: ./media/image/Legacy Of Kain - Soul Reaver (Br)-73A4D5DA3427.png
@@ -560,7 +560,7 @@ description:
 release: 1998-12-04
 players: 1
 x-id: 19940
-assets.boxFront: ./media/image/Mega Man X4 (Br)-553C633D09DD.png
+assets.boxFront: ./media/extras/Mega Man X4 (BR) [19940]-extra1.png
 assets.boxBack: ./media/image/Mega Man X4 (Br)-512C181292F7.png
 assets.cartridge: ./media/image/Mega Man X4 (Br)-1D81DB438FAA.png
 assets.marquee: 
@@ -589,7 +589,7 @@ MAIS CONTEÚDO: SPECIAL COMBAT SCHOOL E GALLERY SECTION IRÃO PREENCHER AS LACUN
 release: 2003-08-01
 players: 1-2
 x-id: 19476
-assets.boxFront: ./media/image/Metal Slug X (USA)-55AF74C82681.png
+assets.boxFront: ./media/extras/Metal Slug X (USA) [19476]-extra1.png
 assets.boxBack: ./media/image/Metal Slug X (USA)-FE352872AC7C.png
 assets.cartridge: ./media/image/Metal Slug X (USA)-C01A53422CDC.png
 assets.marquee: 
@@ -614,7 +614,7 @@ description:
 release: 1998-06-24
 players: 1-2
 x-id: 19487
-assets.boxFront: ./media/image/Mortal Kombat 4 (Br)-598514618A3D.png
+assets.boxFront: ./media/extras/Mortal Kombat 4 (BR) [19487]-extra1.png
 assets.boxBack: ./media/image/Mortal Kombat 4 (Br)-EEE6CC60E3CE.png
 assets.cartridge: ./media/image/Mortal Kombat 4 (Br)-08AD854718BF.png
 assets.marquee: ./media/image/Mortal Kombat 4 (Br)-1DCDF174F82C.png
@@ -640,7 +640,7 @@ O ÓXIDO NITROSO, UM SUBPRODUTO POLUENTE EMITIDO DENTRO DO TORUS, FORNECE UM COM
 release: 1998-09-01
 players: 1-2
 x-id: 19980
-assets.boxFront: ./media/image/N2o - Nitrous Oxide (USA)-8F7A17A07658.png
+assets.boxFront: ./media/extras/N2o - Nitrous Oxide (USA) [19980]-extra1.png
 assets.boxBack: ./media/image/N2o - Nitrous Oxide (USA)-5C6548762D7D.png
 assets.cartridge: ./media/image/N2o - Nitrous Oxide (USA)-C9DD5D97AA22.png
 assets.marquee: ./media/image/N2o - Nitrous Oxide (USA)-49849D45567C.png
@@ -665,7 +665,7 @@ description:
 release: 1999-11-15
 players: 1-2
 x-id: 19313
-assets.boxFront: ./media/image/Oddworld - Abe's Exoddus (USA)-0EC4083C8173.png
+assets.boxFront: ./media/extras/Oddworld - Abe's Exoddus (USA) [19313]-extra1.png
 assets.boxBack: ./media/image/Oddworld - Abe's Exoddus (USA)-343F8B44A75D.png
 assets.cartridge: ./media/image/Oddworld - Abe's Exoddus (USA)-113ED7DBE110.png
 assets.marquee: ./media/image/Oddworld - Abe's Exoddus (USA)-9B3C1FE42504.png
@@ -690,7 +690,7 @@ description:
 release: 1997-09-15
 players: 1-2
 x-id: 19264
-assets.boxFront: ./media/image/Oddworld - Abe's Oddysee (USA)-458D3BA23FEF.png
+assets.boxFront: ./media/extras/Oddworld - Abe's Oddysee (USA) [19264]-extra1.png
 assets.boxBack: ./media/image/Oddworld - Abe's Oddysee (USA)-9F8F760A1DD4.png
 assets.cartridge: ./media/image/Oddworld - Abe's Oddysee (USA)-405C7827E1A0.png
 assets.marquee: ./media/image/Oddworld - Abe's Oddysee (USA)-0B61B6D2935D.png
@@ -740,7 +740,7 @@ description:
 release: 1997-12-26
 players: 1-2
 x-id: 20243
-assets.boxFront: ./media/image/Rampage - World Tour (USA)-66BBF1F9DBC0.png
+assets.boxFront: ./media/extras/Rampage - World Tour (USA) [20243]-extra1.png
 assets.boxBack: ./media/image/Rampage - World Tour (USA)-9A59013E275E.png
 assets.cartridge: ./media/image/Rampage - World Tour (USA)-767C6C1AE8FD.png
 assets.marquee: ./media/image/Rampage - World Tour (USA)-BC7198BD6CD7.png
@@ -765,7 +765,7 @@ description:
 release: 1995-12-01
 players: 1
 x-id: 19275
-assets.boxFront: ./media/image/Rayman (Br)-556D44F2A065.png
+assets.boxFront: ./media/extras/Rayman (BR) [19275]-extra1.png
 assets.boxBack: ./media/image/Rayman (Br)-C65B5F75152D.png
 assets.cartridge: ./media/image/Rayman (Br)-5005646C2061.png
 assets.marquee: 
@@ -790,7 +790,7 @@ description:
 release: 1998-05-08
 players: 1
 x-id: 19259
-assets.boxFront: ./media/image/Resident Evil 2-4B023AC0617C.png
+assets.boxFront: ./media/extras/Resident Evil 2 [19259]-extra1.png
 assets.boxBack: ./media/image/Resident Evil 2-E8052C3F9718.png
 assets.cartridge: ./media/image/Resident Evil 2-E04967D4DCB5.png
 assets.marquee: ./media/image/Resident Evil 2-0C7F1C6F66BA.png
@@ -815,7 +815,7 @@ description:
 release: 2000-03-17
 players: 1
 x-id: 19258
-assets.boxFront: ./media/image/Resident Evil 3 - Nemesis (Br)-BC4DB8E0F01F.png
+assets.boxFront: ./media/extras/Resident Evil 3 - Nemesis (BR) [19258]-extra1.png
 assets.boxBack: ./media/image/Resident Evil 3 - Nemesis (Br)-8AC8B6A452AE.png
 assets.cartridge: ./media/image/Resident Evil 3 - Nemesis (Br)-554B8B8B4124.png
 assets.marquee: ./media/image/Resident Evil 3 - Nemesis (Br)-33691499E6DE.png
@@ -840,7 +840,7 @@ description:
 release: 1999-08-01
 players: 1
 x-id: 19265
-assets.boxFront: ./media/image/Silent Hill (Br)-9A5CDA772253.png
+assets.boxFront: ./media/extras/Silent Hill (BR) [19265]-extra1.png
 assets.boxBack: ./media/image/Silent Hill (Br)-44E8FD779D89.png
 assets.cartridge: ./media/image/Silent Hill (Br)-34B00FAD34DC.png
 assets.marquee: ./media/image/Silent Hill (Br)-E7A632C39D42.png
@@ -865,7 +865,7 @@ description:
 release: 2000-09-15
 players: 1
 x-id: 19358
-assets.boxFront: ./media/image/Spider-Man (Br)-9DEB623A609C.png
+assets.boxFront: ./media/extras/Spider-Man (BR) [19358]-extra1.png
 assets.boxBack: ./media/image/Spider-Man (Br)-53DAD5815352.png
 assets.cartridge: ./media/image/Spider-Man (Br)-532A0D6997D4.png
 assets.marquee: ./media/image/Spider-Man (Br)-247FFE59A99D.png
@@ -920,7 +920,7 @@ description:
 release: 1998-10-30
 players: 1
 x-id: 19376
-assets.boxFront: ./media/image/Tenchu - Stealth Assassins (Br)-A260705BBF05.png
+assets.boxFront: ./media/extras/Tenchu - Stealth Assassins (BR) [19376]-extra1.png
 assets.boxBack: ./media/image/Tenchu - Stealth Assassins (Br)-36201EFEA8D5.png
 assets.cartridge: ./media/image/Tenchu - Stealth Assassins (Br)-5EDC071E2BC6.png
 assets.marquee: 
@@ -971,7 +971,7 @@ DEVIDO AOS SEUS ELEMENTOS DE RPG, EM TOMBA! SEU PERSONAGEM GANHARÁ PONTOS DE EX
 release: 1998-09-04
 players: 1
 x-id: 19318
-assets.boxFront: ./media/image/Tomba! (USA)-FE79FD554129.png
+assets.boxFront: ./media/extras/Tomba! (USA) [19318]-extra1.png
 assets.boxBack: ./media/image/Tomba! (USA)-56648722B6FE.png
 assets.cartridge: ./media/image/Tomba! (USA)-8314391230EE.png
 assets.marquee: ./media/image/Tomba! (USA)-9B5AEDF37484.png
@@ -997,7 +997,7 @@ O COMBATE ACONTECE ENTRE UMA AMPLA VARIEDADE DE VEÍCULOS, DESDE UM HOMEM AMARRA
 release: 1997-02-01
 players: 1-2
 x-id: 19494
-assets.boxFront: ./media/image/Twisted Metal 2 (Br)-81ED185A0A24.png
+assets.boxFront: ./media/extras/Twisted Metal 2 (BR) [19494]-extra1.png
 assets.boxBack: ./media/image/Twisted Metal 2 (Br)-56C14CA868D1.png
 assets.cartridge: ./media/image/Twisted Metal 2 (Br)-98BE3E98956B.png
 assets.marquee: ./media/image/Twisted Metal 2 (Br)-0437DF0E7CE8.png
@@ -1022,7 +1022,7 @@ description:
 release: 1999-11-16
 players: 1-4
 x-id: 19888
-assets.boxFront: ./media/image/Twisted Metal 4 (USA)-5423D2483396.png
+assets.boxFront: ./media/extras/Twisted Metal 4 (USA) [19888]-extra1.png
 assets.boxBack: ./media/image/Twisted Metal 4 (USA)-3E218C1F7B29.png
 assets.cartridge: ./media/image/Twisted Metal 4 (USA)-AF6FE431A6D1.png
 assets.marquee: ./media/image/Twisted Metal 4 (USA)-D900539D58D6.png
@@ -1054,7 +1054,7 @@ description:
 release: 1999-12-31
 players: 2
 x-id: 19574
-assets.boxFront: ./media/image/Vigilante 8 - 2Nd Offense (Br)-F1619A1E0C37.png
+assets.boxFront: ./media/extras/Vigilante 8 - 2Nd Offense (BR) [19574]-extra1.png
 assets.boxBack: ./media/image/Vigilante 8 - 2Nd Offense (Br)-EFFF12B4A4F2.png
 assets.cartridge: ./media/image/Vigilante 8 - 2Nd Offense (Br)-579E3D554CD5.png
 assets.marquee: 

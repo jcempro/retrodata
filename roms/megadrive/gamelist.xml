@@ -18,9 +18,9 @@
     <players>1</players>
     <md5>ba72c8f0f48909789b4b4f252634d116</md5>
     <hash>37359CF7</hash>
-    <image>./media/image/A Dinosaur's Tale.Md-E462CAC91A08.png</image>
+    <image>./media/extras/A Dinosaur's Tale [1048].md-extra1.png</image>
     <video>./media/videos/A Dinosaur's Tale.Md-368DD5BF7DEA.mp4</video>
-    <mix>./media/image/A Dinosaur's Tale.Md-E462CAC91A08.png</mix>
+    <mix>./media/extras/A Dinosaur's Tale [1048].md-extra1.png</mix>
     <fanart>./media/fanart/A Dinosaur's Tale.Md-5E3C5F124FA7.jpg</fanart>
     <manual>./media/manuals/A Dinosaur's Tale.Md-A8B88A3CF56C.pdf</manual>
     <extra1>./media/extras/A Dinosaur's Tale [1048].md-extra1.png</extra1>
@@ -41,13 +41,13 @@
     <md5>776acea2305dba3cfd0c1317780d9372</md5>
     <hash>1D2BB7A0</hash>
     <region>eu</region>
-    <image>./media/image/Alien Soldier.Md-D0233B823164.png</image>
+    <image>./media/extras/Alien Soldier [36].md-extra1.png</image>
     <video>./media/videos/Alien Soldier.Md-ACA0E3D9484A.mp4</video>
-    <thumbnail>./media/image/Alien Soldier.Md-D0233B823164.png</thumbnail>
-    <boxart>./media/image/Alien Soldier.Md-D0233B823164.png</boxart>
+    <thumbnail>./media/extras/Alien Soldier [36].md-extra1.png</thumbnail>
+    <boxart>./media/extras/Alien Soldier [36].md-extra1.png</boxart>
     <screenshot>./media/screenshots/Alien Soldier.Md-62358F2E1D01.png</screenshot>
     <cartridge>./media/image/Alien Soldier.Md-6A1405CA1F44.png</cartridge>
-    <mix>./media/image/Alien Soldier.Md-D0233B823164.png</mix>
+    <mix>./media/extras/Alien Soldier [36].md-extra1.png</mix>
     <fanart>./media/fanart/Alien Soldier.Md-0634752E763B.jpg</fanart>
     <titleshot>./media/image/Alien Soldier.Md-BB4162A0F54A.png</titleshot>
     <manual>./media/manuals/Alien Soldier.Md-E6E4CD44D27E.pdf</manual>
@@ -70,13 +70,13 @@
     <md5>77be06102101759f30b416d80872c8da</md5>
     <hash>D28D5C40</hash>
     <region>us</region>
-    <image>./media/image/Alisia Dragoon.Smd-40F9C2A9D5AE.png</image>
+    <image>./media/extras/Alisia Dragoon [53].smd-extra1.png</image>
     <video>./media/videos/Alisia Dragoon.Smd-E8FAF0AF92D3.mp4</video>
-    <thumbnail>./media/image/Alisia Dragoon.Smd-40F9C2A9D5AE.png</thumbnail>
-    <boxart>./media/image/Alisia Dragoon.Smd-40F9C2A9D5AE.png</boxart>
+    <thumbnail>./media/extras/Alisia Dragoon [53].smd-extra1.png</thumbnail>
+    <boxart>./media/extras/Alisia Dragoon [53].smd-extra1.png</boxart>
     <screenshot>./media/screenshots/Alisia Dragoon.Smd-C83FB7FC41C0.png</screenshot>
     <cartridge>./media/image/Alisia Dragoon.Smd-E9D94798FCA7.png</cartridge>
-    <mix>./media/image/Alisia Dragoon.Smd-40F9C2A9D5AE.png</mix>
+    <mix>./media/extras/Alisia Dragoon [53].smd-extra1.png</mix>
     <fanart>./media/fanart/Alisia Dragoon.Smd-0C379F6A92E4.jpg</fanart>
     <titleshot>./media/image/Alisia Dragoon.Smd-B85C8CDB478F.png</titleshot>
     <manual>./media/manuals/Alisia Dragoon.Smd-7D8B9626F608.pdf</manual>
@@ -98,15 +98,15 @@
     <md5>3ecece62a4e2ed1bd974408765a88980</md5>
     <hash>B917DFE6</hash>
     <region>eu</region>
-    <image>./media/image/Castlevania - The New Generation.Bin-0DEDEBC62D7A.png</image>
+    <image>./media/extras/Castlevania - The New Generation [40].bin-extra1.png</image>
     <video>./media/videos/Castlevania - The New Generation.Bin-A57CDFB5A45E.mp4</video>
-    <thumbnail>./media/image/Castlevania - The New Generation.Bin-0DEDEBC62D7A.png</thumbnail>
+    <thumbnail>./media/extras/Castlevania - The New Generation [40].bin-extra1.png</thumbnail>
     <marquee>./media/image/Castlevania - The New Generation.Bin-10CF735FB0F5.png</marquee>
     <wheel>./media/image/Castlevania - The New Generation.Bin-10CF735FB0F5.png</wheel>
-    <boxart>./media/image/Castlevania - The New Generation.Bin-0DEDEBC62D7A.png</boxart>
+    <boxart>./media/extras/Castlevania - The New Generation [40].bin-extra1.png</boxart>
     <screenshot>./media/screenshots/Castlevania - The New Generation.Bin-D29DF94C2916.png</screenshot>
     <cartridge>./media/image/Castlevania - The New Generation.Bin-C797E21DDA00.png</cartridge>
-    <mix>./media/image/Castlevania - The New Generation.Bin-0DEDEBC62D7A.png</mix>
+    <mix>./media/extras/Castlevania - The New Generation [40].bin-extra1.png</mix>
     <fanart>./media/fanart/Castlevania - The New Generation.Bin-0F2AA6F2A280.jpg</fanart>
     <manual>./media/manuals/Castlevania - The New Generation.Bin-27647CC46775.pdf</manual>
     <boxback>./media/image/Castlevania - The New Generation.Bin-739D1B0051E6.png</boxback>
@@ -128,13 +128,13 @@
     <md5>393ac681c66051906cb15fdf12861caf</md5>
     <hash>CB152165</hash>
     <region>eu,us</region>
-    <image>./media/image/Comix Zone.Md-37237E678A7E.png</image>
+    <image>./media/extras/Comix Zone [35].md-extra1.png</image>
     <video>./media/videos/Comix Zone.Md-90E65F7A9727.mp4</video>
-    <thumbnail>./media/image/Comix Zone.Md-37237E678A7E.png</thumbnail>
-    <boxart>./media/image/Comix Zone.Md-37237E678A7E.png</boxart>
+    <thumbnail>./media/extras/Comix Zone [35].md-extra1.png</thumbnail>
+    <boxart>./media/extras/Comix Zone [35].md-extra1.png</boxart>
     <screenshot>./media/screenshots/Comix Zone.Md-D154082B5833.png</screenshot>
     <cartridge>./media/image/Comix Zone.Md-1B14C9BD2A11.png</cartridge>
-    <mix>./media/image/Comix Zone.Md-37237E678A7E.png</mix>
+    <mix>./media/extras/Comix Zone [35].md-extra1.png</mix>
     <fanart>./media/fanart/Comix Zone.Md-9ECF4F586007.jpg</fanart>
     <map>./media/maps/Comix Zone.Md-BE8988069854.jpg</map>
     <titleshot>./media/image/Comix Zone.Md-1B259D23BB34.png</titleshot>
@@ -157,13 +157,13 @@
     <md5>283c180cede3352dabec75fff677052e</md5>
     <hash>73DC0DD8</hash>
     <region>eu,us</region>
-    <image>./media/image/Decapattack.Smd-2E972AC262EB.png</image>
+    <image>./media/extras/Decapattack [1046].smd-extra1.png</image>
     <video>./media/videos/Decapattack.Smd-D46C9CD1A20B.mp4</video>
-    <thumbnail>./media/image/Decapattack.Smd-2E972AC262EB.png</thumbnail>
-    <boxart>./media/image/Decapattack.Smd-2E972AC262EB.png</boxart>
+    <thumbnail>./media/extras/Decapattack [1046].smd-extra1.png</thumbnail>
+    <boxart>./media/extras/Decapattack [1046].smd-extra1.png</boxart>
     <screenshot>./media/screenshots/Decapattack.Smd-CD73B4D9F197.png</screenshot>
     <cartridge>./media/image/Decapattack.Smd-CA48DB33F337.png</cartridge>
-    <mix>./media/image/Decapattack.Smd-2E972AC262EB.png</mix>
+    <mix>./media/extras/Decapattack [1046].smd-extra1.png</mix>
     <fanart>./media/fanart/Decapattack.Smd-B9F6E1D07555.jpg</fanart>
     <titleshot>./media/image/Decapattack.Smd-B25343D862EE.png</titleshot>
     <manual>./media/manuals/Decapattack.Smd-4BA814F4B5A6.pdf</manual>
@@ -186,13 +186,13 @@
     <md5>21bd22072daf017aa3b2bfa9fb68fb52</md5>
     <hash>5D642527</hash>
     <region>us</region>
-    <image>./media/image/Elemental Master.Bin-37514AD89870.png</image>
+    <image>./media/extras/Elemental Master [426].bin-extra1.png</image>
     <video>./media/videos/Elemental Master.Bin-0633C31AD487.mp4</video>
-    <thumbnail>./media/image/Elemental Master.Bin-37514AD89870.png</thumbnail>
-    <boxart>./media/image/Elemental Master.Bin-37514AD89870.png</boxart>
+    <thumbnail>./media/extras/Elemental Master [426].bin-extra1.png</thumbnail>
+    <boxart>./media/extras/Elemental Master [426].bin-extra1.png</boxart>
     <screenshot>./media/screenshots/Elemental Master.Bin-1352BAC7E68D.png</screenshot>
     <cartridge>./media/image/Elemental Master.Bin-57F73E08DB5C.png</cartridge>
-    <mix>./media/image/Elemental Master.Bin-37514AD89870.png</mix>
+    <mix>./media/extras/Elemental Master [426].bin-extra1.png</mix>
     <fanart>./media/fanart/Elemental Master.Bin-6DF18A6528CE.jpg</fanart>
     <titleshot>./media/image/Elemental Master.Bin-495FFF46E0F2.png</titleshot>
     <manual>./media/manuals/Elemental Master.Bin-C82EC4309A8A.pdf</manual>
@@ -215,15 +215,15 @@
     <hash>D0E7A0B6</hash>
     <region>us</region>
     <lang>en</lang>
-    <image>./media/image/Empire Of Steel.Smd-2CE718B86A33.png</image>
+    <image>./media/extras/Empire Of Steel [188].smd-extra1.png</image>
     <video>./media/videos/Empire Of Steel.Smd-7079A7C4BAE0.mp4</video>
-    <thumbnail>./media/image/Empire Of Steel.Smd-2CE718B86A33.png</thumbnail>
+    <thumbnail>./media/extras/Empire Of Steel [188].smd-extra1.png</thumbnail>
     <marquee>./media/image/Empire Of Steel.Smd-471DA8734DFE.png</marquee>
     <wheel>./media/image/Empire Of Steel.Smd-471DA8734DFE.png</wheel>
-    <boxart>./media/image/Empire Of Steel.Smd-2CE718B86A33.png</boxart>
+    <boxart>./media/extras/Empire Of Steel [188].smd-extra1.png</boxart>
     <screenshot>./media/screenshots/Empire Of Steel.Smd-2CC24374CF01.png</screenshot>
     <cartridge>./media/image/Empire Of Steel.Smd-5CAA168568E5.png</cartridge>
-    <mix>./media/image/Empire Of Steel.Smd-2CE718B86A33.png</mix>
+    <mix>./media/extras/Empire Of Steel [188].smd-extra1.png</mix>
     <fanart>./media/fanart/Empire Of Steel.Smd-90F646E50463.jpg</fanart>
     <titleshot>./media/image/Empire Of Steel.Smd-E8FAD00B5852.png</titleshot>
     <manual>./media/manuals/Empire Of Steel.Smd-38DC342D0FCD.pdf</manual>
@@ -246,15 +246,15 @@
     <md5>d73f3b9feac4734e9a391aa211a88159</md5>
     <hash>792DF93B</hash>
     <region>wor</region>
-    <image>./media/image/Ghostbusters.Smd-A246B941D13A.png</image>
+    <image>./media/extras/Ghostbusters [85].smd-extra1.png</image>
     <video>./media/videos/Ghostbusters.Smd-8D6372D759CB.mp4</video>
-    <thumbnail>./media/image/Ghostbusters.Smd-A246B941D13A.png</thumbnail>
+    <thumbnail>./media/extras/Ghostbusters [85].smd-extra1.png</thumbnail>
     <marquee>./media/image/Ghostbusters.Smd-2E7B939113B7.png</marquee>
     <wheel>./media/image/Ghostbusters.Smd-2E7B939113B7.png</wheel>
-    <boxart>./media/image/Ghostbusters.Smd-A246B941D13A.png</boxart>
+    <boxart>./media/extras/Ghostbusters [85].smd-extra1.png</boxart>
     <screenshot>./media/screenshots/Ghostbusters.Smd-08CE30E5D07C.png</screenshot>
     <cartridge>./media/image/Ghostbusters.Smd-2E3F07554718.png</cartridge>
-    <mix>./media/image/Ghostbusters.Smd-A246B941D13A.png</mix>
+    <mix>./media/extras/Ghostbusters [85].smd-extra1.png</mix>
     <fanart>./media/fanart/Ghostbusters.Smd-266AC167D11F.jpg</fanart>
     <titleshot>./media/image/Ghostbusters.Smd-A7FECBE1B215.png</titleshot>
     <manual>./media/manuals/Ghostbusters.Smd-49873AEBE430.pdf</manual>
@@ -276,15 +276,15 @@
     <md5>fc25c0ae98c019d8f5066074ba6b103b</md5>
     <hash>CFAB61CE</hash>
     <region>wor</region>
-    <image>./media/image/Golden Axe Ii.Md-7A61435CFC18.png</image>
+    <image>./media/extras/Golden Axe II [88].md-extra1.png</image>
     <video>./media/videos/Golden Axe Ii.Md-E05D2BB1B668.mp4</video>
-    <thumbnail>./media/image/Golden Axe Ii.Md-7A61435CFC18.png</thumbnail>
+    <thumbnail>./media/extras/Golden Axe II [88].md-extra1.png</thumbnail>
     <marquee>./media/image/Golden Axe Ii.Md-E165CF9C42BF.png</marquee>
     <wheel>./media/image/Golden Axe Ii.Md-E165CF9C42BF.png</wheel>
-    <boxart>./media/image/Golden Axe Ii.Md-7A61435CFC18.png</boxart>
+    <boxart>./media/extras/Golden Axe II [88].md-extra1.png</boxart>
     <screenshot>./media/screenshots/Golden Axe Ii.Md-DAA635B8B6E1.png</screenshot>
     <cartridge>./media/image/Golden Axe Ii.Md-A50AD3BB0050.png</cartridge>
-    <mix>./media/image/Golden Axe Ii.Md-7A61435CFC18.png</mix>
+    <mix>./media/extras/Golden Axe II [88].md-extra1.png</mix>
     <fanart>./media/fanart/Golden Axe Ii.Md-3041F864EAAD.jpg</fanart>
     <titleshot>./media/image/Golden Axe Ii.Md-9751EC9D099F.png</titleshot>
     <manual>./media/manuals/Golden Axe Ii.Md-2780A0759025.pdf</manual>
@@ -306,15 +306,15 @@
     <md5>259dac8c3ac022d379684081a294c8cf</md5>
     <hash>744983D5</hash>
     <region>jp</region>
-    <image>./media/image/Golden Axe Iii.Bin-ECB5AC7EAAEE.png</image>
+    <image>./media/extras/Golden Axe III [61].bin-extra1.png</image>
     <video>./media/videos/Golden Axe Iii.Bin-AE1A3EC29C69.mp4</video>
-    <thumbnail>./media/image/Golden Axe Iii.Bin-ECB5AC7EAAEE.png</thumbnail>
+    <thumbnail>./media/extras/Golden Axe III [61].bin-extra1.png</thumbnail>
     <marquee>./media/image/Golden Axe Iii.Bin-8A0DBF46376E.png</marquee>
     <wheel>./media/image/Golden Axe Iii.Bin-8A0DBF46376E.png</wheel>
-    <boxart>./media/image/Golden Axe Iii.Bin-ECB5AC7EAAEE.png</boxart>
+    <boxart>./media/extras/Golden Axe III [61].bin-extra1.png</boxart>
     <screenshot>./media/screenshots/Golden Axe Iii.Bin-6DBB0643C646.png</screenshot>
     <cartridge>./media/image/Golden Axe Iii.Bin-8122EEBC8E99.png</cartridge>
-    <mix>./media/image/Golden Axe Iii.Bin-ECB5AC7EAAEE.png</mix>
+    <mix>./media/extras/Golden Axe III [61].bin-extra1.png</mix>
     <fanart>./media/fanart/Golden Axe Iii.Bin-6FD5528EB9F6.jpg</fanart>
     <titleshot>./media/image/Golden Axe Iii.Bin-22D92E8D2623.png</titleshot>
     <boxback>./media/image/Golden Axe Iii.Bin-C33ADC755527.png</boxback>
@@ -336,15 +336,15 @@
     <md5>f846492bf6367e4982ba5ba44575894b</md5>
     <hash>B8239AEA</hash>
     <region>wor</region>
-    <image>./media/image/Golden Axe.Gen-4F2E9EA55C99.png</image>
+    <image>./media/extras/Golden Axe [28].gen-extra1.png</image>
     <video>./media/videos/Golden Axe.Gen-C883FC64A87C.mp4</video>
-    <thumbnail>./media/image/Golden Axe.Gen-4F2E9EA55C99.png</thumbnail>
+    <thumbnail>./media/extras/Golden Axe [28].gen-extra1.png</thumbnail>
     <marquee>./media/image/Golden Axe.Gen-AB6551236923.png</marquee>
     <wheel>./media/image/Golden Axe.Gen-AB6551236923.png</wheel>
-    <boxart>./media/image/Golden Axe.Gen-4F2E9EA55C99.png</boxart>
+    <boxart>./media/extras/Golden Axe [28].gen-extra1.png</boxart>
     <screenshot>./media/screenshots/Golden Axe.Gen-E86079DCD3EC.png</screenshot>
     <cartridge>./media/image/Golden Axe.Gen-8D10A66EFFCA.png</cartridge>
-    <mix>./media/image/Golden Axe.Gen-4F2E9EA55C99.png</mix>
+    <mix>./media/extras/Golden Axe [28].gen-extra1.png</mix>
     <titleshot>./media/image/Golden Axe.Gen-8252D0FC6815.png</titleshot>
     <manual>./media/manuals/Golden Axe.Gen-946D50794C6C.pdf</manual>
     <boxback>./media/image/Golden Axe.Gen-947FA82C10FD.png</boxback>
@@ -365,13 +365,13 @@
     <md5>9a369cfc6355db48677771e345421e0e</md5>
     <hash>B813CF0D</hash>
     <region>us</region>
-    <image>./media/image/Gunstar Heroes-5B84F881CE1F.png</image>
+    <image>./media/extras/Gunstar Heroes [89]-extra1.png</image>
     <video>./media/videos/Gunstar Heroes-D68CAD85B73B.mp4</video>
-    <thumbnail>./media/image/Gunstar Heroes-5B84F881CE1F.png</thumbnail>
-    <boxart>./media/image/Gunstar Heroes-5B84F881CE1F.png</boxart>
+    <thumbnail>./media/extras/Gunstar Heroes [89]-extra1.png</thumbnail>
+    <boxart>./media/extras/Gunstar Heroes [89]-extra1.png</boxart>
     <screenshot>./media/screenshots/Gunstar Heroes-366D7116D683.png</screenshot>
     <cartridge>./media/image/Gunstar Heroes-0220D6FB1247.png</cartridge>
-    <mix>./media/image/Gunstar Heroes-5B84F881CE1F.png</mix>
+    <mix>./media/extras/Gunstar Heroes [89]-extra1.png</mix>
     <fanart>./media/fanart/Gunstar Heroes-4F58218582BB.jpg</fanart>
     <titleshot>./media/image/Gunstar Heroes-D36403070BF5.png</titleshot>
     <manual>./media/manuals/Gunstar Heroes-41A6454A3E14.pdf</manual>
@@ -393,13 +393,13 @@
     <md5>4e4249a4a7657decf02eb77f15d67491</md5>
     <hash>BF64D92E</hash>
     <region>eu,us</region>
-    <image>./media/image/Haunting Starring Polterguy.Md-3CBDBC7AE4FC.png</image>
+    <image>./media/extras/Haunting Starring Polterguy [364].md-extra1.png</image>
     <video>./media/videos/Haunting Starring Polterguy.Md-71C52B9225DB.mp4</video>
-    <thumbnail>./media/image/Haunting Starring Polterguy.Md-3CBDBC7AE4FC.png</thumbnail>
-    <boxart>./media/image/Haunting Starring Polterguy.Md-3CBDBC7AE4FC.png</boxart>
+    <thumbnail>./media/extras/Haunting Starring Polterguy [364].md-extra1.png</thumbnail>
+    <boxart>./media/extras/Haunting Starring Polterguy [364].md-extra1.png</boxart>
     <screenshot>./media/screenshots/Haunting Starring Polterguy.Md-11B5BA6A92B6.png</screenshot>
     <cartridge>./media/image/Haunting Starring Polterguy.Md-3F9E4947E877.png</cartridge>
-    <mix>./media/image/Haunting Starring Polterguy.Md-3CBDBC7AE4FC.png</mix>
+    <mix>./media/extras/Haunting Starring Polterguy [364].md-extra1.png</mix>
     <fanart>./media/fanart/Haunting Starring Polterguy.Md-0E8B6AFD3C43.jpg</fanart>
     <titleshot>./media/image/Haunting Starring Polterguy.Md-2E18CA2A892B.png</titleshot>
     <manual>./media/manuals/Haunting Starring Polterguy.Md-62DF5E4FE67A.pdf</manual>
@@ -421,15 +421,15 @@
     <md5>42ec7e0894625345be8021f9d5f5d52f</md5>
     <hash>CEE98813</hash>
     <region>wor,us,eu</region>
-    <image>./media/image/Jewel Master.Smd-5C14ED665644.png</image>
+    <image>./media/extras/Jewel Master [366].smd-extra1.png</image>
     <video>./media/videos/Jewel Master.Smd-B8B6805CFFE4.mp4</video>
-    <thumbnail>./media/image/Jewel Master.Smd-5C14ED665644.png</thumbnail>
+    <thumbnail>./media/extras/Jewel Master [366].smd-extra1.png</thumbnail>
     <marquee>./media/image/Jewel Master.Smd-783AA45D0A5B.png</marquee>
     <wheel>./media/image/Jewel Master.Smd-783AA45D0A5B.png</wheel>
-    <boxart>./media/image/Jewel Master.Smd-5C14ED665644.png</boxart>
+    <boxart>./media/extras/Jewel Master [366].smd-extra1.png</boxart>
     <screenshot>./media/screenshots/Jewel Master.Smd-FF6ABE3A8CA5.png</screenshot>
     <cartridge>./media/image/Jewel Master.Smd-B8E25C1D6D60.png</cartridge>
-    <mix>./media/image/Jewel Master.Smd-5C14ED665644.png</mix>
+    <mix>./media/extras/Jewel Master [366].smd-extra1.png</mix>
     <fanart>./media/fanart/Jewel Master.Smd-4EFF33360CB5.jpg</fanart>
     <titleshot>./media/image/Jewel Master.Smd-FB3403391103.png</titleshot>
     <manual>./media/manuals/Jewel Master.Smd-DBEC8475A1CB.pdf</manual>
@@ -451,15 +451,15 @@
     <md5>71c87ec7ba1154788d40ab3055bb12b2</md5>
     <hash>AD40AAA4</hash>
     <region>eu,us</region>
-    <image>./media/image/Kid Chameleon.Md-BC69A99DCA7F.png</image>
+    <image>./media/extras/Kid Chameleon [38].md-extra1.png</image>
     <video>./media/videos/Kid Chameleon.Md-7F18E98681FE.mp4</video>
-    <thumbnail>./media/image/Kid Chameleon.Md-BC69A99DCA7F.png</thumbnail>
+    <thumbnail>./media/extras/Kid Chameleon [38].md-extra1.png</thumbnail>
     <marquee>./media/image/Kid Chameleon.Md-04853AAAF3E8.png</marquee>
     <wheel>./media/image/Kid Chameleon.Md-04853AAAF3E8.png</wheel>
-    <boxart>./media/image/Kid Chameleon.Md-BC69A99DCA7F.png</boxart>
+    <boxart>./media/extras/Kid Chameleon [38].md-extra1.png</boxart>
     <screenshot>./media/screenshots/Kid Chameleon.Md-8295FBA000AC.png</screenshot>
     <cartridge>./media/image/Kid Chameleon.Md-A6AB4C2EFE5B.png</cartridge>
-    <mix>./media/image/Kid Chameleon.Md-BC69A99DCA7F.png</mix>
+    <mix>./media/extras/Kid Chameleon [38].md-extra1.png</mix>
     <fanart>./media/fanart/Kid Chameleon.Md-CD3EA50BE1D6.jpg</fanart>
     <titleshot>./media/image/Kid Chameleon.Md-6266C844DA41.png</titleshot>
     <manual>./media/manuals/Kid Chameleon.Md-FDFF1526FC5B.pdf</manual>
@@ -481,14 +481,14 @@
     <md5>02c92861ee5c6b4004e2bac07b220a4b</md5>
     <hash>A8F728C2</hash>
     <region>wor</region>
-    <image>./media/image/Mortal Kombat.Gen-866565FDDDC7.png</image>
+    <image>./media/extras/Mortal Kombat [12].gen-extra1.png</image>
     <video>./media/videos/Mortal Kombat.Gen-5D372A3FE9B8.mp4</video>
-    <thumbnail>./media/image/Mortal Kombat.Gen-866565FDDDC7.png</thumbnail>
+    <thumbnail>./media/extras/Mortal Kombat [12].gen-extra1.png</thumbnail>
     <marquee>./media/image/Mortal Kombat.Gen-D1E36B5AD501.png</marquee>
     <wheel>./media/image/Mortal Kombat.Gen-D1E36B5AD501.png</wheel>
-    <boxart>./media/image/Mortal Kombat.Gen-866565FDDDC7.png</boxart>
+    <boxart>./media/extras/Mortal Kombat [12].gen-extra1.png</boxart>
     <screenshot>./media/screenshots/Mortal Kombat.Gen-31D8726D24AA.png</screenshot>
-    <mix>./media/image/Mortal Kombat.Gen-866565FDDDC7.png</mix>
+    <mix>./media/extras/Mortal Kombat [12].gen-extra1.png</mix>
     <fanart>./media/fanart/Mortal Kombat.Gen-808E87B45B45.jpg</fanart>
     <titleshot>./media/image/Mortal Kombat.Gen-C8524E1B25DC.png</titleshot>
     <manual>./media/manuals/Mortal Kombat.Gen-CD2E91961608.pdf</manual>
@@ -510,15 +510,15 @@
     <md5>bc11c67fb59dd361d404f85ecad32f9a</md5>
     <hash>2EDA1600</hash>
     <region>us</region>
-    <image>./media/image/Musha - Metallic Uniframe Super Hybrid Armor.Gen-EBF5B6F7027A.png</image>
+    <image>./media/extras/Musha - Metallic Uniframe Super Hybrid Armor [186].gen-extra1.png</image>
     <video>./media/videos/Musha - Metallic Uniframe Super Hybrid Armor.Gen-B47C073F49C5.mp4</video>
-    <thumbnail>./media/image/Musha - Metallic Uniframe Super Hybrid Armor.Gen-EBF5B6F7027A.png</thumbnail>
+    <thumbnail>./media/extras/Musha - Metallic Uniframe Super Hybrid Armor [186].gen-extra1.png</thumbnail>
     <marquee>./media/image/Musha - Metallic Uniframe Super Hybrid Armor.Gen-3D7F7429E46D.png</marquee>
     <wheel>./media/image/Musha - Metallic Uniframe Super Hybrid Armor.Gen-3D7F7429E46D.png</wheel>
-    <boxart>./media/image/Musha - Metallic Uniframe Super Hybrid Armor.Gen-EBF5B6F7027A.png</boxart>
+    <boxart>./media/extras/Musha - Metallic Uniframe Super Hybrid Armor [186].gen-extra1.png</boxart>
     <screenshot>./media/screenshots/Musha - Metallic Uniframe Super Hybrid Armor.Gen-364B8CBA4A4A.png</screenshot>
     <cartridge>./media/image/Musha - Metallic Uniframe Super Hybrid Armor.Gen-BFF828129BF1.png</cartridge>
-    <mix>./media/image/Musha - Metallic Uniframe Super Hybrid Armor.Gen-EBF5B6F7027A.png</mix>
+    <mix>./media/extras/Musha - Metallic Uniframe Super Hybrid Armor [186].gen-extra1.png</mix>
     <fanart>./media/fanart/Musha - Metallic Uniframe Super Hybrid Armor.Gen-570C62E6B113.jpg</fanart>
     <titleshot>./media/image/Musha - Metallic Uniframe Super Hybrid Armor.Gen-72D23074D0EE.png</titleshot>
     <manual>./media/manuals/Musha - Metallic Uniframe Super Hybrid Armor.Gen-053FB7EEEE49.pdf</manual>
@@ -541,15 +541,15 @@
     <hash>62BC5116</hash>
     <region>us,kr</region>
     <lang>pt</lang>
-    <image>./media/image/Probotector.Bin-43F2CC7B81E9.png</image>
+    <image>./media/extras/Probotector [69].bin-extra1.png</image>
     <video>./media/videos/Probotector.Bin-DEE180A8E8A1.mp4</video>
-    <thumbnail>./media/image/Probotector.Bin-43F2CC7B81E9.png</thumbnail>
+    <thumbnail>./media/extras/Probotector [69].bin-extra1.png</thumbnail>
     <marquee>./media/image/Probotector.Bin-0A2CA15B3DE1.png</marquee>
     <wheel>./media/image/Probotector.Bin-0A2CA15B3DE1.png</wheel>
-    <boxart>./media/image/Probotector.Bin-43F2CC7B81E9.png</boxart>
+    <boxart>./media/extras/Probotector [69].bin-extra1.png</boxart>
     <screenshot>./media/screenshots/Probotector.Bin-BB7EFFE7A193.png</screenshot>
     <cartridge>./media/image/Probotector.Bin-0E554A92C271.png</cartridge>
-    <mix>./media/image/Probotector.Bin-43F2CC7B81E9.png</mix>
+    <mix>./media/extras/Probotector [69].bin-extra1.png</mix>
     <fanart>./media/fanart/Probotector.Bin-387FB6391E4E.jpg</fanart>
     <titleshot>./media/image/Probotector.Bin-22834ED18C3F.png</titleshot>
     <manual>./media/manuals/Probotector.Bin-F4B434FA26DB.pdf</manual>
@@ -570,15 +570,15 @@
     <md5>5a161a537e4aeb0cfc5d3358de6d3a26</md5>
     <hash>925F7BE6</hash>
     <region>jp</region>
-    <image>./media/image/Pulseman.Gen-7E4EE8D1F4D5.png</image>
+    <image>./media/extras/Pulseman [210].gen-extra1.png</image>
     <video>./media/videos/Pulseman.Gen-CDADE164893F.mp4</video>
-    <thumbnail>./media/image/Pulseman.Gen-7E4EE8D1F4D5.png</thumbnail>
+    <thumbnail>./media/extras/Pulseman [210].gen-extra1.png</thumbnail>
     <marquee>./media/image/Pulseman.Gen-978178527114.png</marquee>
     <wheel>./media/image/Pulseman.Gen-978178527114.png</wheel>
-    <boxart>./media/image/Pulseman.Gen-7E4EE8D1F4D5.png</boxart>
+    <boxart>./media/extras/Pulseman [210].gen-extra1.png</boxart>
     <screenshot>./media/screenshots/Pulseman.Gen-238C021710E6.png</screenshot>
     <cartridge>./media/image/Pulseman.Gen-747BD04A29FD.png</cartridge>
-    <mix>./media/image/Pulseman.Gen-7E4EE8D1F4D5.png</mix>
+    <mix>./media/extras/Pulseman [210].gen-extra1.png</mix>
     <fanart>./media/fanart/Pulseman.Gen-1A46A6CF406B.jpg</fanart>
     <titleshot>./media/image/Pulseman.Gen-54679172460E.png</titleshot>
     <boxback>./media/image/Pulseman.Gen-86BCC56DB313.png</boxback>
@@ -600,13 +600,13 @@
     <md5>3f8d356ef37ea8162c287dca8cac6d4e</md5>
     <hash>2A046240</hash>
     <region>eu,us</region>
-    <image>./media/image/Ristar.Gen-0AE066E3CA6C.png</image>
+    <image>./media/extras/Ristar [42].gen-extra1.png</image>
     <video>./media/videos/Ristar.Gen-80CC8DED1EEA.mp4</video>
-    <thumbnail>./media/image/Ristar.Gen-0AE066E3CA6C.png</thumbnail>
-    <boxart>./media/image/Ristar.Gen-0AE066E3CA6C.png</boxart>
+    <thumbnail>./media/extras/Ristar [42].gen-extra1.png</thumbnail>
+    <boxart>./media/extras/Ristar [42].gen-extra1.png</boxart>
     <screenshot>./media/screenshots/Ristar.Gen-A9DA9BC2088D.png</screenshot>
     <cartridge>./media/image/Ristar.Gen-53617F11C178.png</cartridge>
-    <mix>./media/image/Ristar.Gen-0AE066E3CA6C.png</mix>
+    <mix>./media/extras/Ristar [42].gen-extra1.png</mix>
     <fanart>./media/fanart/Ristar.Gen-C38752DC0D4E.jpg</fanart>
     <map>./media/maps/Ristar.Gen-C55CB6076B5E.jpg</map>
     <titleshot>./media/image/Ristar.Gen-F61F77E5A29C.png</titleshot>
@@ -629,13 +629,13 @@
     <md5>1eecdcf92231baf5348138a792e39194</md5>
     <hash>759C445F</hash>
     <region>eu,us</region>
-    <image>./media/image/Road Rash Ii.Md-D574979A54D3.png</image>
+    <image>./media/extras/Road Rash II [102].md-extra1.png</image>
     <video>./media/videos/Road Rash Ii.Md-2DC4588492C7.mp4</video>
-    <thumbnail>./media/image/Road Rash Ii.Md-D574979A54D3.png</thumbnail>
-    <boxart>./media/image/Road Rash Ii.Md-D574979A54D3.png</boxart>
+    <thumbnail>./media/extras/Road Rash II [102].md-extra1.png</thumbnail>
+    <boxart>./media/extras/Road Rash II [102].md-extra1.png</boxart>
     <screenshot>./media/screenshots/Road Rash Ii.Md-99B4BA96F089.png</screenshot>
     <cartridge>./media/image/Road Rash Ii.Md-D1F0CE072E10.png</cartridge>
-    <mix>./media/image/Road Rash Ii.Md-D574979A54D3.png</mix>
+    <mix>./media/extras/Road Rash II [102].md-extra1.png</mix>
     <fanart>./media/fanart/Road Rash Ii.Md-25568303C169.jpg</fanart>
     <titleshot>./media/image/Road Rash Ii.Md-175CB5D8395E.png</titleshot>
     <manual>./media/manuals/Road Rash Ii.Md-0F0BDCA75795.pdf</manual>
@@ -657,13 +657,13 @@
     <md5>b4ee3b1e5792479bf6544e72c5c854db</md5>
     <hash>9025781B</hash>
     <region>eu,us</region>
-    <image>./media/image/Road Rash.Gen-0DE281367A18.png</image>
+    <image>./media/extras/Road Rash [119].gen-extra1.png</image>
     <video>./media/videos/Road Rash.Gen-91F98D240EEA.mp4</video>
-    <thumbnail>./media/image/Road Rash.Gen-0DE281367A18.png</thumbnail>
-    <boxart>./media/image/Road Rash.Gen-0DE281367A18.png</boxart>
+    <thumbnail>./media/extras/Road Rash [119].gen-extra1.png</thumbnail>
+    <boxart>./media/extras/Road Rash [119].gen-extra1.png</boxart>
     <screenshot>./media/screenshots/Road Rash.Gen-69DE233AEA19.png</screenshot>
     <cartridge>./media/image/Road Rash.Gen-25C142131D78.png</cartridge>
-    <mix>./media/image/Road Rash.Gen-0DE281367A18.png</mix>
+    <mix>./media/extras/Road Rash [119].gen-extra1.png</mix>
     <fanart>./media/fanart/Road Rash.Gen-103BB8D9F950.jpg</fanart>
     <titleshot>./media/image/Road Rash.Gen-50481CD8D55E.png</titleshot>
     <manual>./media/manuals/Road Rash.Gen-37DEEF6A374D.pdf</manual>
@@ -686,13 +686,13 @@
     <md5>1ca9f3880e6a9495a62c50144e3a2d67</md5>
     <hash>4B6EE8B8</hash>
     <region>eu,us</region>
-    <image>./media/image/Rocket Knight Adventures.Md-7C7DE8EDAE57.png</image>
+    <image>./media/extras/Rocket Knight Adventures [72].md-extra1.png</image>
     <video>./media/videos/Rocket Knight Adventures.Md-C699896D66B1.mp4</video>
-    <thumbnail>./media/image/Rocket Knight Adventures.Md-7C7DE8EDAE57.png</thumbnail>
-    <boxart>./media/image/Rocket Knight Adventures.Md-7C7DE8EDAE57.png</boxart>
+    <thumbnail>./media/extras/Rocket Knight Adventures [72].md-extra1.png</thumbnail>
+    <boxart>./media/extras/Rocket Knight Adventures [72].md-extra1.png</boxart>
     <screenshot>./media/screenshots/Rocket Knight Adventures.Md-7EA9228D651C.png</screenshot>
     <cartridge>./media/image/Rocket Knight Adventures.Md-B66B20237AE8.png</cartridge>
-    <mix>./media/image/Rocket Knight Adventures.Md-7C7DE8EDAE57.png</mix>
+    <mix>./media/extras/Rocket Knight Adventures [72].md-extra1.png</mix>
     <fanart>./media/fanart/Rocket Knight Adventures.Md-CC5269A9E25C.jpg</fanart>
     <titleshot>./media/image/Rocket Knight Adventures.Md-79E6631D7DCD.png</titleshot>
     <manual>./media/manuals/Rocket Knight Adventures.Md-5B2A50D54CED.pdf</manual>
@@ -714,15 +714,15 @@
     <md5>f560addd75659e5351f362a0ac9aba61</md5>
     <hash>0DF26C36</hash>
     <region>eu,us</region>
-    <image>./media/image/Shinobi III - Return Of The Ninja Master-B4B18B49F343.png</image>
+    <image>./media/extras/Shinobi III - Return Of The Ninja Master [11]-extra1.png</image>
     <video>./media/videos/Shinobi III - Return Of The Ninja Master-00B7EE9D2DBC.mp4</video>
-    <thumbnail>./media/image/Shinobi III - Return Of The Ninja Master-B4B18B49F343.png</thumbnail>
+    <thumbnail>./media/extras/Shinobi III - Return Of The Ninja Master [11]-extra1.png</thumbnail>
     <marquee>./media/image/Shinobi III - Return Of The Ninja Master-2039BA2CD410.png</marquee>
     <wheel>./media/image/Shinobi III - Return Of The Ninja Master-2039BA2CD410.png</wheel>
-    <boxart>./media/image/Shinobi III - Return Of The Ninja Master-B4B18B49F343.png</boxart>
+    <boxart>./media/extras/Shinobi III - Return Of The Ninja Master [11]-extra1.png</boxart>
     <screenshot>./media/screenshots/Shinobi III - Return Of The Ninja Master-10BCE95BFCA3.png</screenshot>
     <cartridge>./media/image/Shinobi III - Return Of The Ninja Master-14E9CF18029C.png</cartridge>
-    <mix>./media/image/Shinobi III - Return Of The Ninja Master-B4B18B49F343.png</mix>
+    <mix>./media/extras/Shinobi III - Return Of The Ninja Master [11]-extra1.png</mix>
     <fanart>./media/fanart/Shinobi III - Return Of The Ninja Master-E618F8200BD0.jpg</fanart>
     <titleshot>./media/image/Shinobi III - Return Of The Ninja Master-412E7E5D433E.png</titleshot>
     <manual>./media/manuals/Shinobi III - Return Of The Ninja Master-1A154BE05D56.pdf</manual>
@@ -744,13 +744,13 @@
     <md5>9df8251cbfe05a47a5ff8fd9cf328b32</md5>
     <hash>3C14E15A</hash>
     <region>us</region>
-    <image>./media/image/Socket.Smd-341E5AA6AF9A.png</image>
+    <image>./media/extras/Socket [1181].smd-extra1.png</image>
     <video>./media/videos/Socket.Smd-723E83ABF406.mp4</video>
-    <thumbnail>./media/image/Socket.Smd-341E5AA6AF9A.png</thumbnail>
-    <boxart>./media/image/Socket.Smd-341E5AA6AF9A.png</boxart>
+    <thumbnail>./media/extras/Socket [1181].smd-extra1.png</thumbnail>
+    <boxart>./media/extras/Socket [1181].smd-extra1.png</boxart>
     <screenshot>./media/screenshots/Socket.Smd-7235E532BC38.png</screenshot>
     <cartridge>./media/image/Socket.Smd-28717A0C0185.png</cartridge>
-    <mix>./media/image/Socket.Smd-341E5AA6AF9A.png</mix>
+    <mix>./media/extras/Socket [1181].smd-extra1.png</mix>
     <fanart>./media/fanart/Socket.Smd-6438338B6173.jpg</fanart>
     <titleshot>./media/image/Socket.Smd-1DFACEDFFC06.png</titleshot>
     <boxback>./media/image/Socket.Smd-E641C530D722.png</boxback>
@@ -771,15 +771,15 @@
     <md5>3e5e4b18d035775b916a06f2b3dc5031</md5>
     <hash>2AC1E7C6</hash>
     <region>wor</region>
-    <image>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 2.Smd-D1A4E5DBA986.png</image>
+    <image>./media/extras/Sonic &amp; Knuckles + Sonic The Hedgehog 2 [1184].smd-extra1.png</image>
     <video>./media/videos/Sonic &amp; Knuckles + Sonic The Hedgehog 2.Smd-75CC60F7A0E3.mp4</video>
-    <thumbnail>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 2.Smd-D1A4E5DBA986.png</thumbnail>
+    <thumbnail>./media/extras/Sonic &amp; Knuckles + Sonic The Hedgehog 2 [1184].smd-extra1.png</thumbnail>
     <marquee>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 2.Smd-75310D99E53E.png</marquee>
     <wheel>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 2.Smd-75310D99E53E.png</wheel>
-    <boxart>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 2.Smd-D1A4E5DBA986.png</boxart>
+    <boxart>./media/extras/Sonic &amp; Knuckles + Sonic The Hedgehog 2 [1184].smd-extra1.png</boxart>
     <screenshot>./media/screenshots/Sonic &amp; Knuckles + Sonic The Hedgehog 2.Smd-1DBFDAE498C6.png</screenshot>
     <cartridge>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 2.Smd-76F13EA332F2.png</cartridge>
-    <mix>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 2.Smd-D1A4E5DBA986.png</mix>
+    <mix>./media/extras/Sonic &amp; Knuckles + Sonic The Hedgehog 2 [1184].smd-extra1.png</mix>
     <fanart>./media/fanart/Sonic &amp; Knuckles + Sonic The Hedgehog 2.Smd-3192971234B0.jpg</fanart>
     <titleshot>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 2.Smd-0C94E3B854C9.png</titleshot>
     <manual>./media/manuals/Sonic &amp; Knuckles + Sonic The Hedgehog 2.Smd-5CDC037CA939.pdf</manual>
@@ -801,13 +801,13 @@
     <hash>63522553</hash>
     <region>wor</region>
     <lang>en</lang>
-    <image>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 3.Smd-87FF32684196.png</image>
+    <image>./media/extras/Sonic &amp; Knuckles + Sonic The Hedgehog 3 [1185].smd-extra1.png</image>
     <video>./media/videos/Sonic &amp; Knuckles + Sonic The Hedgehog 3.Smd-C697A1305E8D.mp4</video>
     <marquee>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 3.Smd-EB0498B6DCDE.png</marquee>
     <wheel>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 3.Smd-EB0498B6DCDE.png</wheel>
     <screenshot>./media/screenshots/Sonic &amp; Knuckles + Sonic The Hedgehog 3.Smd-103D61FA5EC3.png</screenshot>
     <cartridge>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 3.Smd-75AAF2DD0AAA.png</cartridge>
-    <mix>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 3.Smd-87FF32684196.png</mix>
+    <mix>./media/extras/Sonic &amp; Knuckles + Sonic The Hedgehog 3 [1185].smd-extra1.png</mix>
     <fanart>./media/fanart/Sonic &amp; Knuckles + Sonic The Hedgehog 3.Smd-178BB30C7B41.jpg</fanart>
     <titleshot>./media/image/Sonic &amp; Knuckles + Sonic The Hedgehog 3.Smd-2D946D453211.png</titleshot>
     <extra1>./media/extras/Sonic &amp; Knuckles + Sonic The Hedgehog 3 [1185].smd-extra1.png</extra1>
@@ -829,15 +829,15 @@
     <hash>0658F691</hash>
     <region>wor</region>
     <lang>en</lang>
-    <image>./media/image/Sonic &amp; Knuckles.Smd-42845F8EA528.png</image>
+    <image>./media/extras/Sonic &amp; Knuckles [14] {EE1177D2}.smd-extra1.png</image>
     <video>./media/videos/Sonic &amp; Knuckles.Smd-B7ED66C354BC.mp4</video>
-    <thumbnail>./media/image/Sonic &amp; Knuckles.Smd-42845F8EA528.png</thumbnail>
+    <thumbnail>./media/extras/Sonic &amp; Knuckles [14] {EE1177D2}.smd-extra1.png</thumbnail>
     <marquee>./media/image/Sonic &amp; Knuckles.Smd-6DA24A020AC7.png</marquee>
     <wheel>./media/image/Sonic &amp; Knuckles.Smd-6DA24A020AC7.png</wheel>
-    <boxart>./media/image/Sonic &amp; Knuckles.Smd-42845F8EA528.png</boxart>
+    <boxart>./media/extras/Sonic &amp; Knuckles [14] {EE1177D2}.smd-extra1.png</boxart>
     <screenshot>./media/screenshots/Sonic &amp; Knuckles.Smd-DD8114045DB9.png</screenshot>
     <cartridge>./media/image/Sonic &amp; Knuckles.Smd-D5FA75371C5C.png</cartridge>
-    <mix>./media/image/Sonic &amp; Knuckles.Smd-42845F8EA528.png</mix>
+    <mix>./media/extras/Sonic &amp; Knuckles [14] {EE1177D2}.smd-extra1.png</mix>
     <fanart>./media/fanart/Sonic &amp; Knuckles.Smd-9FFBDCE2C291.jpg</fanart>
     <titleshot>./media/image/Sonic &amp; Knuckles.Smd-6FAE180FF03C.png</titleshot>
     <manual>./media/manuals/Sonic &amp; Knuckles.Smd-83F7C8F74810.pdf</manual>
@@ -860,15 +860,15 @@
     <md5>17ffe04bb891253e7ac3fb0952bb2edb</md5>
     <hash>E01F6ED5</hash>
     <region>wor</region>
-    <image>./media/image/Sonic &amp; Knuckles.Smd-D1F5F030A88D.png</image>
+    <image>./media/extras/Sonic &amp; Knuckles [14].smd-extra1.png</image>
     <video>./media/videos/Sonic &amp; Knuckles.Smd-1A049CFE3F4D.mp4</video>
-    <thumbnail>./media/image/Sonic &amp; Knuckles.Smd-D1F5F030A88D.png</thumbnail>
+    <thumbnail>./media/extras/Sonic &amp; Knuckles [14].smd-extra1.png</thumbnail>
     <marquee>./media/image/Sonic &amp; Knuckles.Smd-673E4CE36980.png</marquee>
     <wheel>./media/image/Sonic &amp; Knuckles.Smd-673E4CE36980.png</wheel>
-    <boxart>./media/image/Sonic &amp; Knuckles.Smd-D1F5F030A88D.png</boxart>
+    <boxart>./media/extras/Sonic &amp; Knuckles [14].smd-extra1.png</boxart>
     <screenshot>./media/screenshots/Sonic &amp; Knuckles.Smd-BF62AE6669B3.png</screenshot>
     <cartridge>./media/image/Sonic &amp; Knuckles.Smd-D5FA75371C5C.png</cartridge>
-    <mix>./media/image/Sonic &amp; Knuckles.Smd-D1F5F030A88D.png</mix>
+    <mix>./media/extras/Sonic &amp; Knuckles [14].smd-extra1.png</mix>
     <fanart>./media/fanart/Sonic &amp; Knuckles.Smd-DCE80F531679.jpg</fanart>
     <titleshot>./media/image/Sonic &amp; Knuckles.Smd-85DDDC0EADBC.png</titleshot>
     <extra1>./media/extras/Sonic &amp; Knuckles [14].smd-extra1.png</extra1>
@@ -889,15 +889,15 @@
     <hash>9BC192CE</hash>
     <region>us</region>
     <lang>en</lang>
-    <image>./media/image/Sonic 3.Smd-479D9643ECB9.png</image>
+    <image>./media/extras/Sonic 3 [1187].smd-extra1.png</image>
     <video>./media/videos/Sonic 3.Smd-2E0173E6C884.mp4</video>
-    <thumbnail>./media/image/Sonic 3.Smd-479D9643ECB9.png</thumbnail>
+    <thumbnail>./media/extras/Sonic 3 [1187].smd-extra1.png</thumbnail>
     <marquee>./media/image/Sonic 3.Smd-D53F95545E31.png</marquee>
     <wheel>./media/image/Sonic 3.Smd-D53F95545E31.png</wheel>
-    <boxart>./media/image/Sonic 3.Smd-479D9643ECB9.png</boxart>
+    <boxart>./media/extras/Sonic 3 [1187].smd-extra1.png</boxart>
     <screenshot>./media/screenshots/Sonic 3.Smd-40BD18ECEA24.png</screenshot>
     <cartridge>./media/image/Sonic 3.Smd-92F0D02C92BF.png</cartridge>
-    <mix>./media/image/Sonic 3.Smd-479D9643ECB9.png</mix>
+    <mix>./media/extras/Sonic 3 [1187].smd-extra1.png</mix>
     <fanart>./media/fanart/Sonic 3.Smd-FFD646240EEC.jpg</fanart>
     <titleshot>./media/image/Sonic 3.Smd-F6B13B4117DB.png</titleshot>
     <manual>./media/manuals/Sonic 3.Smd-CB8DC94224C7.pdf</manual>
@@ -919,13 +919,13 @@
     <players>1</players>
     <md5>0c5729718c26e3c2fa3b0331a3695c4b</md5>
     <hash>127CA9C2</hash>
-    <image>./media/image/Sonic 3D Flickies' Island.Smd-A83C74B22F0F.png</image>
+    <image>./media/extras/Sonic 3D Flickies' Island [18434].smd-extra1.png</image>
     <video>./media/videos/Sonic 3D Flickies' Island.Smd-C81963732A33.mp4</video>
-    <thumbnail>./media/image/Sonic 3D Flickies' Island.Smd-A83C74B22F0F.png</thumbnail>
-    <boxart>./media/image/Sonic 3D Flickies' Island.Smd-A83C74B22F0F.png</boxart>
+    <thumbnail>./media/extras/Sonic 3D Flickies' Island [18434].smd-extra1.png</thumbnail>
+    <boxart>./media/extras/Sonic 3D Flickies' Island [18434].smd-extra1.png</boxart>
     <screenshot>./media/screenshots/Sonic 3D Flickies' Island.Smd-9FBF5D2173E9.png</screenshot>
     <cartridge>./media/image/Sonic 3D Flickies' Island.Smd-0A29DFE6CC52.png</cartridge>
-    <mix>./media/image/Sonic 3D Flickies' Island.Smd-A83C74B22F0F.png</mix>
+    <mix>./media/extras/Sonic 3D Flickies' Island [18434].smd-extra1.png</mix>
     <fanart>./media/fanart/Sonic 3D Flickies' Island.Smd-1930626FF919.jpg</fanart>
     <titleshot>./media/image/Sonic 3D Flickies' Island.Smd-BF64357E5EE1.png</titleshot>
     <manual>./media/manuals/Sonic 3D Flickies' Island.Smd-D510AC589DD0.pdf</manual>
@@ -949,15 +949,15 @@
     <hash>7B905383</hash>
     <region>wor</region>
     <lang>en</lang>
-    <image>./media/image/Sonic The Hedgehog 2.Smd-A4F48DB4E627.png</image>
+    <image>./media/extras/Sonic The Hedgehog 2 [3].smd-extra1.png</image>
     <video>./media/videos/Sonic The Hedgehog 2.Smd-6E6BD1E410E3.mp4</video>
-    <thumbnail>./media/image/Sonic The Hedgehog 2.Smd-A4F48DB4E627.png</thumbnail>
+    <thumbnail>./media/extras/Sonic The Hedgehog 2 [3].smd-extra1.png</thumbnail>
     <marquee>./media/image/Sonic The Hedgehog 2.Smd-1F512669FB78.png</marquee>
     <wheel>./media/image/Sonic The Hedgehog 2.Smd-1F512669FB78.png</wheel>
-    <boxart>./media/image/Sonic The Hedgehog 2.Smd-A4F48DB4E627.png</boxart>
+    <boxart>./media/extras/Sonic The Hedgehog 2 [3].smd-extra1.png</boxart>
     <screenshot>./media/screenshots/Sonic The Hedgehog 2.Smd-81D674B4C4DC.png</screenshot>
     <cartridge>./media/image/Sonic The Hedgehog 2.Smd-A4C8C0E14C5A.png</cartridge>
-    <mix>./media/image/Sonic The Hedgehog 2.Smd-A4F48DB4E627.png</mix>
+    <mix>./media/extras/Sonic The Hedgehog 2 [3].smd-extra1.png</mix>
     <fanart>./media/fanart/Sonic The Hedgehog 2.Smd-DF5233E1B8FD.jpg</fanart>
     <titleshot>./media/image/Sonic The Hedgehog 2.Smd-66CE8560E6A7.png</titleshot>
     <manual>./media/manuals/Sonic The Hedgehog 2.Smd-B90E0CCAB70E.pdf</manual>
@@ -980,17 +980,17 @@
     <md5>f4e0a81fcba6c29dbd552c48211fb237</md5>
     <hash>1DE03238</hash>
     <region>us,eu</region>
-    <image>./media/image/Sonic The Hedgehog.Bin-08A31DDDD2FA.png</image>
+    <image>./media/extras/Sonic The Hedgehog [5].bin-extra1.png</image>
     <video>./media/videos/Sonic The Hedgehog.Bin-5D1ABEB7157F.mp4</video>
-    <thumbnail>./media/image/Sonic The Hedgehog.Bin-08A31DDDD2FA.png</thumbnail>
+    <thumbnail>./media/extras/Sonic The Hedgehog [5].bin-extra1.png</thumbnail>
     <marquee>./media/image/Sonic The Hedgehog.Bin-8548C8B68C62.png</marquee>
     <wheel>./media/image/Sonic The Hedgehog.Bin-8548C8B68C62.png</wheel>
-    <boxart>./media/image/Sonic The Hedgehog.Bin-08A31DDDD2FA.png</boxart>
+    <boxart>./media/extras/Sonic The Hedgehog [5].bin-extra1.png</boxart>
     <screenshot>./media/screenshots/Sonic The Hedgehog.Bin-E67059422BAB.png</screenshot>
     <cartridge>./media/image/Sonic The Hedgehog.Bin-390983D35650.png</cartridge>
-    <mix>./media/image/Sonic The Hedgehog.Bin-08A31DDDD2FA.png</mix>
+    <mix>./media/extras/Sonic The Hedgehog [5].bin-extra1.png</mix>
     <fanart>./media/fanart/Sonic The Hedgehog.Bin-017523FB00E5.jpg</fanart>
-    <map>./media/maps/Sonic The Hedgehog.Bin-C3F25B72BE13.jpg</map>
+    <map>./media/maps/Sonic The Hedgehog.Bin-C3F25B72BE13.png</map>
     <titleshot>./media/image/Sonic The Hedgehog.Bin-42A0C42BD75B.png</titleshot>
     <manual>./media/manuals/Sonic The Hedgehog.Bin-919EB1AB9BA6.pdf</manual>
     <boxback>./media/image/Sonic The Hedgehog.Bin-750E72D30E95.png</boxback>
@@ -1013,15 +1013,15 @@
     <hash>A553FF4F</hash>
     <region>us</region>
     <lang>pt</lang>
-    <image>./media/image/Streets Of Rage 3.Gen-455D1CE49D72.png</image>
+    <image>./media/extras/Streets Of Rage 3 [143230].gen-extra1.png</image>
     <video>./media/videos/Streets Of Rage 3.Gen-2AFEB8BA522F.mp4</video>
-    <thumbnail>./media/image/Streets Of Rage 3.Gen-455D1CE49D72.png</thumbnail>
+    <thumbnail>./media/extras/Streets Of Rage 3 [143230].gen-extra1.png</thumbnail>
     <marquee>./media/image/Streets Of Rage 3.Gen-F957224187F8.png</marquee>
     <wheel>./media/image/Streets Of Rage 3.Gen-F957224187F8.png</wheel>
-    <boxart>./media/image/Streets Of Rage 3.Gen-455D1CE49D72.png</boxart>
+    <boxart>./media/extras/Streets Of Rage 3 [143230].gen-extra1.png</boxart>
     <screenshot>./media/screenshots/Streets Of Rage 3.Gen-E41BFE700935.png</screenshot>
     <cartridge>./media/image/Streets Of Rage 3.Gen-59ABDB28ECCF.png</cartridge>
-    <mix>./media/image/Streets Of Rage 3.Gen-455D1CE49D72.png</mix>
+    <mix>./media/extras/Streets Of Rage 3 [143230].gen-extra1.png</mix>
     <fanart>./media/fanart/Streets Of Rage 3.Gen-F2B5A7C26680.jpg</fanart>
     <titleshot>./media/image/Streets Of Rage 3.Gen-8E93023B6CF3.png</titleshot>
     <manual>./media/manuals/Streets Of Rage 3.Gen-CCC5A8F8DC6B.pdf</manual>
@@ -1044,15 +1044,15 @@
     <hash>1818B03F</hash>
     <region>jp,eu</region>
     <lang>en</lang>
-    <image>./media/image/Streets Of Rage Ii.Bin-D8369D1A281B.png</image>
+    <image>./media/extras/Streets Of Rage II [20].bin-extra1.png</image>
     <video>./media/videos/Streets Of Rage Ii.Bin-20EB9413E9FC.mp4</video>
-    <thumbnail>./media/image/Streets Of Rage Ii.Bin-D8369D1A281B.png</thumbnail>
+    <thumbnail>./media/extras/Streets Of Rage II [20].bin-extra1.png</thumbnail>
     <marquee>./media/image/Streets Of Rage Ii.Bin-DE202E75FAA4.png</marquee>
     <wheel>./media/image/Streets Of Rage Ii.Bin-DE202E75FAA4.png</wheel>
-    <boxart>./media/image/Streets Of Rage Ii.Bin-D8369D1A281B.png</boxart>
+    <boxart>./media/extras/Streets Of Rage II [20].bin-extra1.png</boxart>
     <screenshot>./media/screenshots/Streets Of Rage Ii.Bin-13B41F204D32.png</screenshot>
     <cartridge>./media/image/Streets Of Rage Ii.Bin-6EBAAF12B040.png</cartridge>
-    <mix>./media/image/Streets Of Rage Ii.Bin-D8369D1A281B.png</mix>
+    <mix>./media/extras/Streets Of Rage II [20].bin-extra1.png</mix>
     <fanart>./media/fanart/Streets Of Rage Ii.Bin-87E04D22142D.jpg</fanart>
     <map>./media/maps/Streets Of Rage Ii.Bin-921BDECCCF24.jpg</map>
     <titleshot>./media/image/Streets Of Rage Ii.Bin-DC67AD9BBED3.png</titleshot>
@@ -1074,13 +1074,13 @@
     <players>1-2</players>
     <md5>1825eb68fdbd33fbfd2926a45eeb4620</md5>
     <hash>88E4EF3C</hash>
-    <image>./media/image/Streets Of Rage.Gen-6352D3425EB7.png</image>
+    <image>./media/extras/Streets Of Rage [7].gen-extra1.png</image>
     <video>./media/videos/Streets Of Rage.Gen-A3CE3C73F204.mp4</video>
-    <thumbnail>./media/image/Streets Of Rage.Gen-6352D3425EB7.png</thumbnail>
-    <boxart>./media/image/Streets Of Rage.Gen-6352D3425EB7.png</boxart>
+    <thumbnail>./media/extras/Streets Of Rage [7].gen-extra1.png</thumbnail>
+    <boxart>./media/extras/Streets Of Rage [7].gen-extra1.png</boxart>
     <screenshot>./media/screenshots/Streets Of Rage.Gen-87F0B66EC246.png</screenshot>
     <cartridge>./media/image/Streets Of Rage.Gen-F55955DB4957.png</cartridge>
-    <mix>./media/image/Streets Of Rage.Gen-6352D3425EB7.png</mix>
+    <mix>./media/extras/Streets Of Rage [7].gen-extra1.png</mix>
     <fanart>./media/fanart/Streets Of Rage.Gen-C4E6509D3A7E.jpg</fanart>
     <map>./media/maps/Streets Of Rage.Gen-72F92952DD71.jpg</map>
     <titleshot>./media/image/Streets Of Rage.Gen-6B9FF08F01C2.png</titleshot>
@@ -1104,13 +1104,13 @@
     <md5>ceed9f4f76ee20a53644c67e6b2a1816</md5>
     <hash>E95C3B81</hash>
     <region>us,eu</region>
-    <image>./media/image/Strider.Gen-C931E312C604.png</image>
+    <image>./media/extras/Strider [78].gen-extra1.png</image>
     <video>./media/videos/Strider.Gen-DABB55913A20.mp4</video>
-    <thumbnail>./media/image/Strider.Gen-C931E312C604.png</thumbnail>
-    <boxart>./media/image/Strider.Gen-C931E312C604.png</boxart>
+    <thumbnail>./media/extras/Strider [78].gen-extra1.png</thumbnail>
+    <boxart>./media/extras/Strider [78].gen-extra1.png</boxart>
     <screenshot>./media/screenshots/Strider.Gen-BB59792578DC.png</screenshot>
     <cartridge>./media/image/Strider.Gen-EF9337E89F92.png</cartridge>
-    <mix>./media/image/Strider.Gen-C931E312C604.png</mix>
+    <mix>./media/extras/Strider [78].gen-extra1.png</mix>
     <fanart>./media/fanart/Strider.Gen-BFE287B37935.jpg</fanart>
     <titleshot>./media/image/Strider.Gen-95E89D22FEC6.png</titleshot>
     <manual>./media/manuals/Strider.Gen-2374C01BFCFF.pdf</manual>
@@ -1132,15 +1132,15 @@
     <md5>7ef204b138e02e8663ed2a5b8bff449d</md5>
     <hash>0198B9F8</hash>
     <region>eu,us</region>
-    <image>./media/image/Super Street Fighter Ii.Bin-4D2268FB311D.png</image>
+    <image>./media/extras/Super Street Fighter II [80].bin-extra1.png</image>
     <video>./media/videos/Super Street Fighter Ii.Bin-1DD195801A1E.mp4</video>
-    <thumbnail>./media/image/Super Street Fighter Ii.Bin-4D2268FB311D.png</thumbnail>
+    <thumbnail>./media/extras/Super Street Fighter II [80].bin-extra1.png</thumbnail>
     <marquee>./media/image/Super Street Fighter Ii.Bin-99625AE079EA.png</marquee>
     <wheel>./media/image/Super Street Fighter Ii.Bin-99625AE079EA.png</wheel>
-    <boxart>./media/image/Super Street Fighter Ii.Bin-4D2268FB311D.png</boxart>
+    <boxart>./media/extras/Super Street Fighter II [80].bin-extra1.png</boxart>
     <screenshot>./media/screenshots/Super Street Fighter Ii.Bin-BE1C319D5DC5.png</screenshot>
     <cartridge>./media/image/Super Street Fighter Ii.Bin-B3F0098F8326.png</cartridge>
-    <mix>./media/image/Super Street Fighter Ii.Bin-4D2268FB311D.png</mix>
+    <mix>./media/extras/Super Street Fighter II [80].bin-extra1.png</mix>
     <fanart>./media/fanart/Super Street Fighter Ii.Bin-4497DD2BB0D7.jpg</fanart>
     <titleshot>./media/image/Super Street Fighter Ii.Bin-5F239A3B364C.png</titleshot>
     <manual>./media/manuals/Super Street Fighter Ii.Bin-74ECF70E4E28.pdf</manual>
@@ -1161,13 +1161,13 @@
     <players>1-2</players>
     <md5>2987402f8a1c7b847eb2c5ada321d623</md5>
     <hash>3323B6C5</hash>
-    <image>./media/image/The Adventures Of Batman &amp; Robin.Bin-99655784F7AB.png</image>
+    <image>./media/extras/The Adventures Of Batman &amp; Robin [52].bin-extra1.png</image>
     <video>./media/videos/The Adventures Of Batman &amp; Robin.Bin-09A91C34A14E.mp4</video>
-    <thumbnail>./media/image/The Adventures Of Batman &amp; Robin.Bin-99655784F7AB.png</thumbnail>
-    <boxart>./media/image/The Adventures Of Batman &amp; Robin.Bin-99655784F7AB.png</boxart>
+    <thumbnail>./media/extras/The Adventures Of Batman &amp; Robin [52].bin-extra1.png</thumbnail>
+    <boxart>./media/extras/The Adventures Of Batman &amp; Robin [52].bin-extra1.png</boxart>
     <screenshot>./media/screenshots/The Adventures Of Batman &amp; Robin.Bin-95E0197DAA30.png</screenshot>
     <cartridge>./media/image/The Adventures Of Batman &amp; Robin.Bin-F05B2CE0618A.png</cartridge>
-    <mix>./media/image/The Adventures Of Batman &amp; Robin.Bin-99655784F7AB.png</mix>
+    <mix>./media/extras/The Adventures Of Batman &amp; Robin [52].bin-extra1.png</mix>
     <fanart>./media/fanart/The Adventures Of Batman &amp; Robin.Bin-0C0CBAEEAC92.jpg</fanart>
     <titleshot>./media/image/The Adventures Of Batman &amp; Robin.Bin-847F179BE515.png</titleshot>
     <manual>./media/manuals/The Adventures Of Batman &amp; Robin.Bin-E8844FC7E545.pdf</manual>
@@ -1190,13 +1190,13 @@
     <md5>0b184f075fedfc91bce63ef9702cc26a</md5>
     <hash>61C1DAF8</hash>
     <region>us,eu</region>
-    <image>./media/image/The.Gen-8E610572A6FA.png</image>
+    <image>./media/extras/The [39].gen-extra1.png</image>
     <video>./media/videos/The.Gen-EC318567A487.mp4</video>
-    <thumbnail>./media/image/The.Gen-8E610572A6FA.png</thumbnail>
-    <boxart>./media/image/The.Gen-8E610572A6FA.png</boxart>
+    <thumbnail>./media/extras/The [39].gen-extra1.png</thumbnail>
+    <boxart>./media/extras/The [39].gen-extra1.png</boxart>
     <screenshot>./media/screenshots/The.Gen-41CDB33D7532.png</screenshot>
     <cartridge>./media/image/The.Gen-57D1A6D754F2.png</cartridge>
-    <mix>./media/image/The.Gen-8E610572A6FA.png</mix>
+    <mix>./media/extras/The [39].gen-extra1.png</mix>
     <fanart>./media/fanart/The.Gen-EF3CFF080F86.jpg</fanart>
     <titleshot>./media/image/The.Gen-C7C51A85B411.png</titleshot>
     <manual>./media/manuals/The.Gen-8C09E2F7B58A.pdf</manual>
@@ -1218,13 +1218,13 @@
     <md5>542b200644713eef2e8420e3cc82ac78</md5>
     <hash>9648485E</hash>
     <region>us,eu</region>
-    <image>./media/image/Thunder Force Ii.Bin-69F09749C20F.png</image>
+    <image>./media/extras/Thunder Force II [275].bin-extra1.png</image>
     <video>./media/videos/Thunder Force Ii.Bin-1C36ADABBC76.mp4</video>
-    <thumbnail>./media/image/Thunder Force Ii.Bin-69F09749C20F.png</thumbnail>
-    <boxart>./media/image/Thunder Force Ii.Bin-69F09749C20F.png</boxart>
+    <thumbnail>./media/extras/Thunder Force II [275].bin-extra1.png</thumbnail>
+    <boxart>./media/extras/Thunder Force II [275].bin-extra1.png</boxart>
     <screenshot>./media/screenshots/Thunder Force Ii.Bin-8D7EBF12F019.png</screenshot>
     <cartridge>./media/image/Thunder Force Ii.Bin-9F853FDA55C0.png</cartridge>
-    <mix>./media/image/Thunder Force Ii.Bin-69F09749C20F.png</mix>
+    <mix>./media/extras/Thunder Force II [275].bin-extra1.png</mix>
     <fanart>./media/fanart/Thunder Force Ii.Bin-CB8564849419.jpg</fanart>
     <titleshot>./media/image/Thunder Force Ii.Bin-27B33DB88087.png</titleshot>
     <manual>./media/manuals/Thunder Force Ii.Bin-C87255DE128F.pdf</manual>
@@ -1246,15 +1246,15 @@
     <md5>2f7c575b29f7f2ea79b929e732039e0d</md5>
     <hash>DFBB2F9E</hash>
     <region>jp,us</region>
-    <image>./media/image/Thunder Force Iii.Gen-7A845A0B44EF.png</image>
+    <image>./media/extras/Thunder Force III [141].gen-extra1.png</image>
     <video>./media/videos/Thunder Force Iii.Gen-EA1A4FC0E08C.mp4</video>
-    <thumbnail>./media/image/Thunder Force Iii.Gen-7A845A0B44EF.png</thumbnail>
+    <thumbnail>./media/extras/Thunder Force III [141].gen-extra1.png</thumbnail>
     <marquee>./media/image/Thunder Force Iii.Gen-0511CA95884C.png</marquee>
     <wheel>./media/image/Thunder Force Iii.Gen-0511CA95884C.png</wheel>
-    <boxart>./media/image/Thunder Force Iii.Gen-7A845A0B44EF.png</boxart>
+    <boxart>./media/extras/Thunder Force III [141].gen-extra1.png</boxart>
     <screenshot>./media/screenshots/Thunder Force Iii.Gen-4B7EF1DA5C15.png</screenshot>
     <cartridge>./media/image/Thunder Force Iii.Gen-FC5D89FAE3A4.png</cartridge>
-    <mix>./media/image/Thunder Force Iii.Gen-7A845A0B44EF.png</mix>
+    <mix>./media/extras/Thunder Force III [141].gen-extra1.png</mix>
     <fanart>./media/fanart/Thunder Force Iii.Gen-AC0B6B1B08D6.jpg</fanart>
     <titleshot>./media/image/Thunder Force Iii.Gen-FEB3233A4671.png</titleshot>
     <manual>./media/manuals/Thunder Force Iii.Gen-6EB1CD8A1B96.pdf</manual>
@@ -1277,13 +1277,13 @@
     <md5>3dfa38e1e6b34995fee22108992afca4</md5>
     <hash>BA828175</hash>
     <region>eu</region>
-    <image>./media/image/Thunder Force Iv.Md-7967D8E2E2EC.png</image>
+    <image>./media/extras/Thunder Force IV [55].md-extra1.png</image>
     <video>./media/videos/Thunder Force Iv.Md-D49CE6C17407.mp4</video>
-    <thumbnail>./media/image/Thunder Force Iv.Md-7967D8E2E2EC.png</thumbnail>
-    <boxart>./media/image/Thunder Force Iv.Md-7967D8E2E2EC.png</boxart>
+    <thumbnail>./media/extras/Thunder Force IV [55].md-extra1.png</thumbnail>
+    <boxart>./media/extras/Thunder Force IV [55].md-extra1.png</boxart>
     <screenshot>./media/screenshots/Thunder Force Iv.Md-426DC77968E2.png</screenshot>
     <cartridge>./media/image/Thunder Force Iv.Md-C2514711C6AE.png</cartridge>
-    <mix>./media/image/Thunder Force Iv.Md-7967D8E2E2EC.png</mix>
+    <mix>./media/extras/Thunder Force IV [55].md-extra1.png</mix>
     <fanart>./media/fanart/Thunder Force Iv.Md-D7E4D5F016F3.jpg</fanart>
     <titleshot>./media/image/Thunder Force Iv.Md-6041A53CD676.png</titleshot>
     <manual>./media/manuals/Thunder Force Iv.Md-68B247ABD80B.pdf</manual>
@@ -1306,15 +1306,15 @@
     <md5>4831cb1b067887a086467ec51653af48</md5>
     <hash>A26D3AE0</hash>
     <region>us</region>
-    <image>./media/image/Tiny Toon Adventures - Buster's Hidden Treasure.Md-6E3BB227D2D7.png</image>
+    <image>./media/extras/Tiny Toon Adventures - Buster's Hidden Treasure [79].md-extra1.png</image>
     <video>./media/videos/Tiny Toon Adventures - Buster's Hidden Treasure.Md-F5882F2CCDF5.mp4</video>
-    <thumbnail>./media/image/Tiny Toon Adventures - Buster's Hidden Treasure.Md-6E3BB227D2D7.png</thumbnail>
+    <thumbnail>./media/extras/Tiny Toon Adventures - Buster's Hidden Treasure [79].md-extra1.png</thumbnail>
     <marquee>./media/image/Tiny Toon Adventures - Buster's Hidden Treasure.Md-81EDF78AC287.png</marquee>
     <wheel>./media/image/Tiny Toon Adventures - Buster's Hidden Treasure.Md-81EDF78AC287.png</wheel>
-    <boxart>./media/image/Tiny Toon Adventures - Buster's Hidden Treasure.Md-6E3BB227D2D7.png</boxart>
+    <boxart>./media/extras/Tiny Toon Adventures - Buster's Hidden Treasure [79].md-extra1.png</boxart>
     <screenshot>./media/screenshots/Tiny Toon Adventures - Buster's Hidden Treasure.Md-9FC3551B8CDA.png</screenshot>
     <cartridge>./media/image/Tiny Toon Adventures - Buster's Hidden Treasure.Md-E4385C07384D.png</cartridge>
-    <mix>./media/image/Tiny Toon Adventures - Buster's Hidden Treasure.Md-6E3BB227D2D7.png</mix>
+    <mix>./media/extras/Tiny Toon Adventures - Buster's Hidden Treasure [79].md-extra1.png</mix>
     <fanart>./media/fanart/Tiny Toon Adventures - Buster's Hidden Treasure.Md-D8E8570C7223.jpg</fanart>
     <titleshot>./media/image/Tiny Toon Adventures - Buster's Hidden Treasure.Md-E969358B5F4B.png</titleshot>
     <manual>./media/manuals/Tiny Toon Adventures - Buster's Hidden Treasure.Md-D3EC2E7EAF2C.pdf</manual>
@@ -1336,13 +1336,13 @@
     <md5>e4c6cbf1a2ea36404fb69667cd080b4f</md5>
     <hash>39351146</hash>
     <region>us</region>
-    <image>./media/image/Tom Mason's Dinosaurs For Hire.Md-752424B3E935.png</image>
+    <image>./media/extras/Tom Mason's Dinosaurs For Hire [577].md-extra1.png</image>
     <video>./media/videos/Tom Mason's Dinosaurs For Hire.Md-3A8A11AD01A6.mp4</video>
-    <thumbnail>./media/image/Tom Mason's Dinosaurs For Hire.Md-752424B3E935.png</thumbnail>
-    <boxart>./media/image/Tom Mason's Dinosaurs For Hire.Md-752424B3E935.png</boxart>
+    <thumbnail>./media/extras/Tom Mason's Dinosaurs For Hire [577].md-extra1.png</thumbnail>
+    <boxart>./media/extras/Tom Mason's Dinosaurs For Hire [577].md-extra1.png</boxart>
     <screenshot>./media/screenshots/Tom Mason's Dinosaurs For Hire.Md-87BAF796E377.png</screenshot>
     <cartridge>./media/image/Tom Mason's Dinosaurs For Hire.Md-C1592B9C03ED.png</cartridge>
-    <mix>./media/image/Tom Mason's Dinosaurs For Hire.Md-752424B3E935.png</mix>
+    <mix>./media/extras/Tom Mason's Dinosaurs For Hire [577].md-extra1.png</mix>
     <fanart>./media/fanart/Tom Mason's Dinosaurs For Hire.Md-40E48AEE1A69.jpg</fanart>
     <titleshot>./media/image/Tom Mason's Dinosaurs For Hire.Md-DA82148F4072.png</titleshot>
     <manual>./media/manuals/Tom Mason's Dinosaurs For Hire.Md-4BCC4C709F03.pdf</manual>
@@ -1365,15 +1365,15 @@
     <md5>d0d7a2c5fad243f7ba6fb75acfc66e2c</md5>
     <hash>AA5A3614</hash>
     <region>us</region>
-    <image>./media/image/Vectorman 2.Bin-0345E81D37D9.png</image>
+    <image>./media/extras/Vectorman 2 [325].bin-extra1.png</image>
     <video>./media/videos/Vectorman 2.Bin-2D4024726F53.mp4</video>
-    <thumbnail>./media/image/Vectorman 2.Bin-0345E81D37D9.png</thumbnail>
+    <thumbnail>./media/extras/Vectorman 2 [325].bin-extra1.png</thumbnail>
     <marquee>./media/image/Vectorman 2.Bin-56A5EE73BB38.png</marquee>
     <wheel>./media/image/Vectorman 2.Bin-56A5EE73BB38.png</wheel>
-    <boxart>./media/image/Vectorman 2.Bin-0345E81D37D9.png</boxart>
+    <boxart>./media/extras/Vectorman 2 [325].bin-extra1.png</boxart>
     <screenshot>./media/screenshots/Vectorman 2.Bin-36B0A45E0BBC.png</screenshot>
     <cartridge>./media/image/Vectorman 2.Bin-5934EDC5FE72.png</cartridge>
-    <mix>./media/image/Vectorman 2.Bin-0345E81D37D9.png</mix>
+    <mix>./media/extras/Vectorman 2 [325].bin-extra1.png</mix>
     <fanart>./media/fanart/Vectorman 2.Bin-A4930822506E.jpg</fanart>
     <titleshot>./media/image/Vectorman 2.Bin-26161319AAAE.png</titleshot>
     <manual>./media/manuals/Vectorman 2.Bin-6F667E363B56.pdf</manual>
@@ -1394,13 +1394,13 @@
     <players>1-2</players>
     <md5>39b0f4e3e1ae9a6694396ccdd7aaab0f</md5>
     <hash>C29911B4</hash>
-    <image>./media/image/World Of Illusion Starring Mickey Mouse And Donald.Md-B59927D037D1.png</image>
+    <image>./media/extras/World Of Illusion Starring Mickey Mouse And Donald [46].md-extra1.png</image>
     <video>./media/videos/World Of Illusion Starring Mickey Mouse And Donald.Md-A02E31850BBC.mp4</video>
-    <thumbnail>./media/image/World Of Illusion Starring Mickey Mouse And Donald.Md-B59927D037D1.png</thumbnail>
-    <boxart>./media/image/World Of Illusion Starring Mickey Mouse And Donald.Md-B59927D037D1.png</boxart>
+    <thumbnail>./media/extras/World Of Illusion Starring Mickey Mouse And Donald [46].md-extra1.png</thumbnail>
+    <boxart>./media/extras/World Of Illusion Starring Mickey Mouse And Donald [46].md-extra1.png</boxart>
     <screenshot>./media/screenshots/World Of Illusion Starring Mickey Mouse And Donald.Md-AA22EE644756.png</screenshot>
     <cartridge>./media/image/World Of Illusion Starring Mickey Mouse And Donald.Md-85D30B25AA18.png</cartridge>
-    <mix>./media/image/World Of Illusion Starring Mickey Mouse And Donald.Md-B59927D037D1.png</mix>
+    <mix>./media/extras/World Of Illusion Starring Mickey Mouse And Donald [46].md-extra1.png</mix>
     <fanart>./media/fanart/World Of Illusion Starring Mickey Mouse And Donald.Md-872C5B8F6FEB.jpg</fanart>
     <titleshot>./media/image/World Of Illusion Starring Mickey Mouse And Donald.Md-D142822AE38B.png</titleshot>
     <manual>./media/manuals/World Of Illusion Starring Mickey Mouse And Donald.Md-69E75BA206A6.pdf</manual>

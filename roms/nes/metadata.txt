@@ -10,7 +10,7 @@ description:
 release: 1992-05-27
 players: 1
 x-id: 1499
-assets.boxFront: ./media/image/Adventures Of Lolo 3 (Br).Nes-62E01C85D258.png
+assets.boxFront: ./media/extras/Adventures of Lolo 3 (BR).nes-extra1.png
 assets.boxBack: ./media/image/Adventures Of Lolo 3 (Br).Nes-B6AEE873EDB6.png
 assets.cartridge: ./media/image/Adventures Of Lolo 3 (Br).Nes-A513D4ED38F7.png
 assets.marquee: ./media/image/Adventures Of Lolo 3 (Br).Nes-FB9BA3C830AF.png
@@ -35,7 +35,7 @@ description:
 release: 1990-09-14
 players: 1
 x-id: 1287
-assets.boxFront: ./media/image/Batman - The Video Game (Br).Nes-5F9066ACBD46.png
+assets.boxFront: ./media/extras/Batman - The Video Game (BR).nes-extra1.png
 assets.boxBack: ./media/image/Batman - The Video Game (Br).Nes-5AF040CDFF5D.png
 assets.cartridge: 
 assets.marquee: 
@@ -60,7 +60,7 @@ description:
 release: 1990-10-26
 players: 1
 x-id: 1324
-assets.boxFront: ./media/image/Bionic Commando (Br).Nes-C28491D5BFF5.png
+assets.boxFront: ./media/extras/Bionic Commando (BR).nes-extra1.png
 assets.boxBack: ./media/image/Bionic Commando (Br).Nes-1A06089E01E0.png
 assets.cartridge: ./media/image/Bionic Commando (Br).Nes-41374EAF451A.png
 assets.marquee: ./media/image/Bionic Commando (Br).Nes-ABE0B2086C73.png
@@ -85,7 +85,7 @@ description:
 release: 1991-04-25
 players: 1
 x-id: 1474
-assets.boxFront: ./media/image/Blaster Master (Br).Nes-967BD5307145.png
+assets.boxFront: ./media/extras/Blaster Master (BR).nes-extra1.png
 assets.boxBack: ./media/image/Blaster Master (Br).Nes-85AF4F3DBF35.png
 assets.cartridge: ./media/image/Blaster Master (Br).Nes-C182DB714FF3.png
 assets.marquee: 
@@ -110,7 +110,7 @@ description:
 release: 1993-02-18
 players: 1
 x-id: 1510
-assets.boxFront: ./media/image/Bucky O'hare (Br).Nes-065BE828362B.png
+assets.boxFront: ./media/extras/Bucky O'Hare (BR).nes-extra1.png
 assets.boxBack: ./media/image/Bucky O'hare (Br).Nes-2ACE289BF87E.png
 assets.cartridge: ./media/image/Bucky O'hare (Br).Nes-CBC76A0151E2.png
 assets.marquee: 
@@ -135,7 +135,7 @@ description:
 release: 1988-12-19
 players: 1
 x-id: 1268
-assets.boxFront: ./media/image/Castlevania (Br).Nes-29D821E0515E.png
+assets.boxFront: ./media/extras/Castlevania (BR).nes-extra1.png
 assets.boxBack: ./media/image/Castlevania (Br).Nes-CD77D77DE2BA.png
 assets.cartridge: ./media/image/Castlevania (Br).Nes-4044AA94B2D6.png
 assets.marquee: ./media/image/Castlevania (Br).Nes-49D7072E84A6.png
@@ -160,7 +160,7 @@ description:
 release: 1990-04-27
 players: 1
 x-id: 1281
-assets.boxFront: ./media/image/Castlevania II - Simon's Quest (Br).Nes-67831C87E7D1.png
+assets.boxFront: ./media/extras/Castlevania II - Simon's Quest (BR).nes-extra1.png
 assets.boxBack: ./media/image/Castlevania II - Simon's Quest (Br).Nes-17FE652D5556.png
 assets.cartridge: ./media/image/Castlevania II - Simon's Quest (Br).Nes-C2FE9F5C69EE.png
 assets.marquee: ./media/image/Castlevania II - Simon's Quest (Br).Nes-BE87FF4ECAF5.png
@@ -185,7 +185,7 @@ description:
 release: 1992-12-10
 players: 1
 x-id: 1278
-assets.boxFront: ./media/image/Castlevania III - Dracula's Curse (Br).Nes-BAA35F3277B7.png
+assets.boxFront: ./media/extras/Castlevania III - Dracula's Curse (BR).nes-extra1.png
 assets.boxBack: ./media/image/Castlevania III - Dracula's Curse (Br).Nes-BBBE60C7EE98.png
 assets.cartridge: 
 assets.marquee: 
@@ -210,7 +210,7 @@ description:
 release: 1990-07-01
 players: 1
 x-id: 1538
-assets.boxFront: ./media/image/Crystalis (Br).Nes-1A38AEB057B9.png
+assets.boxFront: ./media/extras/Crystalis (BR).nes-extra1.png
 assets.boxBack: ./media/image/Crystalis (Br).Nes-0013B1F77F5C.png
 assets.cartridge: ./media/image/Crystalis (Br).Nes-C1520C68C010.png
 assets.marquee: ./media/image/Crystalis (Br).Nes-EF3B381A7E21.png
@@ -235,7 +235,7 @@ description:
 release: 1990-01-01
 players: 1-2
 x-id: 1277
-assets.boxFront: ./media/image/Double Dragon II - The Revenge (Br).Nes-131C57ECF236.png
+assets.boxFront: ./media/extras/Double Dragon II - The Revenge (BR).nes-extra1.png
 assets.boxBack: ./media/image/Double Dragon II - The Revenge (Br).Nes-DEF9834D1944.png
 assets.cartridge: ./media/image/Double Dragon II - The Revenge (Br).Nes-C89FA694C3FC.png
 assets.marquee: ./media/image/Double Dragon II - The Revenge (Br).Nes-569777517662.png
@@ -260,7 +260,7 @@ description:
 release: 1990-12-28
 players: 1
 x-id: 1303
-assets.boxFront: ./media/image/Faxanadu (Br).Nes-8FB9F8EE728D.png
+assets.boxFront: ./media/extras/Faxanadu (BR).nes-extra1.png
 assets.boxBack: ./media/image/Faxanadu (Br).Nes-97996C8F6C48.png
 assets.cartridge: ./media/image/Faxanadu (Br).Nes-038BE1F08E1D.png
 assets.marquee: 
@@ -285,7 +285,7 @@ description:
 release: 1990-01-01
 players: 1
 x-id: 1484
-assets.boxFront: ./media/image/Journey To Silius (Br)-F2E5DD33E1D3.png
+assets.boxFront: ./media/extras/Journey to Silius (BR)-extra1.png
 assets.boxBack: ./media/image/Journey To Silius (Br)-69A7581E00FF.png
 assets.cartridge: ./media/image/Journey To Silius (Br)-E779DFB3D8FB.png
 assets.marquee: 
@@ -310,7 +310,7 @@ description:
 release: 1987-11-27
 players: 1
 x-id: 1250
-assets.boxFront: ./media/image/Legend Of Zelda, The (Br).Nes-0DDB461B75AB.png
+assets.boxFront: ./media/extras/Legend of Zelda, The (BR).nes-extra1.png
 assets.boxBack: ./media/image/Legend Of Zelda, The (Br).Nes-86BCCAA91F38.png
 assets.cartridge: ./media/image/Legend Of Zelda, The (Br).Nes-040FE43F697D.png
 assets.marquee: 
@@ -335,7 +335,7 @@ description:
 release: 1989-12-13
 players: 1
 x-id: 1280
-assets.boxFront: ./media/image/Metal Gear (Br).Nes-D2D217DA73B9.png
+assets.boxFront: ./media/extras/Metal Gear (BR).nes-extra1.png
 assets.boxBack: ./media/image/Metal Gear (Br).Nes-2DEBD8D891BD.png
 assets.cartridge: ./media/image/Metal Gear (Br).Nes-960022251837.png
 assets.marquee: ./media/image/Metal Gear (Br).Nes-0A99CE12200D.png
@@ -360,7 +360,7 @@ description:
 release: 1992-01-02
 players: 1
 x-id: 1728
-assets.boxFront: ./media/image/Nightshade (Br).Nes-1E158490C265.png
+assets.boxFront: ./media/extras/Nightshade (BR).nes-extra1.png
 assets.boxBack: ./media/image/Nightshade (Br).Nes-BA21BD833FE4.png
 assets.cartridge: ./media/image/Nightshade (Br).Nes-64FDF402AD2C.png
 assets.marquee: ./media/image/Nightshade (Br).Nes-2AB6CB616738.png
@@ -385,7 +385,7 @@ description:
 release: 1994-10-27
 players: 1
 x-id: 1451
-assets.boxFront: ./media/image/Ninja Gaiden II - The Dark Sword Of Chaos (Br).Nes-30678C1F68A8.png
+assets.boxFront: ./media/extras/Ninja Gaiden II - The Dark Sword of Chaos (BR).nes-extra1.png
 assets.boxBack: ./media/image/Ninja Gaiden II - The Dark Sword Of Chaos (Br).Nes-0B3F213AFAC9.png
 assets.cartridge: ./media/image/Ninja Gaiden II - The Dark Sword Of Chaos (Br).Nes-A77A7E575A55.png
 assets.marquee: ./media/image/Ninja Gaiden II - The Dark Sword Of Chaos (Br).Nes-5040485D5C9F.png
@@ -410,7 +410,7 @@ description:
 release: 1991-01-01
 players: 1-2
 x-id: 1329
-assets.boxFront: ./media/image/River City Ransom (Br).Nes-29ED0147367B.png
+assets.boxFront: ./media/extras/River City Ransom (BR).nes-extra1.png
 assets.boxBack: ./media/image/River City Ransom (Br).Nes-FF5048383D34.png
 assets.cartridge: ./media/image/River City Ransom (Br).Nes-B5BD516BDF7D.png
 assets.marquee: ./media/image/River City Ransom (Br).Nes-717861836EF8.png
@@ -435,7 +435,7 @@ description:
 release: 1991-07-25
 players: 1-2
 x-id: 1302
-assets.boxFront: ./media/image/Shadow Of The Ninja (Br).Nes-CC81CF2247C1.png
+assets.boxFront: ./media/extras/Shadow of the Ninja (BR).nes-extra1.png
 assets.boxBack: ./media/image/Shadow Of The Ninja (Br).Nes-A11FCC178918.png
 assets.cartridge: ./media/image/Shadow Of The Ninja (Br).Nes-927C60AA355C.png
 assets.marquee: ./media/image/Shadow Of The Ninja (Br).Nes-80B985D367AC.png
@@ -485,7 +485,7 @@ description:
 release: 1991-08-29
 players: 1-2
 x-id: 1246
-assets.boxFront: ./media/image/Super Mario Bros 3 (Br).Nes-D01A26A754BC.png
+assets.boxFront: ./media/extras/Super Mario Bros 3 (BR).nes-extra1.png
 assets.boxBack: ./media/image/Super Mario Bros 3 (Br).Nes-F4D56348BCA5.png
 assets.cartridge: ./media/image/Super Mario Bros 3 (Br).Nes-2305652BDDB5.png
 assets.marquee: ./media/image/Super Mario Bros 3 (Br).Nes-0075AF4FF790.png
@@ -510,7 +510,7 @@ description:
 release: 1989-04-28
 players: 1
 x-id: 1248
-assets.boxFront: ./media/image/Super Mario Bros. 2 (Br).Nes-D5D724A78506.png
+assets.boxFront: ./media/extras/Super Mario Bros. 2 (BR).nes-extra1.png
 assets.boxBack: ./media/image/Super Mario Bros. 2 (Br).Nes-53F2BE2E518F.png
 assets.cartridge: ./media/image/Super Mario Bros. 2 (Br).Nes-B655BB6A612E.png
 assets.marquee: ./media/image/Super Mario Bros. 2 (Br).Nes-3DB5C7833CAC.png
@@ -558,7 +558,7 @@ description:
 	"sweet home" segue AS façanhas DE cinco membros DE UM grupo DE pesquisa: kazuo, akiko, taro, asuka E emi. O famoso pintor mamiya ichirou viveu muitos ANOS EM UMA mansão isolada, E há rumores DE QUE há alguns afrescos valiosos PARA encontrar lá dentro. Nossos pesquisadores decidem tirar algumas fotos DOS afrescos. NO entanto, AO entrar NA mansão, UMA figura fantasmagórica DE mamiya aparece E OS ameaça. Depois disso, ELES SE encontram presos NA mansão. OS heróis agora devem encontrar UMA saída, SEM esquecer OS frescos PARA OS quais vieram E O destino DE UM grupo DE pesquisa anterior QUE desapareceu EM circunstâncias misteriosas. "sweet home" é talvez O primeiro exemplo conhecido DE gênero survival horror, criado PELA mesma empresa QUE MAIS tarde FEZ O famoso resident evil. NO entanto, "sweet home" também é UM RPG estilo console: personagens lutam contra monstros aleatórios EM batalhas POR turnos, equipam várias armas E sobem DE nível. Você PODE (e deve) formar equipes diferentes DOS cinco personagens disponíveis, tanto PARA batalhas quanto PARA resolver quebra-cabeças. CADA personagem TEM SUA própria habilidade baseada EM itens: TARO PODE tirar fotos, EMI PODE destravar quase qualquer porta, kazuo TEM UM isqueiro, akiko USA UM aspirador DE pó PARA remover poeira E outros obstáculos, E asuka TEM KITS médicos. O JOGO nunca FOI lançado FORA DO japão.
 players: 1
 x-id: 1993
-assets.boxFront: ./media/image/Sweet Home (Br).Nes-5F3CCA6DBFEB.png
+assets.boxFront: ./media/extras/Sweet Home (BR).nes-extra1.png
 assets.boxBack: ./media/image/Sweet Home (Br).Nes-C208DC8897E2.png
 assets.cartridge: ./media/image/Sweet Home (Br).Nes-B353089059B8.png
 assets.marquee: ./media/image/Sweet Home (Br).Nes-8C63537286FB.png
@@ -583,7 +583,7 @@ description:
 release: 1988-09-26
 players: 1
 x-id: 1254
-assets.boxFront: ./media/image/Zelda II - The Adventure Of Link (Br).Nes-8C76A0126039.png
+assets.boxFront: ./media/extras/Zelda II - The Adventure of Link (BR).nes-extra1.png
 assets.boxBack: ./media/image/Zelda II - The Adventure Of Link (Br).Nes-A07C825F1094.png
 assets.cartridge: ./media/image/Zelda II - The Adventure Of Link (Br).Nes-6883EAEC14E0.png
 assets.marquee: ./media/image/Zelda II - The Adventure Of Link (Br).Nes-B0406A62FD63.png

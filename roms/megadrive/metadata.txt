@@ -35,7 +35,7 @@ description:
 release: 1995-06-01
 players: 1
 x-id: 36
-assets.boxFront: ./media/image/Alien Soldier.Md-D0233B823164.png
+assets.boxFront: ./media/extras/Alien Soldier [36].md-extra1.png
 assets.boxBack: ./media/image/Alien Soldier.Md-4D16570E0F12.png
 assets.cartridge: ./media/image/Alien Soldier.Md-6A1405CA1F44.png
 assets.marquee: 
@@ -60,7 +60,7 @@ description:
 release: 1992-04-01
 players: 1
 x-id: 53
-assets.boxFront: ./media/image/Alisia Dragoon.Smd-40F9C2A9D5AE.png
+assets.boxFront: ./media/extras/Alisia Dragoon [53].smd-extra1.png
 assets.boxBack: ./media/image/Alisia Dragoon.Smd-868EE45C2EFB.png
 assets.cartridge: ./media/image/Alisia Dragoon.Smd-E9D94798FCA7.png
 assets.marquee: 
@@ -85,7 +85,7 @@ description:
 release: 1994-03-20
 players: 1
 x-id: 40
-assets.boxFront: ./media/image/Castlevania - The New Generation.Bin-0DEDEBC62D7A.png
+assets.boxFront: ./media/extras/Castlevania - The New Generation [40].bin-extra1.png
 assets.boxBack: ./media/image/Castlevania - The New Generation.Bin-739D1B0051E6.png
 assets.cartridge: ./media/image/Castlevania - The New Generation.Bin-C797E21DDA00.png
 assets.marquee: ./media/image/Castlevania - The New Generation.Bin-10CF735FB0F5.png
@@ -110,7 +110,7 @@ description:
 release: 1995-10-27
 players: 1
 x-id: 35
-assets.boxFront: ./media/image/Comix Zone.Md-37237E678A7E.png
+assets.boxFront: ./media/extras/Comix Zone [35].md-extra1.png
 assets.boxBack: ./media/image/Comix Zone.Md-3E85A4614BFB.png
 assets.cartridge: ./media/image/Comix Zone.Md-1B14C9BD2A11.png
 assets.marquee: 
@@ -135,7 +135,7 @@ description:
 release: 1991-11-01
 players: 1
 x-id: 1046
-assets.boxFront: ./media/image/Decapattack.Smd-2E972AC262EB.png
+assets.boxFront: ./media/extras/Decapattack [1046].smd-extra1.png
 assets.boxBack: ./media/image/Decapattack.Smd-982AFFE29D0C.png
 assets.cartridge: ./media/image/Decapattack.Smd-CA48DB33F337.png
 assets.marquee: 
@@ -160,7 +160,7 @@ description:
 release: 1993-01-01
 players: 1
 x-id: 426
-assets.boxFront: ./media/image/Elemental Master.Bin-37514AD89870.png
+assets.boxFront: ./media/extras/Elemental Master [426].bin-extra1.png
 assets.boxBack: ./media/image/Elemental Master.Bin-F283E75C16B9.png
 assets.cartridge: ./media/image/Elemental Master.Bin-57F73E08DB5C.png
 assets.marquee: 
@@ -185,7 +185,7 @@ description:
 release: 1992-06-01
 players: 1
 x-id: 188
-assets.boxFront: ./media/image/Empire Of Steel.Smd-2CE718B86A33.png
+assets.boxFront: ./media/extras/Empire Of Steel [188].smd-extra1.png
 assets.boxBack: ./media/image/Empire Of Steel.Smd-B5C2A9E0039B.png
 assets.cartridge: ./media/image/Empire Of Steel.Smd-5CAA168568E5.png
 assets.marquee: ./media/image/Empire Of Steel.Smd-471DA8734DFE.png
@@ -210,7 +210,7 @@ description:
 release: 1990-12-01
 players: 1
 x-id: 85
-assets.boxFront: ./media/image/Ghostbusters.Smd-A246B941D13A.png
+assets.boxFront: ./media/extras/Ghostbusters [85].smd-extra1.png
 assets.boxBack: ./media/image/Ghostbusters.Smd-DD86C6349270.png
 assets.cartridge: ./media/image/Ghostbusters.Smd-2E3F07554718.png
 assets.marquee: ./media/image/Ghostbusters.Smd-2E7B939113B7.png
@@ -235,7 +235,7 @@ description:
 release: 1992-01-01
 players: 1-2
 x-id: 88
-assets.boxFront: ./media/image/Golden Axe Ii.Md-7A61435CFC18.png
+assets.boxFront: ./media/extras/Golden Axe II [88].md-extra1.png
 assets.boxBack: ./media/image/Golden Axe Ii.Md-9ADB68E799C0.png
 assets.cartridge: ./media/image/Golden Axe Ii.Md-A50AD3BB0050.png
 assets.marquee: ./media/image/Golden Axe Ii.Md-E165CF9C42BF.png
@@ -260,7 +260,7 @@ description:
 release: 1993-01-01
 players: 1-2
 x-id: 61
-assets.boxFront: ./media/image/Golden Axe Iii.Bin-ECB5AC7EAAEE.png
+assets.boxFront: ./media/extras/Golden Axe III [61].bin-extra1.png
 assets.boxBack: ./media/image/Golden Axe Iii.Bin-C33ADC755527.png
 assets.cartridge: ./media/image/Golden Axe Iii.Bin-8122EEBC8E99.png
 assets.marquee: ./media/image/Golden Axe Iii.Bin-8A0DBF46376E.png
@@ -285,7 +285,7 @@ description:
 release: 1990-11-01
 players: 1-2
 x-id: 28
-assets.boxFront: ./media/image/Golden Axe.Gen-4F2E9EA55C99.png
+assets.boxFront: ./media/extras/Golden Axe [28].gen-extra1.png
 assets.boxBack: ./media/image/Golden Axe.Gen-947FA82C10FD.png
 assets.cartridge: ./media/image/Golden Axe.Gen-8D10A66EFFCA.png
 assets.marquee: ./media/image/Golden Axe.Gen-AB6551236923.png
@@ -310,7 +310,7 @@ description:
 release: 1993-09-10
 players: 1-2
 x-id: 89
-assets.boxFront: ./media/image/Gunstar Heroes-5B84F881CE1F.png
+assets.boxFront: ./media/extras/Gunstar Heroes [89]-extra1.png
 assets.boxBack: ./media/image/Gunstar Heroes-99BBA4B9564A.png
 assets.cartridge: ./media/image/Gunstar Heroes-0220D6FB1247.png
 assets.marquee: 
@@ -335,7 +335,7 @@ description:
 release: 1993-09-01
 players: 1-2
 x-id: 364
-assets.boxFront: ./media/image/Haunting Starring Polterguy.Md-3CBDBC7AE4FC.png
+assets.boxFront: ./media/extras/Haunting Starring Polterguy [364].md-extra1.png
 assets.boxBack: ./media/image/Haunting Starring Polterguy.Md-6E6E578DD553.png
 assets.cartridge: ./media/image/Haunting Starring Polterguy.Md-3F9E4947E877.png
 assets.marquee: 
@@ -360,7 +360,7 @@ description:
 release: 1991-12-01
 players: 1
 x-id: 366
-assets.boxFront: ./media/image/Jewel Master.Smd-5C14ED665644.png
+assets.boxFront: ./media/extras/Jewel Master [366].smd-extra1.png
 assets.boxBack: ./media/image/Jewel Master.Smd-EDFC18688B21.png
 assets.cartridge: ./media/image/Jewel Master.Smd-B8E25C1D6D60.png
 assets.marquee: ./media/image/Jewel Master.Smd-783AA45D0A5B.png
@@ -385,7 +385,7 @@ description:
 release: 1992-05-01
 players: 1-2
 x-id: 38
-assets.boxFront: ./media/image/Kid Chameleon.Md-BC69A99DCA7F.png
+assets.boxFront: ./media/extras/Kid Chameleon [38].md-extra1.png
 assets.boxBack: ./media/image/Kid Chameleon.Md-2A51CCBA5580.png
 assets.cartridge: ./media/image/Kid Chameleon.Md-A6AB4C2EFE5B.png
 assets.marquee: ./media/image/Kid Chameleon.Md-04853AAAF3E8.png
@@ -410,7 +410,7 @@ description:
 release: 1993-09-13
 players: 1-2
 x-id: 12
-assets.boxFront: ./media/image/Mortal Kombat.Gen-866565FDDDC7.png
+assets.boxFront: ./media/extras/Mortal Kombat [12].gen-extra1.png
 assets.boxBack: ./media/image/Mortal Kombat.Gen-EE66DB271758.png
 assets.cartridge: 
 assets.marquee: ./media/image/Mortal Kombat.Gen-D1E36B5AD501.png
@@ -435,7 +435,7 @@ description:
 release: 1990-01-01
 players: 1
 x-id: 186
-assets.boxFront: ./media/image/Musha - Metallic Uniframe Super Hybrid Armor.Gen-EBF5B6F7027A.png
+assets.boxFront: ./media/extras/Musha - Metallic Uniframe Super Hybrid Armor [186].gen-extra1.png
 assets.boxBack: ./media/image/Musha - Metallic Uniframe Super Hybrid Armor.Gen-9C3DE3DF471A.png
 assets.cartridge: ./media/image/Musha - Metallic Uniframe Super Hybrid Armor.Gen-BFF828129BF1.png
 assets.marquee: ./media/image/Musha - Metallic Uniframe Super Hybrid Armor.Gen-3D7F7429E46D.png
@@ -460,7 +460,7 @@ description:
 release: 1994-11-01
 players: 1-2
 x-id: 69
-assets.boxFront: ./media/image/Probotector.Bin-43F2CC7B81E9.png
+assets.boxFront: ./media/extras/Probotector [69].bin-extra1.png
 assets.boxBack: ./media/image/Probotector.Bin-3A0404B31C17.png
 assets.cartridge: ./media/image/Probotector.Bin-0E554A92C271.png
 assets.marquee: ./media/image/Probotector.Bin-0A2CA15B3DE1.png
@@ -484,7 +484,7 @@ description:
 	Pulseman é UM herói elétrico QUE FOI criado PARA combater O crime cibernético. LUTE contra A gangue "galaxy" AO longo DE 7 estágios COM cerca DE 50 níveis. Pulseman é melhor descrito COMO UMA fusão entre A jogabilidade DE sonic THE hedgehog E MEGA MAN NA forma DE jogar.
 players: 1
 x-id: 210
-assets.boxFront: ./media/image/Pulseman.Gen-7E4EE8D1F4D5.png
+assets.boxFront: ./media/extras/Pulseman [210].gen-extra1.png
 assets.boxBack: ./media/image/Pulseman.Gen-86BCC56DB313.png
 assets.cartridge: ./media/image/Pulseman.Gen-747BD04A29FD.png
 assets.marquee: ./media/image/Pulseman.Gen-978178527114.png
@@ -509,7 +509,7 @@ description:
 release: 1995-02-17
 players: 1
 x-id: 42
-assets.boxFront: ./media/image/Ristar.Gen-0AE066E3CA6C.png
+assets.boxFront: ./media/extras/Ristar [42].gen-extra1.png
 assets.boxBack: ./media/image/Ristar.Gen-FC2833E96C54.png
 assets.cartridge: ./media/image/Ristar.Gen-53617F11C178.png
 assets.marquee: 
@@ -534,7 +534,7 @@ description:
 release: 1993-01-01
 players: 1-2
 x-id: 102
-assets.boxFront: ./media/image/Road Rash Ii.Md-D574979A54D3.png
+assets.boxFront: ./media/extras/Road Rash II [102].md-extra1.png
 assets.boxBack: ./media/image/Road Rash Ii.Md-FB852873F351.png
 assets.cartridge: ./media/image/Road Rash Ii.Md-D1F0CE072E10.png
 assets.marquee: 
@@ -559,7 +559,7 @@ description:
 release: 1991-09-01
 players: 1-2
 x-id: 119
-assets.boxFront: ./media/image/Road Rash.Gen-0DE281367A18.png
+assets.boxFront: ./media/extras/Road Rash [119].gen-extra1.png
 assets.boxBack: ./media/image/Road Rash.Gen-8B8B70BC5C15.png
 assets.cartridge: ./media/image/Road Rash.Gen-25C142131D78.png
 assets.marquee: 
@@ -584,7 +584,7 @@ description:
 release: 1993-09-24
 players: 1
 x-id: 72
-assets.boxFront: ./media/image/Rocket Knight Adventures.Md-7C7DE8EDAE57.png
+assets.boxFront: ./media/extras/Rocket Knight Adventures [72].md-extra1.png
 assets.boxBack: ./media/image/Rocket Knight Adventures.Md-9F8E8B706C53.png
 assets.cartridge: ./media/image/Rocket Knight Adventures.Md-B66B20237AE8.png
 assets.marquee: 
@@ -609,7 +609,7 @@ description:
 release: 1993-07-24
 players: 1
 x-id: 11
-assets.boxFront: ./media/image/Shinobi III - Return Of The Ninja Master-B4B18B49F343.png
+assets.boxFront: ./media/extras/Shinobi III - Return Of The Ninja Master [11]-extra1.png
 assets.boxBack: ./media/image/Shinobi III - Return Of The Ninja Master-CDBBE71A4642.png
 assets.cartridge: ./media/image/Shinobi III - Return Of The Ninja Master-14E9CF18029C.png
 assets.marquee: ./media/image/Shinobi III - Return Of The Ninja Master-2039BA2CD410.png
@@ -634,7 +634,7 @@ description:
 release: 1994-01-01
 players: 1
 x-id: 1181
-assets.boxFront: ./media/image/Socket.Smd-341E5AA6AF9A.png
+assets.boxFront: ./media/extras/Socket [1181].smd-extra1.png
 assets.boxBack: ./media/image/Socket.Smd-E641C530D722.png
 assets.cartridge: ./media/image/Socket.Smd-28717A0C0185.png
 assets.marquee: 
@@ -659,7 +659,7 @@ description:
 release: 1994-10-18
 players: 1
 x-id: 1184
-assets.boxFront: ./media/image/Sonic & Knuckles + Sonic The Hedgehog 2.Smd-D1A4E5DBA986.png
+assets.boxFront: ./media/extras/Sonic & Knuckles + Sonic The Hedgehog 2 [1184].smd-extra1.png
 assets.boxBack: 
 assets.cartridge: ./media/image/Sonic & Knuckles + Sonic The Hedgehog 2.Smd-76F13EA332F2.png
 assets.marquee: ./media/image/Sonic & Knuckles + Sonic The Hedgehog 2.Smd-75310D99E53E.png
@@ -709,7 +709,7 @@ description:
 release: 1994-10-18
 players: 1
 x-id: 14
-assets.boxFront: ./media/image/Sonic & Knuckles.Smd-42845F8EA528.png
+assets.boxFront: ./media/extras/Sonic & Knuckles [14] {EE1177D2}.smd-extra1.png
 assets.boxBack: ./media/image/Sonic & Knuckles.Smd-CB4AF2CA6414.png
 assets.cartridge: ./media/image/Sonic & Knuckles.Smd-D5FA75371C5C.png
 assets.marquee: ./media/image/Sonic & Knuckles.Smd-6DA24A020AC7.png
@@ -734,7 +734,7 @@ description:
 release: 1994-10-18
 players: 1
 x-id: 1183
-assets.boxFront: ./media/image/Sonic & Knuckles.Smd-D1F5F030A88D.png
+assets.boxFront: ./media/extras/Sonic & Knuckles [14].smd-extra1.png
 assets.boxBack: 
 assets.cartridge: ./media/image/Sonic & Knuckles.Smd-D5FA75371C5C.png
 assets.marquee: ./media/image/Sonic & Knuckles.Smd-673E4CE36980.png
@@ -759,7 +759,7 @@ description:
 release: 1994-02-24
 players: 1-2
 x-id: 1187
-assets.boxFront: ./media/image/Sonic 3.Smd-479D9643ECB9.png
+assets.boxFront: ./media/extras/Sonic 3 [1187].smd-extra1.png
 assets.boxBack: ./media/image/Sonic 3.Smd-7BECDD931F41.png
 assets.cartridge: ./media/image/Sonic 3.Smd-92F0D02C92BF.png
 assets.marquee: ./media/image/Sonic 3.Smd-D53F95545E31.png
@@ -784,7 +784,7 @@ description:
 release: 1996-11-05
 players: 1
 x-id: 18434
-assets.boxFront: ./media/image/Sonic 3D Flickies' Island.Smd-A83C74B22F0F.png
+assets.boxFront: ./media/extras/Sonic 3D Flickies' Island [18434].smd-extra1.png
 assets.boxBack: ./media/image/Sonic 3D Flickies' Island.Smd-C90B1E2A4686.png
 assets.cartridge: ./media/image/Sonic 3D Flickies' Island.Smd-0A29DFE6CC52.png
 assets.marquee: 
@@ -809,7 +809,7 @@ description:
 release: 1992-11-24
 players: 1-2
 x-id: 3
-assets.boxFront: ./media/image/Sonic The Hedgehog 2.Smd-A4F48DB4E627.png
+assets.boxFront: ./media/extras/Sonic The Hedgehog 2 [3].smd-extra1.png
 assets.boxBack: ./media/image/Sonic The Hedgehog 2.Smd-1D56E24AB45C.png
 assets.cartridge: ./media/image/Sonic The Hedgehog 2.Smd-A4C8C0E14C5A.png
 assets.marquee: ./media/image/Sonic The Hedgehog 2.Smd-1F512669FB78.png
@@ -834,7 +834,7 @@ description:
 release: 1991-06-23
 players: 1
 x-id: 5
-assets.boxFront: ./media/image/Sonic The Hedgehog.Bin-08A31DDDD2FA.png
+assets.boxFront: ./media/extras/Sonic The Hedgehog [5].bin-extra1.png
 assets.boxBack: ./media/image/Sonic The Hedgehog.Bin-750E72D30E95.png
 assets.cartridge: ./media/image/Sonic The Hedgehog.Bin-390983D35650.png
 assets.marquee: ./media/image/Sonic The Hedgehog.Bin-8548C8B68C62.png
@@ -859,7 +859,7 @@ description:
 release: 1994-06-01
 players: 1-2
 x-id: 143230
-assets.boxFront: ./media/image/Streets Of Rage 3.Gen-455D1CE49D72.png
+assets.boxFront: ./media/extras/Streets Of Rage 3 [143230].gen-extra1.png
 assets.boxBack: ./media/image/Streets Of Rage 3.Gen-8E46797F77CB.png
 assets.cartridge: ./media/image/Streets Of Rage 3.Gen-59ABDB28ECCF.png
 assets.marquee: ./media/image/Streets Of Rage 3.Gen-F957224187F8.png
@@ -884,7 +884,7 @@ description:
 release: 1993-01-04
 players: 1-2
 x-id: 20
-assets.boxFront: ./media/image/Streets Of Rage Ii.Bin-D8369D1A281B.png
+assets.boxFront: ./media/extras/Streets Of Rage II [20].bin-extra1.png
 assets.boxBack: ./media/image/Streets Of Rage Ii.Bin-8973E275DD91.png
 assets.cartridge: ./media/image/Streets Of Rage Ii.Bin-6EBAAF12B040.png
 assets.marquee: ./media/image/Streets Of Rage Ii.Bin-DE202E75FAA4.png
@@ -909,7 +909,7 @@ description:
 release: 1991-10-01
 players: 1-2
 x-id: 7
-assets.boxFront: ./media/image/Streets Of Rage.Gen-6352D3425EB7.png
+assets.boxFront: ./media/extras/Streets Of Rage [7].gen-extra1.png
 assets.boxBack: ./media/image/Streets Of Rage.Gen-13C5CA51675D.png
 assets.cartridge: ./media/image/Streets Of Rage.Gen-F55955DB4957.png
 assets.marquee: 
@@ -934,7 +934,7 @@ description:
 release: 1991-05-01
 players: 1
 x-id: 78
-assets.boxFront: ./media/image/Strider.Gen-C931E312C604.png
+assets.boxFront: ./media/extras/Strider [78].gen-extra1.png
 assets.boxBack: ./media/image/Strider.Gen-656AE19F66D8.png
 assets.cartridge: ./media/image/Strider.Gen-EF9337E89F92.png
 assets.marquee: 
@@ -959,7 +959,7 @@ description:
 release: 1994-01-01
 players: 1-2
 x-id: 80
-assets.boxFront: ./media/image/Super Street Fighter Ii.Bin-4D2268FB311D.png
+assets.boxFront: ./media/extras/Super Street Fighter II [80].bin-extra1.png
 assets.boxBack: ./media/image/Super Street Fighter Ii.Bin-C0324A75D4FB.png
 assets.cartridge: ./media/image/Super Street Fighter Ii.Bin-B3F0098F8326.png
 assets.marquee: ./media/image/Super Street Fighter Ii.Bin-99625AE079EA.png
@@ -984,7 +984,7 @@ description:
 release: 1995-01-01
 players: 1-2
 x-id: 52
-assets.boxFront: ./media/image/The Adventures Of Batman & Robin.Bin-99655784F7AB.png
+assets.boxFront: ./media/extras/The Adventures Of Batman & Robin [52].bin-extra1.png
 assets.boxBack: ./media/image/The Adventures Of Batman & Robin.Bin-085D95D0A109.png
 assets.cartridge: ./media/image/The Adventures Of Batman & Robin.Bin-F05B2CE0618A.png
 assets.marquee: 
@@ -1009,7 +1009,7 @@ description:
 release: 1990-10-01
 players: 1
 x-id: 39
-assets.boxFront: ./media/image/The.Gen-8E610572A6FA.png
+assets.boxFront: ./media/extras/The [39].gen-extra1.png
 assets.boxBack: ./media/image/The.Gen-B91A4FABF05C.png
 assets.cartridge: ./media/image/The.Gen-57D1A6D754F2.png
 assets.marquee: 
@@ -1034,7 +1034,7 @@ description:
 release: 1990-09-01
 players: 1
 x-id: 275
-assets.boxFront: ./media/image/Thunder Force Ii.Bin-69F09749C20F.png
+assets.boxFront: ./media/extras/Thunder Force II [275].bin-extra1.png
 assets.boxBack: ./media/image/Thunder Force Ii.Bin-ACF6ED7FE3AF.png
 assets.cartridge: ./media/image/Thunder Force Ii.Bin-9F853FDA55C0.png
 assets.marquee: 
@@ -1059,7 +1059,7 @@ description:
 release: 1990-01-01
 players: 1
 x-id: 141
-assets.boxFront: ./media/image/Thunder Force Iii.Gen-7A845A0B44EF.png
+assets.boxFront: ./media/extras/Thunder Force III [141].gen-extra1.png
 assets.boxBack: ./media/image/Thunder Force Iii.Gen-E5056EF04423.png
 assets.cartridge: ./media/image/Thunder Force Iii.Gen-FC5D89FAE3A4.png
 assets.marquee: ./media/image/Thunder Force Iii.Gen-0511CA95884C.png
@@ -1084,7 +1084,7 @@ description:
 release: 1992-01-01
 players: 1
 x-id: 55
-assets.boxFront: ./media/image/Thunder Force Iv.Md-7967D8E2E2EC.png
+assets.boxFront: ./media/extras/Thunder Force IV [55].md-extra1.png
 assets.boxBack: ./media/image/Thunder Force Iv.Md-E1A03720796F.png
 assets.cartridge: ./media/image/Thunder Force Iv.Md-C2514711C6AE.png
 assets.marquee: 
@@ -1109,7 +1109,7 @@ description:
 release: 1993-01-01
 players: 1
 x-id: 79
-assets.boxFront: ./media/image/Tiny Toon Adventures - Buster's Hidden Treasure.Md-6E3BB227D2D7.png
+assets.boxFront: ./media/extras/Tiny Toon Adventures - Buster's Hidden Treasure [79].md-extra1.png
 assets.boxBack: ./media/image/Tiny Toon Adventures - Buster's Hidden Treasure.Md-8F9C37120A9C.png
 assets.cartridge: ./media/image/Tiny Toon Adventures - Buster's Hidden Treasure.Md-E4385C07384D.png
 assets.marquee: ./media/image/Tiny Toon Adventures - Buster's Hidden Treasure.Md-81EDF78AC287.png
@@ -1134,7 +1134,7 @@ description:
 release: 1993-01-01
 players: 1-2
 x-id: 577
-assets.boxFront: ./media/image/Tom Mason's Dinosaurs For Hire.Md-752424B3E935.png
+assets.boxFront: ./media/extras/Tom Mason's Dinosaurs For Hire [577].md-extra1.png
 assets.boxBack: ./media/image/Tom Mason's Dinosaurs For Hire.Md-096902AFB8AB.png
 assets.cartridge: ./media/image/Tom Mason's Dinosaurs For Hire.Md-C1592B9C03ED.png
 assets.marquee: 
@@ -1159,7 +1159,7 @@ description:
 release: 1996-11-15
 players: 1
 x-id: 325
-assets.boxFront: ./media/image/Vectorman 2.Bin-0345E81D37D9.png
+assets.boxFront: ./media/extras/Vectorman 2 [325].bin-extra1.png
 assets.boxBack: ./media/image/Vectorman 2.Bin-67BF6C8504B7.png
 assets.cartridge: ./media/image/Vectorman 2.Bin-5934EDC5FE72.png
 assets.marquee: ./media/image/Vectorman 2.Bin-56A5EE73BB38.png
@@ -1184,7 +1184,7 @@ description:
 release: 1992-12-14
 players: 1-2
 x-id: 46
-assets.boxFront: ./media/image/World Of Illusion Starring Mickey Mouse And Donald.Md-B59927D037D1.png
+assets.boxFront: ./media/extras/World Of Illusion Starring Mickey Mouse And Donald [46].md-extra1.png
 assets.boxBack: ./media/image/World Of Illusion Starring Mickey Mouse And Donald.Md-6D3E2DC8B105.png
 assets.cartridge: ./media/image/World Of Illusion Starring Mickey Mouse And Donald.Md-85D30B25AA18.png
 assets.marquee: 

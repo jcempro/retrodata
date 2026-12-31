@@ -17,10 +17,10 @@
     <genre>TIRO / RUN AND GUN, TIRO</genre>
     <genreid>256</genreid>
     <players>1-2</players>
-    <image>./media/image/Blazing Chrome (Br)-8997FEA64322.png</image>
+    <image>./media/extras/Blazing Chrome (BR)-extra1.png</image>
     <video>./media/videos/Blazing Chrome (Br)-F3C32B7CBE3F.mp4</video>
     <screenshot>./media/screenshots/Blazing Chrome (Br)-54105154B3E7.jpg</screenshot>
-    <mix>./media/image/Blazing Chrome (Br)-8997FEA64322.png</mix>
+    <mix>./media/extras/Blazing Chrome (BR)-extra1.png</mix>
     <fanart>./media/fanart/Blazing Chrome (Br)-C15BE4B5AC2C.jpg</fanart>
     <extra1>./media/extras/Blazing Chrome (BR)-extra1.png</extra1>
   </game>
@@ -34,10 +34,10 @@
     <genre>TIRO / RUN AND GUN, TIRO</genre>
     <genreid>256</genreid>
     <players>1-4</players>
-    <image>./media/image/Broforce (Br)-4AB6EC4FFAA1.png</image>
+    <image>./media/extras/Broforce (BR)-extra1.png</image>
     <video>./media/videos/Broforce (Br)-E62E0FDFE42C.mp4</video>
     <screenshot>./media/screenshots/Broforce (Br)-F96A7CCDE456.jpg</screenshot>
-    <mix>./media/image/Broforce (Br)-4AB6EC4FFAA1.png</mix>
+    <mix>./media/extras/Broforce (BR)-extra1.png</mix>
     <fanart>./media/fanart/Broforce (Br)-E8B00126B81D.jpg</fanart>
     <titleshot>./media/image/Broforce (Br)-C3A896D17AAC.jpg</titleshot>
     <extra1>./media/extras/Broforce (BR)-extra1.png</extra1>
@@ -53,10 +53,10 @@
     <genreid>263</genreid>
     <players>1-4</players>
     <lang>pt</lang>
-    <image>./media/image/Castle Crashers (Pt)-30B0846FE962.png</image>
+    <image>./media/extras/Castle Crashers (PT)-extra1.png</image>
     <video>./media/videos/Castle Crashers (Pt)-305F68A51E30.mp4</video>
     <screenshot>./media/screenshots/Castle Crashers (Pt)-DE1464F49C49.jpg</screenshot>
-    <mix>./media/image/Castle Crashers (Pt)-30B0846FE962.png</mix>
+    <mix>./media/extras/Castle Crashers (PT)-extra1.png</mix>
     <fanart>./media/fanart/Castle Crashers (Pt)-55066E5FBA4F.jpg</fanart>
     <titleshot>./media/image/Castle Crashers (Pt)-EED72DA107C6.jpg</titleshot>
     <extra1>./media/extras/Castle Crashers (PT)-extra1.png</extra1>
@@ -73,10 +73,10 @@
     <genre>AÇÃO, PLATAFORMA / CORRE E PULA COM ROLAGEM, PLATAFORMA</genre>
     <genreid>257</genreid>
     <players>1</players>
-    <image>./media/image/Castle Of Illusion (Br)-9B9AB5907134.png</image>
+    <image>./media/extras/Castle Of Illusion (BR)-extra1.png</image>
     <video>./media/videos/Castle Of Illusion (Br)-A7C1A6CCF371.mp4</video>
     <screenshot>./media/screenshots/Castle Of Illusion (Br)-B1AC8D229001.jpg</screenshot>
-    <mix>./media/image/Castle Of Illusion (Br)-9B9AB5907134.png</mix>
+    <mix>./media/extras/Castle Of Illusion (BR)-extra1.png</mix>
     <fanart>./media/fanart/Castle Of Illusion (Br)-6A267A601FBE.jpg</fanart>
     <titleshot>./media/image/Castle Of Illusion (Br)-B76988D75C01.jpg</titleshot>
     <extra1>./media/extras/Castle Of Illusion (BR)-extra1.png</extra1>
@@ -93,10 +93,10 @@
     <genreid>263</genreid>
     <players>1-4</players>
     <adult>true</adult>
-    <image>./media/image/Charlie Murder (Br)-398970819761.png</image>
+    <image>./media/extras/Charlie Murder (BR)-extra1.png</image>
     <video>./media/videos/Charlie Murder (Br)-86642490CDDD.mp4</video>
     <screenshot>./media/screenshots/Charlie Murder (Br)-2EED63BAB7FF.jpg</screenshot>
-    <mix>./media/image/Charlie Murder (Br)-398970819761.png</mix>
+    <mix>./media/extras/Charlie Murder (BR)-extra1.png</mix>
     <fanart>./media/fanart/Charlie Murder (Br)-21CA93FD1865.jpg</fanart>
     <extra1>./media/extras/Charlie Murder (BR)-extra1.png</extra1>
   </game>
@@ -110,10 +110,10 @@
     <genre>PLATAFORMA / CORRE E PULA, PLATAFORMA</genre>
     <genreid>257</genreid>
     <players>1</players>
-    <image>./media/image/Crash Bandicoot N Sane Trilogy (Br)-AD34B461B0D3.png</image>
+    <image>./media/extras/Crash Bandicoot N Sane Trilogy (BR)-extra1.png</image>
     <video>./media/videos/Crash Bandicoot N Sane Trilogy (Br)-B92DF7199869.mp4</video>
     <screenshot>./media/screenshots/Crash Bandicoot N Sane Trilogy (Br)-7284033625AB.png</screenshot>
-    <mix>./media/image/Crash Bandicoot N Sane Trilogy (Br)-AD34B461B0D3.png</mix>
+    <mix>./media/extras/Crash Bandicoot N Sane Trilogy (BR)-extra1.png</mix>
     <fanart>./media/fanart/Crash Bandicoot N Sane Trilogy (Br)-478F4D462332.jpg</fanart>
     <titleshot>./media/image/Crash Bandicoot N Sane Trilogy (Br)-CF95B6C33EDA.jpg</titleshot>
     <extra1>./media/extras/Crash Bandicoot N Sane Trilogy (BR)-extra1.png</extra1>
@@ -130,10 +130,10 @@
     <genre>AÇÃO, TIRO / RUN AND GUN, TIRO</genre>
     <genreid>256</genreid>
     <players>1-2</players>
-    <image>./media/image/Cuphead The Delicious Last Course (Br)-C05D1EFAB3E3.png</image>
+    <image>./media/extras/Cuphead The Delicious Last Course (BR)-extra1.png</image>
     <video>./media/videos/Cuphead The Delicious Last Course (Br)-26C06EB70FC5.mp4</video>
     <screenshot>./media/screenshots/Cuphead The Delicious Last Course (Br)-8953919210E6.jpg</screenshot>
-    <mix>./media/image/Cuphead The Delicious Last Course (Br)-C05D1EFAB3E3.png</mix>
+    <mix>./media/extras/Cuphead The Delicious Last Course (BR)-extra1.png</mix>
     <fanart>./media/fanart/Cuphead The Delicious Last Course (Br)-C501B43400A3.jpg</fanart>
     <titleshot>./media/image/Cuphead The Delicious Last Course (Br)-5E70B1656414.jpg</titleshot>
     <extra1>./media/extras/Cuphead The Delicious Last Course (BR)-extra1.png</extra1>
@@ -148,10 +148,10 @@
     <genre>BRIGA DE RUA</genre>
     <genreid>263</genreid>
     <players>1-3</players>
-    <image>./media/image/Fight N Rage (Br)-53B52F584E2D.png</image>
+    <image>./media/extras/Fight N Rage (BR)-extra1.png</image>
     <video>./media/videos/Fight N Rage (Br)-DDF7CE28FA81.mp4</video>
     <screenshot>./media/screenshots/Fight N Rage (Br)-B11CC107723F.jpg</screenshot>
-    <mix>./media/image/Fight N Rage (Br)-53B52F584E2D.png</mix>
+    <mix>./media/extras/Fight N Rage (BR)-extra1.png</mix>
     <fanart>./media/fanart/Fight N Rage (Br)-38A5566473EB.jpg</fanart>
     <titleshot>./media/image/Fight N Rage (Br)-CE47A81F4EF8.jpg</titleshot>
     <extra1>./media/extras/Fight N Rage (BR)-extra1.png</extra1>
@@ -166,10 +166,10 @@
     <genre>PLATAFORMA / COMBATE COM ROLAGEM, PLATAFORMA</genre>
     <genreid>257</genreid>
     <players>1-4</players>
-    <image>./media/image/Guacamelee Super Turbo Championship Edition (Br)-BFF41501722B.png</image>
+    <image>./media/extras/Guacamelee Super Turbo Championship Edition (BR)-extra1.png</image>
     <video>./media/videos/Guacamelee Super Turbo Championship Edition (Br)-C893A9676DE5.mp4</video>
     <screenshot>./media/screenshots/Guacamelee Super Turbo Championship Edition (Br)-C7DE0CDC04F8.jpg</screenshot>
-    <mix>./media/image/Guacamelee Super Turbo Championship Edition (Br)-BFF41501722B.png</mix>
+    <mix>./media/extras/Guacamelee Super Turbo Championship Edition (BR)-extra1.png</mix>
     <fanart>./media/fanart/Guacamelee Super Turbo Championship Edition (Br)-39669B683F86.jpg</fanart>
     <extra1>./media/extras/Guacamelee Super Turbo Championship Edition (BR)-extra1.png</extra1>
   </game>
@@ -183,10 +183,10 @@
     <genre>BRIGA DE RUA</genre>
     <genreid>263</genreid>
     <players>1-4</players>
-    <image>./media/image/Mayhembrawler (Br)-C96C0C696B11.png</image>
+    <image>./media/extras/Mayhembrawler (BR)-extra1.png</image>
     <video>./media/videos/Mayhembrawler (Br)-E911AE45D5AC.mp4</video>
     <screenshot>./media/screenshots/Mayhembrawler (Br)-29EF2DE01EBA.jpg</screenshot>
-    <mix>./media/image/Mayhembrawler (Br)-C96C0C696B11.png</mix>
+    <mix>./media/extras/Mayhembrawler (BR)-extra1.png</mix>
     <fanart>./media/fanart/Mayhembrawler (Br)-D12DC63CB17C.jpg</fanart>
     <titleshot>./media/image/Mayhembrawler (Br)-043A2D338A91.jpg</titleshot>
     <extra1>./media/extras/Mayhembrawler (BR)-extra1.png</extra1>
@@ -203,10 +203,10 @@
     <genreid>262</genreid>
     <players>1-2</players>
     <adult>true</adult>
-    <image>./media/image/Mortal Kombat Complete Edition (Br)-48379EEC521B.png</image>
+    <image>./media/extras/Mortal Kombat Complete Edition (BR)-extra1.png</image>
     <video>./media/videos/Mortal Kombat Complete Edition (Br)-84922F2571DD.mp4</video>
     <screenshot>./media/screenshots/Mortal Kombat Complete Edition (Br)-5A634A826847.jpg</screenshot>
-    <mix>./media/image/Mortal Kombat Complete Edition (Br)-48379EEC521B.png</mix>
+    <mix>./media/extras/Mortal Kombat Complete Edition (BR)-extra1.png</mix>
     <fanart>./media/fanart/Mortal Kombat Complete Edition (Br)-1A6CDBC4D3A4.jpg</fanart>
     <titleshot>./media/image/Mortal Kombat Complete Edition (Br)-A8A9EF5CFE09.jpg</titleshot>
     <extra1>./media/extras/Mortal Kombat Complete Edition (BR)-extra1.png</extra1>
@@ -222,10 +222,10 @@
     <genreid>263</genreid>
     <players>1-4</players>
     <adult>true</adult>
-    <image>./media/image/Mother Russia Bleeds (Br)-91AF957A1232.png</image>
+    <image>./media/extras/Mother Russia Bleeds (BR)-extra1.png</image>
     <video>./media/videos/Mother Russia Bleeds (Br)-7E211B237CFC.mp4</video>
     <screenshot>./media/screenshots/Mother Russia Bleeds (Br)-0BA39D4C92E0.jpg</screenshot>
-    <mix>./media/image/Mother Russia Bleeds (Br)-91AF957A1232.png</mix>
+    <mix>./media/extras/Mother Russia Bleeds (BR)-extra1.png</mix>
     <fanart>./media/fanart/Mother Russia Bleeds (Br)-8183A2D63C83.jpg</fanart>
     <titleshot>./media/image/Mother Russia Bleeds (Br)-BBC8521A9D9C.png</titleshot>
     <extra1>./media/extras/Mother Russia Bleeds (BR)-extra1.png</extra1>
@@ -279,10 +279,10 @@
     <genre>PLATAFORMA, AÇÃO</genre>
     <genreid>257</genreid>
     <players>1-4</players>
-    <image>./media/image/Rayman Origins (Br)-9899D88E7B2A.png</image>
+    <image>./media/extras/Rayman Origins (BR)-extra1.png</image>
     <video>./media/videos/Rayman Origins (Br)-DE6F1CC9D27C.mp4</video>
     <screenshot>./media/screenshots/Rayman Origins (Br)-3DCE015C4A07.jpg</screenshot>
-    <mix>./media/image/Rayman Origins (Br)-9899D88E7B2A.png</mix>
+    <mix>./media/extras/Rayman Origins (BR)-extra1.png</mix>
     <fanart>./media/fanart/Rayman Origins (Br)-8543701DE565.jpg</fanart>
     <titleshot>./media/image/Rayman Origins (Br)-481E9791A188.png</titleshot>
     <manual>./media/manuals/Rayman Origins (Br)-FDD1A812ECB8.pdf</manual>
@@ -298,10 +298,10 @@
     <genre>BRIGA DE RUA</genre>
     <genreid>263</genreid>
     <players>1-2</players>
-    <image>./media/image/Shank 2-6295D4143EAF.png</image>
+    <image>./media/extras/Shank 2-extra1.png</image>
     <video>./media/videos/Shank 2-E1D85D9F0EA3.mp4</video>
     <screenshot>./media/screenshots/Shank 2-E6FF41999799.jpg</screenshot>
-    <mix>./media/image/Shank 2-6295D4143EAF.png</mix>
+    <mix>./media/extras/Shank 2-extra1.png</mix>
     <fanart>./media/fanart/Shank 2-78A09495CDE6.jpg</fanart>
     <titleshot>./media/image/Shank 2-988121502599.jpg</titleshot>
     <extra1>./media/extras/Shank 2-extra1.png</extra1>
@@ -315,10 +315,10 @@
     <publisher>AUTUMN GAMES</publisher>
     <genre>LUTA / VERSUS, AÇÃO, LUTA</genre>
     <genreid>262</genreid>
-    <image>./media/image/Skullgirls 2Nd Encore (Br)-814D9BDB5762.png</image>
+    <image>./media/extras/Skullgirls 2Nd Encore (BR)-extra1.png</image>
     <video>./media/videos/Skullgirls 2Nd Encore (Br)-3013E9347766.mp4</video>
     <screenshot>./media/screenshots/Skullgirls 2Nd Encore (Br)-42B794066EF6.jpg</screenshot>
-    <mix>./media/image/Skullgirls 2Nd Encore (Br)-814D9BDB5762.png</mix>
+    <mix>./media/extras/Skullgirls 2Nd Encore (BR)-extra1.png</mix>
     <fanart>./media/fanart/Skullgirls 2Nd Encore (Br)-976C966B08D5.jpg</fanart>
     <extra1>./media/extras/Skullgirls 2Nd Encore (BR)-extra1.png</extra1>
   </game>
@@ -333,10 +333,10 @@
     <genre>LUTA / 2D, LUTA / VERSUS, LUTA</genre>
     <genreid>262</genreid>
     <players>1-4</players>
-    <image>./media/image/Street Fighter X Tekken (Br)-AC4DA007A5CE.png</image>
+    <image>./media/extras/Street Fighter X Tekken (BR)-extra1.png</image>
     <video>./media/videos/Street Fighter X Tekken (Br)-D84AF0EF0BE3.mp4</video>
     <screenshot>./media/screenshots/Street Fighter X Tekken (Br)-0D482A0D3C0C.jpg</screenshot>
-    <mix>./media/image/Street Fighter X Tekken (Br)-AC4DA007A5CE.png</mix>
+    <mix>./media/extras/Street Fighter X Tekken (BR)-extra1.png</mix>
     <fanart>./media/fanart/Street Fighter X Tekken (Br)-96845BD745B4.jpg</fanart>
     <titleshot>./media/image/Street Fighter X Tekken (Br)-C958ED233ED4.jpg</titleshot>
     <extra1>./media/extras/Street Fighter X Tekken (BR)-extra1.png</extra1>
@@ -353,10 +353,10 @@
     <genre>BRIGA DE RUA</genre>
     <genreid>263</genreid>
     <players>1-4</players>
-    <image>./media/image/Streets Of Rage 4 (Br)-A6FD5F8E41F7.png</image>
+    <image>./media/extras/Streets Of Rage 4 (BR)-extra1.png</image>
     <video>./media/videos/Streets Of Rage 4 (Br)-077AC2581DB6.mp4</video>
     <screenshot>./media/screenshots/Streets Of Rage 4 (Br)-D05637B4B427.jpg</screenshot>
-    <mix>./media/image/Streets Of Rage 4 (Br)-A6FD5F8E41F7.png</mix>
+    <mix>./media/extras/Streets Of Rage 4 (BR)-extra1.png</mix>
     <fanart>./media/fanart/Streets Of Rage 4 (Br)-21003996F0C0.jpg</fanart>
     <titleshot>./media/image/Streets Of Rage 4 (Br)-AB193C24B292.jpg</titleshot>
     <extra1>./media/extras/Streets Of Rage 4 (BR)-extra1.png</extra1>
@@ -372,10 +372,10 @@
     <genre>BRIGA DE RUA</genre>
     <genreid>263</genreid>
     <players>1-6</players>
-    <image>./media/image/Teenage Mutant Ninja Turtles - Shredders (Br)-5822D65848BB.png</image>
+    <image>./media/extras/Teenage Mutant Ninja Turtles - Shredders (BR)-extra1.png</image>
     <video>./media/videos/Teenage Mutant Ninja Turtles - Shredders (Br)-04C86F4C0296.mp4</video>
     <screenshot>./media/screenshots/Teenage Mutant Ninja Turtles - Shredders (Br)-ED72C9366361.jpg</screenshot>
-    <mix>./media/image/Teenage Mutant Ninja Turtles - Shredders (Br)-5822D65848BB.png</mix>
+    <mix>./media/extras/Teenage Mutant Ninja Turtles - Shredders (BR)-extra1.png</mix>
     <fanart>./media/fanart/Teenage Mutant Ninja Turtles - Shredders (Br)-64457C115321.jpg</fanart>
     <titleshot>./media/image/Teenage Mutant Ninja Turtles - Shredders (Br)-4C93CD322B1F.jpg</titleshot>
     <extra1>./media/extras/Teenage Mutant Ninja Turtles - Shredders (BR)-extra1.png</extra1>
@@ -394,7 +394,7 @@
     <screenshot>./media/screenshots/Towerfall - Ascension-7F8A1DF030AE.jpg</screenshot>
     <mix>./media/image/Towerfall - Ascension-22BC4AF87A9F.png</mix>
     <fanart>./media/fanart/Towerfall - Ascension-2789B405CBFA.jpg</fanart>
-    <extra1>./media/extras/Towerfall - Ascension-extra1.png</extra1>
+    <extra1>./media/image/Towerfall - Ascension-22BC4AF87A9F.png</extra1>
   </game>
   <game>
     <path>./Tunic (BR)/Tunic (BR).pc</path>
