@@ -251,8 +251,75 @@ if [ "$#" -lt 1 ]; then
   exit 1
 fi
 
-GAME_DIR="$(cd "$1" && pwd)"
+VERIFICAR=0
+if [[ "$1" == --verificar ]]; then
+  [[ "$#" == 2 ]] || exit 2
+  VERIFICAR=1
+  shift
+fi
+GAME_DIR="$(cd -- "$1" && pwd -P)"
 GAME_NAME="$(basename "$GAME_DIR")"
+
+# Não tocar no executável, em configurações locais ou em saves desta pasta.
+if [[ "$GAME_NAME" == "Phantom Breaker Battle Grounds Ultimate (BR)" ]]; then
+  echo "Entrada suspensa para análise de segurança (81459)" >&2
+  exit 3
+fi
+
+# Batocera 44 instala o Wine em /usr/wine e admite um runner por jogo.
+# A seleção não cria o prefixo nem carrega scripts da pasta do jogo.
+resolver_runner() {
+  local versao="" home="" arq pc lib32 lib64
+  local -a entradas=("$GAME_DIR"/*.pc)
+  if [[ -n "${RUNNER:-}" ]]; then
+    command -v "$RUNNER" >/dev/null 2>&1
+    return
+  fi
+  if [[ -d /usr/wine ]]; then
+    if [[ -x /usr/bin/batocera-settings-get ]]; then
+      pc="$(basename "${entradas[0]}")"
+      versao="$(/usr/bin/batocera-settings-get "windows[\"$pc\"].wine-runner" \
+        windows.wine-runner global.wine-runner 2>/dev/null || true)"
+      if [[ -z "$versao" || "$versao" == auto ]]; then
+        versao="$(/usr/bin/batocera-settings-get "windows[\"$pc\"].core" \
+          windows.core global.core 2>/dev/null || true)"
+      fi
+    fi
+    case "$versao" in
+      ""|auto|lutris|wine-tkg) home=/usr/wine/wine-tkg ;;
+      proton|wine-proton) home=/usr/wine/wine-proton ;;
+      *)
+        [[ "$versao" != .* && "$versao" != */* ]] || return 1
+        home="/userdata/system/wine/custom/$versao" ;;
+    esac
+    for arq in "$home/lib/wine/i386-unix/wine" "$home/bin/wine" \
+               "$home/lib/wine/x86_64-unix/wine64" "$home/bin/wine64"; do
+      if [[ -f "$arq" && -x "$arq" ]]; then
+        RUNNER="$arq"
+        break
+      fi
+    done
+    [[ -n "${RUNNER:-}" ]] || return 1
+    lib32="$home/lib/wine"
+    lib64="$lib32"
+    if [[ -d "$home/lib32/wine" ]]; then lib32="$home/lib32/wine"; fi
+    if [[ -d "$home/lib64/wine" ]]; then lib64="$home/lib64/wine"; fi
+    export PATH="$home/bin:$PATH"
+    export LD_LIBRARY_PATH="/lib32:$lib32/i386-unix:/lib:/usr/lib:$lib64/x86_64-unix${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+    export WINEDLLPATH="$lib32/i386-windows:$lib64/x86_64-windows"
+    export LIBGL_DRIVERS_PATH="/lib32/dri:/usr/lib/dri"
+    if [[ -x "$home/bin/wineserver" ]]; then export WINESERVER="$home/bin/wineserver"; fi
+    return 0
+  fi
+  RUNNER=wine
+  command -v "$RUNNER" >/dev/null 2>&1
+}
+
+if (( VERIFICAR )); then
+  resolver_runner || { echo "Wine indisponível" >&2; exit 1; }
+  printf '%s\n' "$RUNNER"
+  exit 0
+fi
 
 LOG="$GAME_DIR/launch.log"
 PREFIX="/userdata/saves/windows/$GAME_NAME"
@@ -278,6 +345,9 @@ log() {
 }
 
 log "==== START $GAME_NAME ===="
+if [[ "${RETRODATA_ORIGEM:-}" == es-windows-sh ]]; then
+  log "[ROTA] EmulationStation -> batocera-launch -> sh -> .pc"
+fi
 
 # =========================
 # CONFIG LOCAL (override)
@@ -302,17 +372,20 @@ fi
 # =========================
 # RUNNER
 # =========================
-RUNNER="${RUNNER:-wine}"
-
-if ! command -v "$RUNNER" >/dev/null 2>&1; then
-  log "[ERRO] runner não encontrado: $RUNNER"
+if ! resolver_runner; then
+  log "[ERRO] runner de Wine indisponível"
+  echo "Wine indisponível para $GAME_NAME" >&2
   exit 1
 fi
+log "[WINE] $RUNNER"
 
 # =========================
 # WINETRICKS BIN
 # =========================
 WINETRICKS_BIN="$(command -v winetricks || true)"
+if [[ -z "$WINETRICKS_BIN" && -x /usr/wine/winetricks ]]; then
+  WINETRICKS_BIN=/usr/wine/winetricks
+fi
 
 # =========================
 # CACHE GLOBAL (OFFLINE-FIRST)

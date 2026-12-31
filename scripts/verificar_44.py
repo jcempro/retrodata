@@ -11,6 +11,8 @@ from pathlib import Path
 from catalogo import Catalogo, exigir, filho
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT/'system/configs/emulationstation'))
+from retrodata_windows import conferir_pc
 
 
 def conferir_bios(raiz):
@@ -46,9 +48,10 @@ def verificar_jogos(pasta):
         elif pasta.name == 'psx' and p.suffix.lower() == '.7z':
             yield nome, 'verificar suporte 7z'
         elif pasta.name == 'windows' and p.is_file() and p.suffix.lower() == '.pc':
-            match = re.search(rb'windows\.launcher\.sh" "\$dir" "([^"]+)"', p.read_bytes())
-            if not match or not filho(p.parent, match[1].decode()).is_file():
-                yield nome, 'executável não resolvido'
+            try:
+                conferir_pc(pasta, p)
+            except (ValueError, OSError) as erro:
+                yield nome, str(erro)
 
 
 def main():
