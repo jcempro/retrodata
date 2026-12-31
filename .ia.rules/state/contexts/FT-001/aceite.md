@@ -1,0 +1,1 @@
+3/3 · Conferência pendente sob as regras do mestre após 2/3. Validar entrada e módulos, referências negativas e positivas, mapa de rastreio, origem e delta Git. Publicar apenas o escopo da norma e registrar limitações, sem atestar emulação ou iniciar FT-002.

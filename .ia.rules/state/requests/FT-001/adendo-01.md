@@ -1,0 +1,1 @@
+Criar dev a partir de main, versionar a governança conferida e o RCF e manter as exclusões locais fora dos commits

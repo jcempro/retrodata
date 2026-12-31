@@ -1,0 +1,15 @@
+FT-002|nome=Conformidade operacional do acervo|tipo=implementacao_codigo|escopo=Técnico|criado_em=2026-12-31T15:10:19Z|prioridade=alta|status=pendente
+origem=.ia.rules/state/requests/FT-001/registro.md
+objetivo=Aplicar os controles validados em cópia isolada e regularizar os desvios comprovados.
+dependencias=FT-001 validada, nova autorização humana, versão e plataforma Batocera, backup verificável.
+aceite=Referências íntegras, testes por sistema, sem perda ou mudança de binário original, reversão demonstrada e segunda execução sem alteração.
+1/3 Diagnóstico reproduzível após autorização [pendente]
+  1/1 Fixar alvo, DAT, BIOS e casos de teste antes de qualquer mutação [pendente]
+2/3 Integração após diagnóstico [pendente]
+  1/2 Proteger scripts, lançadores, traduções e integridade em cópia de teste [pendente]
+  2/2 Conciliar catálogo, derivados, mídias e configurações após validação dos scripts [pendente]
+3/3 Aceite após integração [pendente]
+  1/1 Exercitar EmulationStation e emuladores, conferir rollback e sincronizar rastreio antes de publicar [pendente]
+decisoes=Sem desenvolvimento do conteúdo de terceiros. Não inferir remoção nem equivalência de versão.
+verificacoes=Nenhum comando material autorizado nesta fase. Falhas e riscos em diagnóstico vinculado à FT-001.
+proximo=Aguardar validação da norma e nova autorização.

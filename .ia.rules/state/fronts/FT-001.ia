@@ -1,0 +1,15 @@
+FT-001|nome=Contrato do acervo Batocera|tipo=implementacao_normativa|escopo=Técnico|criado_em=2026-12-31T15:10:18Z|prioridade=alta|status=em_andamento
+origem=.ia.rules/state/requests/FT-001/registro.md
+objetivo=Integrar o RCF e documentar o desvio entre o catálogo, os arquivos e a execução.
+dependencias=Governança consumida 0.1.29, diagnóstico da base e decisão de branch no adendo 01.
+aceite=Cobertura das nove diretrizes, fontes e regras verificáveis, módulos alcançáveis, rastreio validado, nenhum ativo ou exclusão de Atari no delta.
+1/3 Diagnóstico [concluído]
+  1/1 Conferir Git, governança, arquivos, scripts e requisitos do alvo antes da redação [concluído]
+2/3 Especificação após inventário [em andamento]
+  1/1 Integrar governança recebida, RCF modular e guia nesta fase [em andamento]
+3/3 Verificação após redação [pendente]
+  1/1 Testar referências, rastreio, preservação e publicação ao fim da fase [pendente]
+decisoes=Final consumidor. Escopo normativo. Sem correção antecipada de código, dados ou ferramenta externa.
+verificacoes=git ls-files com e sem ignorados, parser PowerShell, XML, Bash -n, manifesto SHA-256. Existência de caminho não prova execução.
+falhas=agent:state request usou link físico indisponível em exFAT. Captura documental conferida por hash. update:agents --check terminou com código 1 (runtime remoto 2). Reavaliar com runtime compatível, sem reinstalação automática.
+proximo=Validar a norma em dev e submeter ao desenvolvedor antes da FT-002.
