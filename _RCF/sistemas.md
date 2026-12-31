@@ -53,7 +53,7 @@ roms/windows/
 
 O vínculo real vem de `/gameList/game/path` em [gamelist.xml](../roms/windows/gamelist.xml). O ID é opcional no nome. Nunca derivar o nome do EXE pelo título, pelo ID ou pelo arquivo JSON.
 
-**W01.** No perfil Bash, o despachante do frontend DEVE resolver o caminho relativo ao sistema e chamar o arquivo regular `.pc` via Bash ou execução direta com permissão apropriada. O arquivo DEVE estar um nível abaixo de `roms/windows`, em UTF-8 sem BOM e LF. O encaminhador DEVE resolver a pasta pelo próprio caminho físico, chamar o launcher do nível superior com um EXE relativo explícito no jogo e preservar os argumentos, inclusive os vazios. Um destino relativo ausente NÃO DEVE resolver contra a pasta de trabalho do frontend. [PENDENTE-CODIGO]
+**W01.** No perfil Bash, o despachante do frontend DEVE resolver o caminho relativo ao sistema e chamar o arquivo regular `.pc` via Bash ou execução direta com permissão apropriada. O arquivo DEVE estar um nível abaixo de `roms/windows`, em UTF-8 sem BOM e LF. O encaminhador DEVE resolver a pasta pelo próprio caminho físico, chamar o launcher do nível superior com um EXE relativo explícito no jogo e preservar os argumentos, inclusive os vazios. Um destino relativo ausente NÃO DEVE resolver contra a pasta de trabalho do frontend. [69fb154]
 
 Corpo mínimo do encaminhador, omitidos apenas os comentários de identificação.
 
@@ -83,7 +83,7 @@ Os controles `RETRODATA_ALLOW_CONFIG=1`, `RETRODATA_ALLOW_REG=1` e `RETRODATA_AL
 
 ### JSON de integridade e diagnóstico
 
-**W02.** O arquivo `.sha256.json` DEVE permanecer um inventário de integridade conforme [F07](ferramentas.md), separado do protocolo de lançamento. O launcher NÃO DEVE executar nem interpretar o JSON como parâmetros, comandos, EXE ou autorização. A conferência mínima DEVE validar a folha do `.pc` e a do EXE, incluindo subpastas. A coexistência dos dois locais de manifesto, chaves conflitantes, leitura bloqueada ou hash divergente DEVE impedir inicialização automática do mapa afetado. Uma exclusão explícita da leitura DEVE aparecer como pendência. [PENDENTE-CODIGO]
+**W02.** O arquivo `.sha256.json` DEVE permanecer um inventário de integridade conforme [F07](ferramentas.md), separado do protocolo de lançamento. O launcher NÃO DEVE executar nem interpretar o JSON como parâmetros, comandos, EXE ou autorização. A conferência mínima DEVE validar a folha do `.pc` e a do EXE, incluindo subpastas. A coexistência dos dois locais de manifesto, chaves conflitantes, leitura bloqueada ou hash divergente DEVE impedir inicialização automática do mapa afetado. Uma exclusão explícita da leitura DEVE aparecer como pendência. [69fb154]
 
 O local legado é `<pasta>/<pasta>.sha256.json`. O adjacente é `<pasta>.sha256.json` junto à pasta. O [verificador](../scripts/windows_pc.py) aceita um único mapa, usa o que já existe e só inicializa um objeto vazio mediante opção explícita. O mapa representa os nomes relativos à pasta, com um objeto por subdiretório e uma string de 64 dígitos hexadecimais por arquivo. Exemplo de estrutura com valores ilustrativos.
 

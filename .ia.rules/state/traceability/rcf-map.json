@@ -601,13 +601,13 @@
         "scripts/windows_pc.py",
         "tests/test_integracao.py"
       ],
-      "commit": "",
+      "commit": "82bbeeb008560374bdac929f8855acd4b69fb154",
       "ft": "FT-002",
       "id": "e7768e2c1c1d3bd387eabb93",
       "line": 56,
       "rcf": "_RCF/sistemas.md",
       "sentenceSha256": "e2a65f13758aba641846ee98b63dc4b67373ca4e062f2ba8c0e7ed49930ee559",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -616,13 +616,13 @@
         "scripts/windows_pc.py",
         "tests/test_integracao.py"
       ],
-      "commit": "",
+      "commit": "82bbeeb008560374bdac929f8855acd4b69fb154",
       "ft": "FT-002",
       "id": "346d5556c3851c99d7b58e44",
       "line": 86,
       "rcf": "_RCF/sistemas.md",
       "sentenceSha256": "55c3e8f82994986657e15568498ccb3cc924cde83a2efac44ff9fb1d82907281",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
