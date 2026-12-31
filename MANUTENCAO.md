@@ -56,3 +56,35 @@ Dentro de `roms/`, use `./bindBRs.ps1 -VerifyOnly` para conferir o índice e `./
 Os lançadores Bash de Windows precisam do despachante instalado no alvo. Configuração executável, importação de registro e instalação de dependências ficam desativadas por padrão. Só habilite `RETRODATA_ALLOW_CONFIG=1`, `RETRODATA_ALLOW_REG=1` ou `RETRODATA_ALLOW_DEPS=1` depois de conferir o material e o prefixo. Não execute jogos de terceiros para testar o repositório.
 
 Consulte o [RCF](RCF.md) e a [validação da FT-002](.ia.rules/state/requests/FT-002/validacao.md).
+
+## Verificar Windows sem iniciar jogos
+
+O [contrato do Windows](_RCF/sistemas.md) contém o caminho exato, o exemplo de `.pc` e o formato do JSON. Execute `python -B -X utf8 scripts/windows_pc.py --detalhes --excluir-id 81459` para verificar o perfil desta instalação sem ler o executável sinalizado pelo Windows. O código 3 indica pendência. O número é o ID local do jogo, distinto do AppID. O parâmetro `--excluir-id` é repetível.
+
+`--iniciar-vazios` escreve apenas nos mapas vazios existentes, com backup. São conferidos o encaminhador e o executável de destino. Uma divergência não é sobrescrita. Verificar o mapa não inicia o launcher. A montagem do dispositivo precisa permitir execução do launcher e manter as permissões ou o equivalente no sistema alvo. O teste de encaminhamento utiliza Bash e um Wine artificial. O resultado não habilita nenhum jogo automaticamente.
+
+## Dados, conjuntos e retorno de lotes
+
+- `python -B -X utf8 scripts/acervo.py --consultar-wikidata` lê os QIDs de `config/fontes.json` sem cache de data, exige dia gregoriano completo, plataforma e país da edição e registra a revisão com `--aplicar`. O campo `artigo` fixa a identidade da página no idioma `wiki`. Sem ID local, exija o caminho exato associado ao título no sistema. A opção é combinável com `--consultar-steam`. Nenhum modelo decide a gravação.
+- `python -B -X utf8 scripts/revisao.py` gera JSONL com título, sistema, ID, região e motivo. É a entrada de triagem para revisão humana ou LocalWorker. O comando é offline. As hipóteses do revisor exigem confirmação antes de entrar na base.
+- `python -B -X utf8 scripts/arcade.py --baixar --testar --jsonl` usa o [DAT de arcade do FBNeo](https://github.com/libretro/FBNeo/tree/a251c76229f1637e433b93e29845039752771b6d/dats) indicado pela [receita de compilação da versão 44](https://github.com/batocera-linux/batocera.linux/blob/44/package/batocera/emulators/retroarch/libretro/libretro-fbneo/libretro-fbneo.mk). A opção de download obtém somente o DAT ausente e verifica o SHA-256. Depois, omita `--baixar`. Sem `--testar` a consulta se limita aos diretórios dos pacotes. `exato` significa correspondência de nomes, CRC e tamanhos dos membros catalogados. `split` exige investigar o pai. Conjuntos mesclados não confirmados, extras, BIOS e caminhos de busca exigem conferência antes de qualquer troca. O código 3 mantém a revisão aberta.
+- `python -B -X utf8 scripts/psx_ccd.py` testa o 7z com CCD, IMG e SUB. `--preparar` extrai o conjunto em `.retrodata-local/psx/<SHA-256>/`, verifica os arquivos e não publica entradas duplicadas. O suporte do núcleo ao CCD precisa ser conferido no aparelho. Os testes 7z usam `C:/Program Files/7-Zip/7z.exe`.
+- `python -B -X utf8 scripts/controles.py --detalhes` confronta controles avulsos com controles de nomes atuais e SHA-256 integral do jogo. `--aplicar` reserva os antigos comprovados e corrige nomes internos confirmados. Ambiguidades ou hashes divergentes ficam pendentes.
+- `python -B -X utf8 scripts/restaurar.py ID_DO_LOTE` verifica o plano e simula a reversão. `--aplicar` reabre o lote para desfazê-lo. O identificador é o nome hexadecimal da pasta de backup. Reverta primeiro os lotes mais recentes que afetaram os mesmos arquivos. Em caso de erro, verifique o marcador e os hashes antes de repetir. A restauração local não desfaz commits do Git.
+
+## Integração por manifesto de scraper
+
+Para imagens PNG ou JPEG, o scraper externo deposita os arquivos em `.retrodata-local/entrada/<sistema>/media/` e escreve `manifesto.json` ao lado da pasta `media`. Um exemplo fictício mostra a mesma entrada em dois papéis.
+
+```json
+{
+  "versao": 1,
+  "sistema": "nes",
+  "itens": [
+    {"jogo": "./Exemplo.nes", "campo": "image", "entrada": "./media/image/foto.png"},
+    {"jogo": "./Exemplo.nes", "campo": "mix", "entrada": "./media/image/foto.png"}
+  ]
+}
+```
+
+O chamador executa `python -B -X utf8 scripts/entrada.py --sistema nes --manifesto`, verifica o JSON e acrescenta `--aplicar` para efetivar. A pasta de destino deve existir. O script exige mapeamento de todas as mídias reconhecidas da entrada, recusa conflitos e mantém papéis existentes. O arquivo novo usa título e sufixo do hash. A segunda associação reutiliza a mesma imagem. O manifesto e as entradas continuam na área local. Não foi encontrado um processo de scraper versionado para instalar esse chamador automaticamente.

@@ -11,9 +11,10 @@ aceite=Referências íntegras, testes por sistema, sem perda ou mudança de bin�
 2/3 Integração local [concluído]
   1/2 Proteger scripts e lançadores e testar em cópia isolada [concluído]
   2/2 Conciliar catálogos, derivados e mídias por conteúdo com reserva e repetição [concluído]
-3/3 Aceite no alvo [em andamento]
-  1/2 Obter DAT do núcleo instalado, resolver formatos, datas sem evidência e controles remanescentes [em andamento]
-  2/2 Exercitar tema, EmulationStation, Windows e emuladores. Rever configurações e concluir rastreio [pendente]
-decisoes=Manutenção determinística por scripts, rede opcional por AppID, dúvidas separadas. Preservar ativos e excluir Atari do delta. Sem merge enquanto faltar homologação.
-verificacoes=19 testes, 1486 jogos, 16304 referências e 9135 caminhos ativos. Evidências em .ia.rules/state/requests/FT-002/validacao.md. Reservas locais protegidas em .retrodata-local.
-proximo=Homologar no Batocera 44. Não confundir aprovação do RCF com aceite técnico da FT-002.
+3/3 Integração estendida e aceite no alvo [em andamento]
+  1/3 Conferir DAT de referência, mapas Windows, controles órfãos, datas qualificadas e cópia CCD [concluído]
+  2/3 Esclarecer bloqueio de segurança local de 81459, conjuntos de arcade, CRC e datas restantes [em andamento]
+  3/3 Confirmar DAT instalado e testar frontend, Wine, temas, CCD, saves e emuladores no Batocera 44 [pendente]
+decisoes=Scripts determinísticos. Wikidata e Steam opcionais. LocalWorker em leitura para ambiguidades. Preservar os originais e manter Atari fora dos commits. Sem merge antes da homologação.
+verificacoes=28 testes, 44 requisitos, 22 mapas conferidos, um ID excluído, 188 controles em reserva, 26 datas em revisão. Evidências em .ia.rules/state/requests/FT-002/validacao-02.md.
+proximo=Manter o ID 81459 sem execução até análise de segurança. Confirmar despachante e núcleos no alvo e comparar pendências sem substituir originais.

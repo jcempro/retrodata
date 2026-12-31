@@ -27,6 +27,10 @@ O resultado depende dos sistemas disponíveis. A presença do XML em um clone n�
 - Em `bios/`, compare o requisito do núcleo com a verificação de BIOS da instalação. Em `music/`, confira o conteúdo destinado ao menu.
 - Em `roms/`, [bindBRs.ps1](roms/bindBRs.ps1) refaz o índice de nomes BR. Use `-VerifyOnly` para conferir. [NormalizaNomesROMs.ps1](roms/NormalizaNomesROMs.ps1) simula por padrão. Reserve `-Fix` para uma cópia de teste com seleção explícita.
 
+## Windows
+
+O [contrato local de acionamento](_RCF/sistemas.md) segue o caminho do catálogo ao arquivo Bash `.pc`, ao [windows.launcher.sh](roms/windows/windows.launcher.sh) e ao Wine. Os mapas `.sha256.json` são usados pela [conferência de integridade](scripts/windows_pc.py). Há exemplos de chamada, parâmetros, prefixos, controles opcionais e tratamento de falha. A compatibilidade do despachante depende da configuração no aparelho.
+
 ## Documentação e manutenção
 
 Consulte o [guia de manutenção](MANUTENCAO.md) para conferir entradas de scrapers, reaproveitar mídias por SHA-256, completar metadados, testar BIOS e recuperar lotes. Na raiz, `python -B -X utf8 scripts/acervo.py --completar --midias` simula o plano offline sem escrever no acervo. A consulta à Steam é opcional. Veja os [resultados e pendências no Batocera 44](.ia.rules/state/requests/FT-002/validacao.md).
