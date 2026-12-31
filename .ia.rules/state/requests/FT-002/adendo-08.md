@@ -1,0 +1,1 @@
+Contexto do windows, creio que é \`windows.launcher.sh\`

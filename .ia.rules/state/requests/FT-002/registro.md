@@ -11,6 +11,9 @@
 | [Versão 44](adendo-03.md) | 71ee45a3c0db9a9865f7313dd3372cf60dca6479d46261f3542eb9346e4a04d6 |
 | [Plataformas do repositório](adendo-04.md) | 1dfd7e2ac4e72b54e2c8aeb482cf5fdc5e5309378042fe8d3585399bff3f2072 |
 | [Automação determinística](adendo-05.md) | 450da3720e65249dd12fd15b0ba96af7474e9192f0857a56dddc303e3efab0ab |
+| [Continuidade e fontes](adendo-06.md) | 7326b566c513672a40f57e569f6cb06fa5d49015f35dd5afd7a159485dddb482 |
+| [Contrato do Windows](adendo-07.md) | 196c8ca89c4d0a7c837597a53535a158e2b19764b51c7205a1b7ba524ae5e64e |
+| [Contexto do launcher](adendo-08.md) | 9db4c2376f4e071ef98abb9ca0ba5ce5d2f3ad973a8d358f9c0aa16d3c2fcd45 |
 
 Base de execução `7e0d018bce` em dev. A remoção de Atari já constava de origin/dev antes do pedido. Sem alteração dessa árvore. Sem recusas locais. Gate oficial de código confirmou a autorização antes do arquivamento da FT normativa. O volume exFAT exige captura documental sem link físico.
 
@@ -21,3 +24,5 @@ O detalhamento da política de unicidade aplica E04–E08, C02, C05–C09 e F03�
 3. Conferir a segunda passagem, contratos, referências e delta. Publicar em dev. Registrar separadamente o que depende do aparelho.
 
 [Resultados, pendências e melhorias propostas](validacao.md) · [Uso dos scripts](../../../../MANUTENCAO.md)
+
+[Segunda rodada de verificação](validacao-02.md) · [Contrato do Windows](../../../../_RCF/sistemas.md)

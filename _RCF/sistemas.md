@@ -34,3 +34,68 @@
 **S09.** O resultado DEVE discriminar compatível, alternativa aceita, opcional ausente, obrigatório ausente, local divergente, conteúdo divergente ou inconclusivo. Por exemplo, no Batocera 39 o caminho verificado para PS2 é `bios/ps2/ps2-0230a-20080220.bin`. A regra das versões até 38 usa outros caminhos. NVM e MEC, configuração de máquina, bases DAT, patches e arte NÃO DEVEM ser confundidos com o firmware. [PENDENTE-CODIGO]
 
 **S10.** A regularização DEVE aproveitar material legítimo disponível, preservar alternativas e dados mutáveis e repetir a verificação no alvo após ajuste de associação ou localização. Nome igual com bytes distintos, mesma imagem em locais diferentes e ausência de referência confiável DEVEM gerar diagnóstico individual. Nenhuma dessas situações autoriza editar, baixar ou distribuir firmware. [PENDENTE-CODIGO]
+
+## Windows · acionamento local pelo windows.launcher.sh
+
+Este perfil descreve a integração mantida aqui. Os encaminhadores e o [launcher Bash](../roms/windows/windows.launcher.sh) estão versionados desde `02918d8450`. A data de inclusão no Git não comprova autoria original ou instalação do despachante no aparelho. A [documentação do Batocera](https://wiki.batocera.org/systems%3Awindows) também descreve o método de diretório `Nome.pc/autorun.cmd`, em que `DIR=` e `CMD=` são instruções próprias. O perfil local tem um **arquivo Bash** terminado em `.pc`. A extensão sozinha não escolhe um interpretador nem instala a integração.
+
+### Do catálogo até o processo
+
+```text
+roms/windows/
+  gamelist.xml
+  windows.launcher.sh
+  Shank 2 (USA)/
+    Shank 2 [337076].pc
+    bin/Shank2.exe
+    Shank 2 (USA).sha256.json
+```
+
+O vínculo real vem de `/gameList/game/path` em [gamelist.xml](../roms/windows/gamelist.xml). O ID é opcional no nome. Nunca derivar o nome do EXE pelo título, pelo ID ou pelo arquivo JSON.
+
+**W01.** No perfil Bash, o despachante do frontend DEVE resolver o caminho relativo ao sistema e chamar o arquivo regular `.pc` via Bash ou execução direta com permissão apropriada. O arquivo DEVE estar um nível abaixo de `roms/windows`, em UTF-8 sem BOM e LF. O encaminhador DEVE resolver a pasta pelo próprio caminho físico, chamar o launcher do nível superior com um EXE relativo explícito no jogo e preservar os argumentos, inclusive os vazios. Um destino relativo ausente NÃO DEVE resolver contra a pasta de trabalho do frontend. [PENDENTE-CODIGO]
+
+Corpo mínimo do encaminhador, omitidos apenas os comentários de identificação.
+
+```bash
+#!/bin/bash
+set -eu
+dir="$(cd -- "$(dirname -- "$0")" && pwd -P)"
+exec "$dir/../windows.launcher.sh" "$dir" "bin/Shank2.exe" "$@"
+```
+
+Sintaxe do launcher para chamada direta em uma instalação configurada e confiável.
+
+```text
+windows.launcher.sh GAME_DIR [EXECUTAVEL [ARGUMENTO ...]]
+```
+
+| Entrada | Interpretação observada |
+| --- | --- |
+| `$1` | Pasta existente do jogo. Seu nome final identifica o prefixo e o log pertence à pasta |
+| `$2` | Executável relativo à pasta ou absoluto em uso manual. Quando omitido ou vazio, consulta `GAME_EXE` e em seguida tenta o primeiro EXE elegível em ordem de classificação, excluindo nomes iniciados por `unins`, `setup` e `install`. A heurística não identifica a edição com segurança |
+| `$3` em diante | Argumentos individuais guardados em `GAME_ARGS` e entregues a `"$RUNNER" "$EXE_NAME" "${GAME_ARGS[@]}"` a partir da pasta do EXE |
+| Ambiente | `RUNNER` identifica um comando, com padrão `wine`. `WINEARCH` assume `win64`. `ENGINE` e `WINETRICKS_PACKAGES` podem especializar a seleção automática |
+
+O prefixo é `/userdata/saves/windows/<pasta do jogo>`. A alteração do nome da pasta muda a associação de saves e exige planejamento específico. A inicialização procura `system.reg` e chama `wineboot -u` se faltar. `.engine` guarda a detecção, `.deps.hash` e `.reg_*.hash` controlam operações opcionais. O cache do Winetricks fica em `/userdata/system/winecache/winetricks`. A tentativa normal precede a tentativa com DXVK desabilitado e a de renderização por software. `launch.log` registra as tentativas, com rotação em `launch.log.old`. `.state` guarda `status=ok` ou `status=fail` após as tentativas. Em falha anterior às tentativas, o estado antigo às vezes permanece. Sucesso do processo não comprova jogabilidade.
+
+Os controles `RETRODATA_ALLOW_CONFIG=1`, `RETRODATA_ALLOW_REG=1` e `RETRODATA_ALLOW_DEPS=1` habilitam respectivamente a execução de `config.sh` na shell, a importação de `install*.reg` e a instalação opcional de dependências. Sem autorização específica, todos ficam inativos. O script particular `launch.sh` de Broforce não integra essa cadeia.
+
+### JSON de integridade e diagnóstico
+
+**W02.** O arquivo `.sha256.json` DEVE permanecer um inventário de integridade conforme [F07](ferramentas.md), separado do protocolo de lançamento. O launcher NÃO DEVE executar nem interpretar o JSON como parâmetros, comandos, EXE ou autorização. A conferência mínima DEVE validar a folha do `.pc` e a do EXE, incluindo subpastas. A coexistência dos dois locais de manifesto, chaves conflitantes, leitura bloqueada ou hash divergente DEVE impedir inicialização automática do mapa afetado. Uma exclusão explícita da leitura DEVE aparecer como pendência. [PENDENTE-CODIGO]
+
+O local legado é `<pasta>/<pasta>.sha256.json`. O adjacente é `<pasta>.sha256.json` junto à pasta. O [verificador](../scripts/windows_pc.py) aceita um único mapa, usa o que já existe e só inicializa um objeto vazio mediante opção explícita. O mapa representa os nomes relativos à pasta, com um objeto por subdiretório e uma string de 64 dígitos hexadecimais por arquivo. Exemplo de estrutura com valores ilustrativos.
+
+```json
+{
+  "Jogo.pc": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+  "bin": {
+    "Jogo.exe": "abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789"
+  }
+}
+```
+
+O escopo mínimo não equivale à verificação integral de DLLs, saves ou recursos. `brs.json` é índice nominal. O controle adjacente `.pc.sha256` e os marcadores de cache do Wine também têm funções distintas. Ausência ou vazio de JSON não impede tecnicamente o Bash de iniciar. A aprovação de integridade continua pendente nesses casos.
+
+Para homologar no aparelho, identificar a configuração que associa o sufixo ao Bash, conferir a montagem e as permissões, provar a passagem dos argumentos e testar um jogo confiável com prefixo isolado. Se o frontend tratar o arquivo como pasta ou não delegar ao Bash, registrar incompatibilidade e preservar o perfil existente.

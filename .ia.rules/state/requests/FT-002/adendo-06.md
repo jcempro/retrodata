@@ -1,0 +1,1 @@
+Prossiga com a implementação das melhorias propostas e a resolução das pendências da FT-002, utilizando scripts determinísticos, fontes abertas e LocalWorker como fallback, sem consumo de APIs pagas.

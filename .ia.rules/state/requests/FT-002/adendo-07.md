@@ -1,0 +1,1 @@
+A partir de estado atual de funcionamento para acionamento do windows, com a existencia de .pc aliado ao .json, normartize para deixar claro como isso funciona, sintaxe e contexto, sabendo que, o recurso pode ter sido desenvolvido por este repositório.
