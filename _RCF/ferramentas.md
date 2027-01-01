@@ -62,4 +62,4 @@ A descrição do fluxo identifica o código observado. Os requisitos numerados d
 
 ## Fontes públicas de caixas · FT-002, adendo 21
 
-**F17.** Na ausência de caixa 3D válida do ScreenScraper, inclusive sem acesso à API, o coletor DEVE tentar automaticamente fontes gratuitas sem credenciais antes de recorrer a capas planas. A seleção pública DEVE exigir sistema, título, edição e mercado compatíveis, rejeitar ambiguidade, validar índices e bytes e manter a transação, os hashes e o controle de duplicidade de F13 e F16. Uma indisponibilidade isolada NÃO DEVE impedir a próxima fonte elegível. [PENDENTE-CODIGO]
+**F17.** Na ausência de caixa 3D válida do ScreenScraper, inclusive sem acesso à API, o coletor DEVE tentar automaticamente fontes gratuitas sem credenciais antes de recorrer a capas planas. A seleção pública DEVE exigir sistema, título, edição e mercado compatíveis, rejeitar ambiguidade, validar índices e bytes e manter a transação, os hashes e o controle de duplicidade de F13 e F16. Uma indisponibilidade isolada NÃO DEVE impedir a próxima fonte elegível. [c5198a6]

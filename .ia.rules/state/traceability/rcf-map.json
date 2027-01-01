@@ -555,13 +555,13 @@
         "scripts/coleta.py",
         "tests/test_caixas3d.py"
       ],
-      "commit": "",
+      "commit": "6c482e89f61984e6f62223388fcf2416ec5198a6",
       "ft": "FT-002",
       "id": "5039c5fe64014127b0f38077",
       "line": 65,
       "rcf": "_RCF/ferramentas.md",
       "sentenceSha256": "a9baeb4c4f8a80dbbd8e31a1c0270cf7b172d40f27e5e7eac1b111850d06c076",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
