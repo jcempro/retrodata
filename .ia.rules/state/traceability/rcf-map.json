@@ -472,6 +472,25 @@
     },
     {
       "artifacts": [
+        "config/scraper.json",
+        "scripts/Scraper.cmd",
+        "scripts/Scraper.ps1",
+        "scripts/coleta.py",
+        "scripts/entrada.py",
+        "scripts/scraper.py",
+        "tests/test_scraper.py"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "2d02edfa85034d08012838bf",
+      "line": 49,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "f6dbb6b6b94495e60ef4c6409097aac665c5c0e1d36c134fab2c32032548829c",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "system/batocera.conf"
       ],
       "commit": "",
