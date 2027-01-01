@@ -27,6 +27,10 @@ O resultado depende dos sistemas disponíveis. A presença do XML em um clone n�
 - Em `bios/`, compare o requisito do núcleo com a verificação de BIOS da instalação. Em `music/`, confira o conteúdo destinado ao menu.
 - Em `roms/`, [bindBRs.ps1](roms/bindBRs.ps1) refaz o índice de nomes BR. Use `-VerifyOnly` para conferir. [NormalizaNomesROMs.ps1](roms/NormalizaNomesROMs.ps1) simula por padrão. Reserve `-Fix` para uma cópia de teste com seleção explícita.
 
+## Conferir o Batocera 44 e trazer o log para o Windows
+
+Siga o [guia de homologação no mini PC](GUIA-HOMOLOGACAO.md) para verificar a instalação nas duas TVs, aplicar correções reversíveis e ativar a conferência rápida ao ligar. Para recolher o diagnóstico pelo SHARE, abra [Diagnostico.cmd](scripts/Diagnostico.cmd). O SSD pode permanecer em ext4.
+
 ## Procurar jogos para jogar com amigos
 
 Abra o [guia das coleções](GUIA-COLECOES.md) para exibir gêneros, Coop, Versus e número de jogadores na TV. As [listas do Batocera](system/configs/emulationstation/collections) usam os arquivos existentes. Para atualizá-las no Windows, abra [Scraper.cmd](scripts/Scraper.cmd) e escolha **6** para simular ou **7** para aplicar.

@@ -123,3 +123,11 @@ Chat do desenvolvedor · SHA-256 7d17b38b0f52a50f287fdd76cad075362d8ab479c4d54ae
 1. Estender o pacote e a homologação no alvo para verificar instalação, hardware, armazenamento, configurações, scripts e emuladores. Reutilizar diagnóstico Windows, arcade e perfil de TV.
 2. Automatizar o diagnóstico, isolar falhas, reservar alterações e conferir os reparos. Manter um log central de suporte em SHARE para coleta pelo Windows.
 3. Exercitar pacote, simulações, falhas e reversão. Documentar comandos, coleta e limites do aceite físico.
+
+### Execução do adendo 18
+
+Implementação c7b6b857d1. [Guia de uso](../../../../GUIA-HOMOLOGACAO.md). Pacote local retrodata44.pyz SHA-256 e6cd563ada95d12a62290072e5d8892d1a78be201c87e82cae6400269fc0a857. Em WSL, leitura isolada com Python 3, CRC e sintaxe do pacote, 62 arquivos de entrega conferidos, Bash do serviço validado e recusa fora do Batocera 44. No Windows, duas aplicações em cópia sintética produziram apenas uma reserva. Conferidas preservação da versão anterior do log, restauração e recusa de alterações concorrentes.
+
+Paridade de 157 casos sem omissão. Windows Python 3.14.0 em 38.65 s e Ubuntu WSL2 Python 3.12.3 em 311.17 s. SHA-256 das entradas 29de53a58f7e53bbf037cda717cb26ebbfbf1001fced07380158735d7bac8c07. Relatórios locais testes-windows.json e testes-linux.json. Ruff sem ocorrências nos arquivos Python modificados.
+
+Pendente no mini PC a medição física em ext4, acesso SMB real, confirmação de drivers, áudio, controles, tela e jogos nas duas TVs. Recolher system/logs/retrodata/diagnostico.json pelo SHARE. Nenhum teste local substitui esse aceite. Nenhum original do acervo alterado.

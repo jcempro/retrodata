@@ -31,6 +31,10 @@ Saída 0 indica ciclo concluído, 3 indica atualização de arcade prevista na s
 
 O instalador atualizado fica em `.retrodata-local/retrodata44.pyz`. Para ativar a ponte no aparelho, siga [Instalação e reversão](#instalação-e-reversão). O histórico guarda até 128 ocorrências distintas por nome, núcleo, retorno e avisos. É possível ter retorno zero com rota nativa. Isso só informa a saída do processo. A simulação com `--verificar` não alimenta o histórico. Uma falha ao gravar o diagnóstico não dispara nova partida.
 
+## Diagnóstico central em SHARE
+
+O [guia de homologação](GUIA-HOMOLOGACAO.md) descreve o teste completo, a instalação do serviço opcional e a leitura de `system/logs/retrodata/diagnostico.json` pelo Windows. Execute o pacote no aparelho com `--homologar`. O modo rápido é exclusivo para diagnóstico. O modo de correção requer `--corrigir`. A ativação do serviço usa a cópia em `/userdata/system/retrodata44.pyz`.
+
 ## Conferir Windows e WSL com a mesma suíte
 
 Use esta verificação depois de alterar scripts, coleções, perfis ou configurações. Feche o monitor e o scraper antes de começar. Os dois ambientes precisam enxergar a mesma pasta. A rotina executa os testes em dados de ensaio e lê também os catálogos e as configurações reais. Ela não inicia os jogos.
@@ -160,16 +164,16 @@ O perfil do miniPC x86_64 com Intel integrada e 8 GB combina uma saída de até 
 
 ### Instalação e reversão
 
-1. No PC, execute `python -B -X utf8 scripts/arcade.py --pacote`. A saída local `.retrodata-local/retrodata44.pyz` contém somente o instalador, o mapa de hashes, a ponte e a sobreposição de arcade. O pacote não precisa de internet. Copie esse arquivo para `/userdata/retrodata44.pyz` no Batocera 44. Ao usar o compartilhamento SHARE, a raiz já corresponde a `/userdata`.
+1. No PC, execute `python -B -X utf8 scripts/arcade.py --pacote`. A saída local `.retrodata-local/retrodata44.pyz` contém o instalador, o diagnóstico central, as pontes de arcade e Windows, os mapas de referência e o inventário por hash. A aplicação normal continua restrita ao perfil e à integração arcade. O pacote não precisa de internet. Copie esse arquivo para `/userdata/system/retrodata44.pyz` no Batocera 44. Ao usar o compartilhamento SHARE, a raiz já corresponde a `/userdata`.
 2. Feche os jogos e evite alterações simultâneas no menu. Execute a simulação e depois a aplicação no terminal do aparelho. A cópia integral de `batocera.conf` do repositório sobre o arquivo pessoal é desnecessária.
 
 ```sh
-/usr/bin/python3 -I -B /userdata/retrodata44.pyz
-/usr/bin/python3 -I -B /userdata/retrodata44.pyz --aplicar
+/usr/bin/python3 -I -B /userdata/system/retrodata44.pyz
+/usr/bin/python3 -I -B /userdata/system/retrodata44.pyz --aplicar
 ```
 
 3. Guarde o ID de `reserva`. Reinicie o Batocera e repita a simulação em cada TV. Confira `resolucao`, `hz`, `filtros`, `alertas` e `alteracoes`. Saída 0 indica plano convergido ou aplicado sem alertas. Saída 3 indica alteração simulada ou alerta, inclusive boot protegido. Saída 1 indica falha. A partição de boot só recebe `es.resolution=max-1920x1080` se o arquivo existir e for gravável. Em boot protegido, ajuste a resolução máxima no menu, confirme após reiniciar e mantenha o limite de vídeo dos jogos. O instalador não remonta partições.
-4. Para privilegiar fluidez, use `--aplicar --leve`. O modo leve retira os filtros geridos e mantém o enquadramento. Para desfazer, execute `/usr/bin/python3 -I -B /userdata/retrodata44.pyz --restaurar ID`, substituindo ID pelo identificador retornado. Restaure na ordem inversa das aplicações. Arquivos editados depois da aplicação bloqueiam a reversão. As reservas em `/userdata/system/.retrodata-tv/` contêm configurações pessoais e ficam fora do Git e da sincronização.
+4. Para privilegiar fluidez, use `--aplicar --leve`. O modo leve retira os filtros geridos e mantém o enquadramento. Para desfazer, execute `/usr/bin/python3 -I -B /userdata/system/retrodata44.pyz --restaurar ID`, substituindo ID pelo identificador retornado. Restaure na ordem inversa das aplicações. Arquivos editados depois da aplicação bloqueiam a reversão. As reservas em `/userdata/system/.retrodata-tv/` contêm configurações pessoais e ficam fora do Git e da sincronização.
 5. Se a árvore já estiver implantada, `/userdata/system/configs/emulationstation/perfil_tv.py` oferece os mesmos comandos para o vídeo. A versão avulsa pressupõe que os três arquivos de arcade já estejam na pasta do frontend. Para desativar somente a ponte, mova `es_systems_retrodata_arcade.cfg` para fora da pasta em uma reserva local e reinicie o menu. Preserve a sobreposição independente do Windows.
 
 A aplicação ajusta as chaves de geometria reconhecidas também por pasta e jogo nos sistemas do perfil. Remove dimensões fixas do RetroArch e os bloqueios globais de driver e shader. Preserva chaves alheias e avisa sobre outras preferências de vídeo. O perfil procura os passes Slang da imagem 44 em `/usr/share/batocera/shaders` ou nos shaders do usuário. Instala as seleções YAML em `/userdata/shaders/configs/`. NES, SNES e Mega Drive usam xBRZ 2×. The Lion King, The Magical Quest, World of Illusion e Tiny Toon Adventures recebem Anime4K pela identidade exata do arquivo. É uma escolha visual experimental para ilustração 2D. PS2, PS1, N64, arcade e jogos de PC ficam sem esses filtros por padrão. Se faltar um passe, o instalador tenta a alternativa disponível, inclusive xBRZ GLSL local. Em nova execução, erro de shader no último log ou hardware sem confirmação seleciona o modo leve. Não há medição automática de FPS do jogo.
