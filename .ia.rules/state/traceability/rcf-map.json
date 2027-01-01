@@ -190,6 +190,21 @@
     },
     {
       "artifacts": [
+        "config/colecoes.json",
+        "scripts/colecoes.py",
+        "tests/test_colecoes.py"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "4687bf2453f7c137109bcc03",
+      "line": 32,
+      "rcf": "_RCF/catalogos.md",
+      "sentenceSha256": "c713d004882edcce282cf43acd1268a4113820df6bf7f4f6bc0fb6d9e39c795f",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         ".gitignore",
         "roms/NormalizaNomesROMs.ps1"
       ],

@@ -26,3 +26,7 @@ O perfil de escrita abaixo restringe o conjunto aceito por [EmulationStation](ht
 **C08.** A edição DEVE ocorrer sem gravação concorrente do EmulationStation. Reabrir o XML, comparar campos preservados, resolver caminhos com caixa exata e verificar coleções `system/configs/emulationstation/collections/custom-*.cfg`. Depois de atualizar a lista no alvo, conferir persistência do título, miniatura, detalhe e início de jogo representativo por sistema. [PENDENTE-CODIGO]
 
 **C09.** A exportação DEVE respeitar o formato do consumidor. `*_gamestick.csv` usa vírgula, sem cabeçalho, nome do arquivo, duas colunas de título, sistema e coluna final vazia. `*_export.csv` tem cabeçalho e separador `;`. `metadata.txt` agrupa dados por coleção e jogo com `file` relativo. Comparar como multiconjunto com duplicidade, aspas e acentos preservados. Colisão ao perder subdiretório DEVE impedir exportação ambígua. Registro histórico divergente NÃO DEVE substituir o catálogo ativo automaticamente. [PENDENTE-CODIGO]
+
+## Coleções · FT-002, adendo 16
+
+**C10.** A classificação DEVE cobrir os jogos dos catálogos por gênero, reunir os sinônimos de Beat 'em up e permitir associações independentes a Coop e Versus com quantidades suportadas por modo e edição. A contagem isolada NÃO DEVE provar cooperação ou disputa. Separar alternância e simultaneidade, registrar fontes, divergências e lacunas. Coleções personalizadas DEVEM referenciar caminhos exatos, sem duplicar ROMs ou entradas, preservar escolhas manuais, admitir simulação, reversão e repetição estável. [PENDENTE-CODIGO]
