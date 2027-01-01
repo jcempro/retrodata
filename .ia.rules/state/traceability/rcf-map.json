@@ -480,13 +480,13 @@
         "scripts/scraper.py",
         "tests/test_scraper.py"
       ],
-      "commit": "",
+      "commit": "71a1fb1a261e2dd438665144cafe7015cfbab8ac",
       "ft": "FT-002",
       "id": "2d02edfa85034d08012838bf",
       "line": 49,
       "rcf": "_RCF/ferramentas.md",
       "sentenceSha256": "f6dbb6b6b94495e60ef4c6409097aac665c5c0e1d36c134fab2c32032548829c",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
