@@ -83,3 +83,11 @@ Em dev, a7dae5072b introduziu o monitor de arcade, a triagem de mídias e o diag
 - Passaram 106 testes no Windows e 34 específicos no Ubuntu WSL (22 do scraper e 12 do monitor). Instalação exercitada sem Python no PATH, por cache, em exFAT e no Linux com cópias em vez de links. Ensaios em áreas descartáveis nos dois ambientes usaram o catálogo N64 e imagens reais. Dez associações, dez arquivos únicos com controles, repetição e reversão integral. Normalizador de cartuchos testado em verificação no N64.
 - Simulação nos seis catálogos do acervo. 39 capas propostas (10 N64, 21 NES, 3 PSX e 5 PS2), 27 campos sem correspondência segura e três propostas de região SNES. Os relatórios locais por sistema registram a última rodada. Sem publicação de mídias nos originais ou renomeação das ROMs. Exemplos de configuração e caminhos da documentação conferidos.
 - Git preserva ROMs, BIOS e exclusões do Atari fora dos commits desta entrega. Sem reparticionar o SSD. A validação no Batocera 44 físico e as pendências anteriores da FT-002 continuam abertas. Os testes determinísticos desta entrega não usam nova inferência ou nova avaliação do job anterior.
+
+## [Adendo 16](adendo-16.md) · 2027-01-01
+
+Chat do desenvolvedor · SHA-256 badf3c2f65d0f082e9ccaf7ac2025dc6bbbaaa63e99235214273bf13861abc5a. FT-002, _RCF/catalogos.md. A autorização prévia inclui normatização e implementação. Plano de aceite em três etapas.
+
+1. Inventariar gêneros, modos e jogadores por edição nos oito catálogos. Conferir o contrato de coleções do Batocera e as fontes de multiplayer.
+2. Gerar coleções por referência, com gênero, Beat 'em up, Coop, Versus e quantidades independentes por modo. Preservar ROMs, listas manuais e catálogos.
+3. Testar limites, partidas alternadas, sobreposição, repetição e recuperação. Aplicar e documentar a ativação no aparelho e as incertezas.
