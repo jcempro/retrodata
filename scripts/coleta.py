@@ -22,6 +22,7 @@ from scrapy.crawler import CrawlerProcess
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import arcade  # noqa: E402
+import caixas3d  # noqa: E402
 import entrada  # noqa: E402
 import screenscraper  # noqa: E402
 from automatizar import trava  # noqa: E402
@@ -61,6 +62,11 @@ MAX = 8 << 20
 
 def configurar(raiz):
     cfg = json.loads(filho(raiz, 'config/scraper.json').read_bytes())
+    cfg.setdefault('caixas3d_publicas', True)
+    exigir(
+        type(cfg['caixas3d_publicas']) is bool,
+        'caixas3d_publicas inválido',
+    )
     cfg.setdefault('screenscraper', True)
     exigir(
         type(cfg['screenscraper']) is bool, 'screenscraper inválido'
@@ -71,6 +77,7 @@ def configurar(raiz):
         == {
             'versao',
             'screenscraper',
+            'caixas3d_publicas',
             'sistemas',
             'mercados',
             'limite',
@@ -349,7 +356,10 @@ def validar(b, e):
         == e['sha'],
         'blob divergente',
     )
-    verificar_imagem(b, ['PNG'])
+    try:
+        verificar_imagem(b, ['PNG'])
+    except (SyntaxError, Image.DecompressionBombError) as e:
+        raise ValueError('imagem inválida') from e
     return hashlib.sha256(b).hexdigest()
 
 
@@ -379,30 +389,52 @@ def gravar_midia(area, conteudos, campo, b, ext):
     return conteudos[h], h
 
 
-def preferir_caixas(estado, cliente):
+def alternativas(estado, cliente, publicas, j, tentar_ss):
     cfg = estado['cfg']
-    if not cfg['screenscraper'] or 'thumbnail' not in cfg['campos']:
+    sistema = estado['sistema']
+    ident = j.get('@id', '')
+    opcoes = escolhas(j, cfg, estado['aliases'].get(j['path']))
+    mercados = [cod for cod, _ in opcoes]
+    if not mercados and j.get('region'):
+        return
+    if 'wor' in cfg['mercados'] and 'wor' not in mercados:
+        mercados.append('wor')
+    ss = cliente.opcoes(sistema, ident, mercados) if tentar_ss else ()
+    for tipo in ('box-3D', 'box-2D'):
+        if tipo == 'box-2D' and 'thumbnail' in j:
+            return
+        for opcao in ss or ():
+            if opcao[0] != tipo:
+                continue
+            b = cliente.imagem(sistema, ident, opcao)
+            if b:
+                yield tipo, opcao[1], b, 'ScreenScraper', None
+        if tipo == 'box-3D' and publicas:
+            for cod, b, repo, obj in publicas.capas(opcoes):
+                yield tipo, cod, b, repo, obj
+
+
+def preferir_caixas(estado, cliente, publicas=None):
+    cfg = estado['cfg']
+    if 'thumbnail' not in cfg['campos']:
         return 'desativado'
     consultas = 0
     for j in estado['jogos']:
-        if not cliente.acesso or consultas >= cfg['limite']:
+        if len(estado['conteudos']) >= cfg['limite']:
             break
         if 'thumbnail' in j and 'boxart' in j:
             continue
-        ident = j.get('@id', '')
-        alias = estado['aliases'].get(j['path'])
-        mercados = [cod for cod, _ in escolhas(j, cfg, alias)]
-        if not mercados and j.get('region'):
+        ss = bool(
+            cfg['screenscraper']
+            and cliente.acesso
+            and consultas < cfg['limite']
+            and re.fullmatch('[1-9][0-9]{0,11}', j.get('@id', ''))
+        )
+        if not ss and not publicas:
             continue
-        if 'wor' in cfg['mercados'] and 'wor' not in mercados:
-            mercados.append('wor')
-        if not mercados or not re.fullmatch(
-            '[1-9][0-9]{0,11}', ident
-        ):
-            continue
-        consultas += 1
-        for tipo, cod, b in cliente.capas(
-            estado['sistema'], ident, mercados
+        consultas += int(ss)
+        for tipo, cod, b, fonte, obj in alternativas(
+            estado, cliente, publicas, j, ss
         ):
             campos = [
                 k
@@ -410,8 +442,6 @@ def preferir_caixas(estado, cliente):
                 if k not in j
                 and (tipo == 'box-3D' or k == 'thumbnail')
             ]
-            if not campos:
-                break
             try:
                 ext = verificar_imagem(b, ['PNG', 'JPEG'])
             except (
@@ -425,19 +455,22 @@ def preferir_caixas(estado, cliente):
                 estado['area'], estado['conteudos'], campos[0], b, ext
             )
             for campo in campos:
-                estado['itens'].append(
-                    dict(
-                        jogo=j['path'],
-                        campo=campo,
-                        mercado=cod,
-                        entrada=nome,
-                        sha256=h,
-                        fonte='ScreenScraper',
-                        tipo=tipo,
-                    )
+                item = dict(
+                    jogo=j['path'],
+                    campo=campo,
+                    mercado=cod,
+                    entrada=nome,
+                    sha256=h,
+                    fonte=fonte,
+                    tipo=tipo,
                 )
+                if obj:
+                    item.update(
+                        objeto=obj, versao=caixas3d.VERSOES[fonte]
+                    )
+                estado['itens'].append(item)
             break
-    return cliente.estado
+    return cliente.estado if cfg['screenscraper'] else 'desativado'
 
 
 class Receber:
@@ -467,6 +500,9 @@ class Capas(scrapy.Spider):
 
     async def start(self):
         self.esperados = len(self.itens)
+        self.caixas_prontas = any(
+            i['tipo'] == 'box-3D' for i in self.itens
+        )
         self.cobertos = {(i['jogo'], i['campo']) for i in self.itens}
         self.disponiveis = self.cfg['limite'] - len(self.conteudos)
         if self.disponiveis <= 0 or not any(
@@ -504,6 +540,18 @@ class Capas(scrapy.Spider):
         )
 
     def falha(self, failure):
+        # Um erro de transporte no último provedor não descarta
+        # caixas já validadas. Erros de integridade ainda bloqueiam.
+        if self.caixas_prontas:
+            grupo = failure.request.cb_kwargs.get('grupo', [])
+            self.esperados -= len(grupo)
+            self.ausentes.extend(
+                [i['jogo'], i['campo']] for i in grupo
+            )
+            aviso = 'Libretro indisponível. Repetir a consulta.'
+            if aviso not in self.avisos_3d:
+                self.avisos_3d.append(aviso)
+            return
         self.erros.append(failure.getErrorMessage()[:140])
 
     def catalogar(self, response):
@@ -627,6 +675,7 @@ def relatorio(local, rel):
         f'{tit} | {s.upper()}',
         f'Operações em arquivos — {rel["alteracoes"]}',
         'ScreenScraper — ' + rel.get('screenscraper', 'sem consulta'),
+        *rel.get('avisos_3d', []),
         '',
     ]
     for a in rel['ajustes']:
@@ -711,7 +760,20 @@ def executar(raiz, cfg, sistemas, aplicar, atualizar):
                 ausentes=[],
                 esperados=0,
             )
-            estado['estado_ss'] = preferir_caixas(estado, cliente)
+            publicas = None
+            if (
+                cfg['caixas3d_publicas']
+                and 'thumbnail' in cfg['campos']
+            ):
+                publicas = caixas3d.Publicas(
+                    local, s, REPOS[s], cfg, atualizar, validar
+                )
+            estado['estado_ss'] = preferir_caixas(
+                estado, cliente, publicas
+            )
+            estado['avisos_3d'] = (
+                sorted(publicas.avisos) if publicas else []
+            )
             processo.crawl(crawler, **estado)
             pendentes.append((s, original, crawler, estado))
         processo.start(install_signal_handlers=False)
@@ -747,6 +809,7 @@ def executar(raiz, cfg, sistemas, aplicar, atualizar):
                     alteracoes=total,
                     coletados=itens,
                     screenscraper=info['estado_ss'],
+                    avisos_3d=info['avisos_3d'],
                     ajustes=[
                         a
                         for a in info['cfg']['ajustes']

@@ -140,7 +140,7 @@ class Cliente:
             self.proxima = time.monotonic() + 1
         return None
 
-    def capas(self, sistema, ident, regioes):
+    def opcoes(self, sistema, ident, regioes):
         if (
             not self.acesso
             or not re.fullmatch('[1-9][0-9]{0,11}', ident)
@@ -161,23 +161,33 @@ class Cliente:
             self.estado = 'resposta de API inválida'
             self.acesso = {}
             return
-        for tipo, regiao, md5 in opcoes:
-            b = self.ler(
-                'mediaJeu.php',
-                dict(
-                    systemeid=sid,
-                    jeuid=ident,
-                    media=f'{tipo}({regiao})',
-                ),
-                8 << 20,
-            )
-            if not b:
-                continue
-            if (
-                md5
-                and hashlib.md5(b, usedforsecurity=False).hexdigest()
-                != md5
-            ):
-                self.estado = 'mídia divergente'
-                continue
-            yield tipo, regiao, b
+        return opcoes
+
+    def imagem(self, sistema, ident, opcao):
+        sid = SISTEMAS[sistema]
+        tipo, regiao, md5 = opcao
+        b = self.ler(
+            'mediaJeu.php',
+            dict(
+                systemeid=sid,
+                jeuid=ident,
+                media=f'{tipo}({regiao})',
+            ),
+            8 << 20,
+        )
+        if not b:
+            return None
+        if (
+            md5
+            and hashlib.md5(b, usedforsecurity=False).hexdigest()
+            != md5
+        ):
+            self.estado = 'mídia divergente'
+            return None
+        return b
+
+    def capas(self, sistema, ident, regioes):
+        for opcao in self.opcoes(sistema, ident, regioes) or ():
+            b = self.imagem(sistema, ident, opcao)
+            if b:
+                yield opcao[0], opcao[1], b

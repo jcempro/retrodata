@@ -1,6 +1,7 @@
 {
   "versao": 1,
   "screenscraper": true,
+  "caixas3d_publicas": true,
   "sistemas": [
     "n64",
     "nes",
