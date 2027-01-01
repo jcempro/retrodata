@@ -30,3 +30,16 @@ O detalhamento da política de unicidade aplica E04–E08, C02, C05–C09 e F03�
 [Segunda rodada de verificação](validacao-02.md) · [Contrato do Windows](../../../../_RCF/sistemas.md)
 
 [Verificação da integração Windows](windows-44.md) · [Homologação automatizada](homologacao-44.md)
+
+## [Adendo 11](adendo-11.md) · 2027-01-01
+
+Chat do desenvolvedor · SHA-256 8f883084f7f728bb0681f74895b825ec17a5bd3f59236aba1d5049246171c514. Complementa FT-001 e FT-002, S01–S05, S08–S10 e E02. Execução expressa sobre as tarefas de compatibilidade em aberto. Referências aos anexos originais no chat, sem publicar fotos com reflexos pessoais.
+
+- 33860078c81c7b026824fe0236aa3269dc8601a27773b61c7bb6142cfc7158e9 · Area 51 em fração inferior esquerda sob moldura PS2 de tela inteira.
+- e1f93b997bfb817101732ec6da0a4b88462dac3bd9d697bb208cbc45386658ac · FBNeo informa “Romset is unknown”.
+
+Plano do item 3 da FT-002, antes do aceite presencial
+
+1. Confrontar vídeo, filtros e carga com a versão 44 para x86_64 Intel. Preparar perfil persistente, reversível e diagnóstico no alvo.
+2. Conferir firmware local antes de buscar fonte gratuita autorizada. Cruzar componentes com DAT fixado. Integrar carga por nome curto sem mover originais nem duplicar permanentemente o acervo.
+3. Testar regressões, integridade, fallback, repetição e reversão. Separar cobertura local de FPS e imagem nas duas TVs.
