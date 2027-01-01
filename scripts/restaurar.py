@@ -16,6 +16,15 @@ from midias import digest
 RAIZ = Path(__file__).resolve().parents[1]
 
 
+def colecao(rel):
+    """Restringe a reversão às listas do EmulationStation e ao índice."""
+    return re.fullmatch(
+        r'system/configs/emulationstation/collections/'
+        r'(?:custom-[a-z0-9]+(?:-[a-z0-9]+)*\.cfg|retrodata\.json)',
+        rel,
+    ) is not None
+
+
 def preparar(raiz, identificador):
     """Rejeita lotes incompletos, destinos ocupados e alterações posteriores."""
     exigir(re.fullmatch('[a-f0-9]{32}', identificador), 'lote inválido')
@@ -26,14 +35,18 @@ def preparar(raiz, identificador):
     acoes, vistos = [], set()
     for op, rel, outro, h in plano:
         entrada = op == 'formato' and rel.startswith('.retrodata-local/entrada/')
-        exigir(rel.startswith('roms/') or rel == 'config/fontes.json' or entrada, rel)
+        exigir(rel.startswith('roms/') or rel == 'config/fontes.json' or entrada
+               or (op == 'texto' and colecao(rel)), rel)
         atual, anterior = filho(raiz, rel), filho(lote, rel)
         if op == 'texto':
             exigir(digest(atual) == h and digest(anterior) == outro, rel)
-            exigir(rel.endswith(('.txt','.xml','.json','.csv','.sha256')), rel)
+            exigir(rel.endswith(('.txt','.xml','.json','.csv','.sha256')) or colecao(rel), rel)
             src, dst = anterior, atual
         elif op in ('reserva', 'controle', 'formato'):
-            exigir(outro.startswith('roms/'), outro)
+            exigir(outro.startswith('roms/') or (
+                entrada and colecao(outro)
+                and rel.startswith('.retrodata-local/entrada/colecoes-')
+                and Path(rel).name == Path(outro).name), outro)
             par = filho(raiz, outro)
             if op == 'formato':
                 exigir((entrada or digest(atual) == h) and digest(par) == h, rel)

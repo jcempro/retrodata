@@ -269,15 +269,25 @@ def observar(raiz, cmd):
 def menu(raiz):
     import restaurar
 
-    print('Retrodata | Capas e nomes')
+    print('Retrodata | Capas, nomes e coleções')
     print('1  Simular sem mudar a biblioteca')
     print('2  Aplicar uma vez e guardar backup')
     print('3  Observar e aplicar enquanto a janela estiver aberta')
-    print('4  Desfazer um lote de imagens e catálogo')
+    print('4  Desfazer um lote de imagens, catálogo ou coleções')
     print('5  Validar instalação')
+    print('6  Simular coleções de todos os sistemas')
+    print('7  Aplicar coleções de todos os sistemas com backup')
     print('0  Sair')
     escolha = input('Opção [1] ').strip() or '1'
     if escolha == '0':
+        return None
+    if escolha in ('6', '7'):
+        import colecoes
+
+        print(
+            'Conferindo catálogos e conteúdo de arcade...', flush=True
+        )
+        colecoes.executar(raiz, escolha == '7')
         return None
     if escolha == '4':
         lote = input(

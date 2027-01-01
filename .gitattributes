@@ -3,3 +3,5 @@
 *.sh text eol=lf
 roms/windows/*/*.pc text eol=lf
 shaders/configs/retrodata-*/rendering-defaults.yml text eol=lf
+system/configs/emulationstation/collections/custom-*.cfg text eol=lf
+system/configs/emulationstation/collections/retrodata.json text eol=lf
