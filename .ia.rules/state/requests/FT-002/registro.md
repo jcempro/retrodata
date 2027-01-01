@@ -51,3 +51,5 @@ Chat do desenvolvedor · SHA-256 1f2b2f43bb20dfe38884dab741765025800a10271934b20
 1. Identificar contêineres e coincidências integrais em DATs da versão 44. Estudar conversão e compatibilidade por evidência verificável.
 2. Integrar soluções transitórias sem duplicar ativos. Controlar limites, origem, integridade e falhas. Separar casos incompletos por motivo.
 3. Testar contra amostras reais, revisar com LocalWorker, verificar regressão, reproduzir o pacote e registrar o saldo.
+
+[Resultado do adendo 12 e conferência pendente](arcade-12.md).
