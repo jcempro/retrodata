@@ -146,3 +146,11 @@ Chat do desenvolvedor · SHA-256 a73dd41da8122c48073e2043d14631b5d2aad7dece6cec5
 
 1. Integrar a API ScreenScraper com preferência por caixa 3D, mercado e identidade, sem custos automáticos ou exposição de credenciais. Preservar o fluxo Libretro.
 2. Testar seleção, indisponibilidade, identidade e deduplicação. Orientar credenciais, configuração e uso de todos os scripts e bibliotecas.
+
+### Execução dos adendos 19 e 20
+
+F15 em 1b66f88606. [Instalação pelo Windows](../../../../GUIA-HOMOLOGACAO.md). Protocolo exercitado no WSL com raiz temporária, processo isolado, serviço e sondas simulados. Transferência pelo caminho do SHARE e repetição via canal padrão do SSH simulado, uma reserva, relatório com falhas esperadas do alvo vazio e confirmação de conteúdo em ambos. Testes de restauração e recusa de pacote divergente, arquivo personalizado, falha de ativação e relatório antigo. Pacote local SHA-256 feb2dcc262d13ee922c91c92ed706e2a86c311355f67fc7f402866be3b48eeab. Cliente do Git OpenSSH 10.6p2 disponível. Nome BATOCERA não resolvido na rede. Nenhuma instalação física confirmada.
+
+F16 em 9c5c8a58d6. [Acesso e configuração](../../../../GUIA-SCRAPER.md) e [manual](../../../../GUIA-FERRAMENTAS.md). API2 testada com XML e imagens sintéticos, incluindo cota, mercado, ID, hash, ausência de acesso, preferência por caixa 3D e recuo para 2D. Publicação via Scrapy em cópia isolada com duas referências, um arquivo e um controle. Sem credenciais de desenvolvedor no ambiente. Conferência real do provedor pendente.
+
+Paridade de 177 casos sem omissão. Windows Python 3.14.0 em 47.72 s e Ubuntu WSL2 Python 3.12.3 em 369.06 s. SHA-256 das entradas f0150c179cbac096e8be4503f05009ff441e87ed2b383cb2099deb48cf80e694. Relatórios locais testes-windows.json e testes-linux.json. Nenhum jogo, BIOS, credencial, catálogo ou log privado incluído no Git.

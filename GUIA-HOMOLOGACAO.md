@@ -2,7 +2,48 @@
 
 # Como conferir o mini PC e trazer o diagnóstico para o Windows
 
-Se já fez a instalação, abra **Diagnostico.cmd** na pasta `scripts` do Windows. Para investigar uma falha nova, primeiro repita o problema na TV, volte ao menu e execute o [teste completo](#2-executar-o-teste-completo). Assim o log do último jogo ainda estará disponível.
+Para obter um novo relatório sem usar o terminal do mini PC, abra [Instalar.cmd](scripts/Instalar.cmd). Para copiar apenas o último relatório existente, abra **Diagnostico.cmd** na pasta `scripts` do Windows. Para investigar uma falha nova, primeiro repita o problema na TV, volte ao menu e execute o [teste completo](#2-executar-o-teste-completo). Assim o log do último jogo ainda estará disponível.
+
+## Instalar ou atualizar pelo Windows
+
+Use [Instalar.cmd](scripts/Instalar.cmd) para fazer tudo em uma única execução. O Windows cria o pacote atualizado, conecta por SSH, confere o Batocera 44 de 64 bits, transfere o pacote pelo SHARE, habilita o serviço, executa a homologação completa e traz o diagnóstico. O mini PC continua usando ext4. Nenhum jogo é iniciado. Este procedimento instala o diagnóstico e preserva as preferências de jogo.
+
+### Primeira conexão
+
+1. Ligue os dois computadores na mesma rede de confiança. Deixe o mini PC no menu sem jogos abertos. O serviço SSH do aparelho precisa estar acessível. O instalador não consegue ligar o SSH através de uma conexão ainda inexistente.
+2. Use Python 3.11 a 3.14 e o cliente OpenSSH do Windows ou do Git para Windows. Se já utiliza o scraper, o atalho também reconhece o ambiente privado dele.
+3. Abra o PowerShell na pasta do projeto. Se o aparelho já aceita a sua chave SSH e o Windows já conhece a identidade do servidor, abra **Instalar.cmd** diretamente. Em uma primeira conexão, use o modo interativo abaixo. O cliente SSH pode pedir a confirmação da identidade do aparelho e a senha no próprio Windows. Confira a impressão digital por uma fonte confiável antes de aceitar. Nunca informe senha na linha de comando ou no chat.
+
+```powershell
+.\scripts\Instalar.cmd --interativo
+```
+
+Se o nome BATOCERA não funcionar, substitua o endereço de exemplo pelo IP do mini PC. Use depois o mesmo nome ou IP para o qual confirmou a identidade.
+
+```powershell
+.\scripts\Instalar.cmd --host 192.168.1.50 --interativo
+```
+
+Para rodar sem perguntas no Windows, o servidor deve estar no cadastro de hosts conhecidos do OpenSSH e aceitar uma chave já configurada ou disponível no agente SSH. O instalador não cadastra chaves, não salva a senha e não aceita automaticamente identidades desconhecidas. Se a identidade do servidor mudar, confira o motivo antes de atualizar o cadastro. [Configuração do cliente OpenSSH](https://man.openbsd.org/ssh_config).
+
+### Próximas execuções
+
+Abra **Instalar.cmd** para usar o nome BATOCERA ou execute uma das linhas abaixo. A segunda evita até a tentativa de abrir a pasta compartilhada. Use-a se a rede bloquear SMB ou se o Windows demorar para abrir o SHARE.
+
+```powershell
+.\scripts\Instalar.cmd --host 192.168.1.50
+.\scripts\Instalar.cmd --host 192.168.1.50 --somente-ssh
+```
+
+O serviço **Retrodata44** é habilitado para as próximas inicializações e a habilitação é conferida com a lista de serviços do Batocera. O teste completo roda imediatamente. Não é preciso reiniciar nem selecionar uma opção na TV. [Comandos de serviço do Batocera 44](https://github.com/batocera-linux/batocera.linux/blob/44/package/batocera/core/batocera-scripts/scripts/batocera-services).
+
+O relatório do Windows fica em **`.retrodata-local\batocera44\diagnostico.json`**. Cada nova execução precisa ter um identificador diferente, corresponder ao pacote enviado e passar na conferência de hash. Caso o SHARE falhe ou mostre um log antigo, o instalador solicita o resultado pelo mesmo canal SSH.
+
+- **Serviço habilitado. Log validado** confirma a instalação e a coleta. Ainda podem existir falhas de jogos no relatório. Os códigos 1 e 3 informam o resultado dos testes.
+- **Código 2** indica que a operação não pôde ser confirmada. Confira o IP, a conexão, a identidade SSH, espaço em disco e permissões. Feche o Wine e os jogos. Após uma queda de rede, repita o comando. A cópia anterior no PC pode estar desatualizada.
+- **Reserva da instalação** identifica a cópia anterior do pacote e do serviço quando houve mudança. Um serviço personalizado é preservado. A atualização tenta desfazer a troca se não conseguir habilitar o serviço ou produzir um novo relatório. A habilitação é uma opção separada no Batocera. Para desfazer voluntariamente, use as instruções de restauração no passo 3.
+
+Os passos seguintes explicam o procedimento manual alternativo, os reparos de vídeo opcionais e a leitura do relatório. Não repita a instalação manual após uma instalação automática bem-sucedida.
 
 ## 1. Preparar o aparelho
 

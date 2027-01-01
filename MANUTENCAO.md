@@ -3,6 +3,8 @@
 
 Para manutenção geral, use Python 3.12, Git e PowerShell 7 na raiz. Para o [scraper integrado](#scraper-integrado), use o lançador automático. Execute os testes de coleta no ambiente privado que ele prepara. Feche o EmulationStation, scrapers e sincronizadores antes de aplicar alterações. Mantenha uma cópia externa do acervo. As reservas locais permitem desfazer trocas, mas compartilham o volume de origem.
 
+O [manual de scripts e bibliotecas](GUIA-FERRAMENTAS.md) relaciona as entradas do Windows, os comandos do projeto, as bibliotecas e os testes. Para instalar ou atualizar o diagnóstico pela rede, siga o [guia de homologação](GUIA-HOMOLOGACAO.md).
+
 ## Monitor local e gatilhos
 
 No Windows, abra [Monitorar.cmd](scripts/Monitorar.cmd) com Python disponível no PATH. Deixe a janela aberta enquanto copia ou organiza os arquivos. Use Ctrl+C para encerrar. O monitor fica em primeiro plano e não cria tarefas agendadas. A execução normal é offline. Prepare os catálogos conforme [Arcade por conteúdo](#arcade-por-conteúdo) se o cache estiver ausente.
@@ -219,7 +221,7 @@ O [saldo das 504 entradas](.ia.rules/state/requests/FT-002/arcade-12.md) usa o r
 
 ## Scraper integrado
 
-Comece pelo [guia com exemplos do menu](GUIA-SCRAPER.md). O [Scrapy](https://github.com/scrapy/scrapy) fornece o mecanismo de coleta. A [etapa de processamento de itens](https://docs.scrapy.org/en/latest/topics/item-pipeline.html) valida imagens e encaminha uma entrada temporária a `entrada.comparar` e `entrada.importar`. Os repositórios de imagens são os de [Libretro Thumbnails](https://github.com/libretro-thumbnails/libretro-thumbnails). Não há conta ou API paga.
+Comece pelo [guia com exemplos do menu](GUIA-SCRAPER.md). O [Scrapy](https://github.com/scrapy/scrapy) fornece o mecanismo de coleta. A [etapa de processamento de itens](https://docs.scrapy.org/en/latest/topics/item-pipeline.html) valida imagens e encaminha uma entrada temporária a `entrada.comparar` e `entrada.importar`. O cliente da [API ScreenScraper](https://www.screenscraper.fr/webapi2.php) consulta caixas por ID com credenciais do aplicativo. O [Libretro Thumbnails](https://github.com/libretro-thumbnails/libretro-thumbnails) continua disponível sem conta. Consulte o [guia de acesso e prioridades](GUIA-SCRAPER.md).
 
 No Windows, execute da raiz do projeto. Cada linha é independente. A primeira valida o ambiente. A segunda simula um console. A terceira força nova consulta ao índice. A quarta inicia o modo de aplicação contínua.
 
@@ -240,7 +242,8 @@ Em [config/scraper.json](config/scraper.json), conserve `versao` igual a 1. List
 |---|---|
 | `sistemas` | Ordena o menu e limita os consoles. São aceitos n64, nes, snes, megadrive, psx e ps2. |
 | `mercados` | Prioridade entre regiões declaradas da edição. Ordem inicial br, pt, us, eu, jp, au, wor. |
-| `campos` | `thumbnail` busca a capa em Named_Boxarts e `image` busca a captura em Named_Snaps. Para arquivos novos, mantenha as pastas correspondentes `media/image` e `media/screenshots`. |
+| `screenscraper` | Ativo por padrão. A opção 8 pede os dados do aplicativo e, opcionalmente, da conta. Contato direto por HTTPS, limite de uma consulta por vez e pausa de um segundo entre pedidos. |
+| `campos` | `thumbnail` permite procurar a caixa 3D, a capa 2D e depois Named_Boxarts e `image` busca a captura em Named_Snaps. Para arquivos novos, mantenha as pastas correspondentes `media/image` e `media/screenshots`. |
 | `limite` | De 1 a 500 imagens de origem distintas por sistema por rodada. Padrão 30. |
 | `dias_cache` | De 0 a 90 dias de validade do índice. Padrão 7. A opção `--atualizar` renova o índice e preserva os campos preenchidos. |
 | `intervalo` | De 60 a 86400 segundos entre verificações de catálogo e configuração. Padrão 180. |

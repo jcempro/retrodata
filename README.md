@@ -3,6 +3,12 @@
 
 Configuração, catálogos e ferramentas para manter um acervo Batocera em português. O repositório reúne dados de usuário e scripts de preparação. Para jogar, é preciso uma instalação compatível, com os jogos, mídias e BIOS apropriados disponíveis localmente.
 
+## Começar pelo Windows
+
+- [Instalar ou atualizar o diagnóstico do mini PC](GUIA-HOMOLOGACAO.md) usando [Instalar.cmd](scripts/Instalar.cmd).
+- [Obter caixas 3D e configurar o acesso ao ScreenScraper](GUIA-SCRAPER.md) na opção **8** de [Scraper.cmd](scripts/Scraper.cmd).
+- [Consultar todos os scripts e bibliotecas](GUIA-FERRAMENTAS.md) por tarefa, configuração e efeito nos arquivos.
+
 ## Primeira conferência
 
 Abra a raiz com Git e PowerShell. Para contar as entradas dos catálogos presentes sem iniciar jogos nem alterar arquivos, execute o exemplo testado com PowerShell 7.7.
