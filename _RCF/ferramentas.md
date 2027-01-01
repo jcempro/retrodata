@@ -36,7 +36,7 @@ A descrição do fluxo identifica o código observado. Os requisitos numerados d
 
 ## Outros instrumentos
 
-**F09.** O utilitário local versionado `roms/fbneo/rename.neogeo.ps1` DEVE ficar fora da normalização de conjuntos dependentes de nome curto. Recebe `-Sufixo` e `-DiretorioBase` (padrão atual), percorre ZIP, 7z, CP2 e MVS, testa permissão com arquivo temporário e não sincroniza XML. A divergência entre `-Confirmar` e `$Confirm` impede confiar na confirmação. Até a simulação testa escrita. [PENDENTE-CODIGO]
+**F09.** O utilitário local versionado `roms/fbneo/rename.neogeo.ps1` DEVE ficar fora da normalização de conjuntos dependentes de nome curto. Recebe `-Sufixo` e `-DiretorioBase` (padrão atual), percorre ZIP, 7z, CP2 e MVS, testa permissão com arquivo temporário e não sincroniza XML. A divergência entre `-Confirmar` e `$Confirm` impede confiar na confirmação. Até a simulação testa escrita. [794cb86]
 
 **F10.** `roms/utilitários-conversor/` DEVE permanecer ferramenta externa. O lote `CUE-GDI-ISO to CHD.bat` busca CUE, GDI e ISO recursivamente e chama `chdman createcd` com saída pelo nome-base no diretório corrente. Verificar tipo de disco, comando compatível, todas as pistas e colisão entre subpastas antes do uso. `namDHC.exe` e seu INI guardam preferências locais. `PSX2PSP` contém recursos para PBP. Saída autorizada DEVE ser separada, validada por leitura e teste no alvo, sem substituir a entrada. Não executar em massa nem adotar caminhos absolutos do INI. [PENDENTE-CODIGO]
 
@@ -66,4 +66,4 @@ A descrição do fluxo identifica o código observado. Os requisitos numerados d
 
 ## Reutilização no Git · FT-002, adendo 22
 
-**F18.** O Git DEVE rastrear scripts próprios, configurações portáveis, catálogos ativos, listas, categorias, encaminhadores e mapas de integridade válidos do projeto. A admissão em roms DEVE usar uma lista permitida por função e caminho. O controle anterior ao commit DEVE acusar ausências e bloquear jogos de qualquer extensão, BIOS, músicas, vídeos, relatórios privados e cópias de segurança, inclusive em inclusão forçada. Preservar as imagens já rastreadas e a suspensão de leitura do ID 81459. [PENDENTE-CODIGO]
+**F18.** O Git DEVE rastrear scripts próprios, configurações portáveis, catálogos ativos, listas, categorias, encaminhadores e mapas de integridade válidos do projeto. A admissão em roms DEVE usar uma lista permitida por função e caminho. O controle anterior ao commit DEVE acusar ausências e bloquear jogos de qualquer extensão, BIOS, músicas, vídeos, relatórios privados e cópias de segurança, inclusive em inclusão forçada. Preservar as imagens já rastreadas e a suspensão de leitura do ID 81459. [794cb86]

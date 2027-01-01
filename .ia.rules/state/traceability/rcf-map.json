@@ -430,13 +430,13 @@
       "artifacts": [
         "roms/fbneo/rename.neogeo.ps1"
       ],
-      "commit": "",
+      "commit": "e3a03cc3a8b92c490bbd3d41a341a9879794cb86",
       "ft": "FT-002",
       "id": "cf1d41b3a147c0be9fce4c0c",
       "line": 39,
       "rcf": "_RCF/ferramentas.md",
       "sentenceSha256": "0eaa48e05c33b6162be40d8784d3fb71f9b99bb09080ae2569295eeb0eb77129",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
@@ -569,13 +569,13 @@
         ".githooks/pre-commit",
         ".gitignore"
       ],
-      "commit": "",
+      "commit": "e3a03cc3a8b92c490bbd3d41a341a9879794cb86",
       "ft": "FT-002",
       "id": "12c9f9ff7ca30e09a9432f83",
       "line": 69,
       "rcf": "_RCF/ferramentas.md",
       "sentenceSha256": "6b8bbbd5a6de597214346b0efc05f629bf4edd3379fdb27d8af331c4de4df359",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
