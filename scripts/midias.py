@@ -63,6 +63,13 @@ def arquivos(pasta):
                     yield './' + p.relative_to(pasta).as_posix(), st.st_size
 
 
+def prioridade(n, h, refs, pasta, rastreados=None):
+    """Critério comum de sobrevivência no inventário e na entrada."""
+    canonico = Path(n).stem.upper().endswith('-' + h[-12:].upper())
+    local = rastreados is not None and (pasta / n) not in rastreados
+    return local, not canonico, -refs[n], len(n), n
+
+
 def planejar(pasta, catalogo, eventos, formatos=False, inventario=False, rastreados=None):
     """Devolve remapeamentos, correções de extensão e candidatos a reserva.
 
@@ -122,15 +129,7 @@ def planejar(pasta, catalogo, eventos, formatos=False, inventario=False, rastrea
             mudancas[nome] = destino
             continue
 
-        def ordem(n):
-            """Prefere nome com o sufixo do conteúdo e mais vínculos estáveis."""
-            canonico = Path(n).stem.upper().endswith('-' + h[-12:].upper())
-            # Um vínculo já disponível no Git não pode passar a depender
-            # exclusivamente de um arquivo ignorado em outra instalação.
-            local = rastreados is not None and (pasta / n) not in rastreados
-            return local, not canonico, -refs[n], len(n), n
-
-        manter = min(ativos, key=ordem)
+        manter = min(ativos, key=lambda n: prioridade(n, h, refs, pasta, rastreados))
         for nome, _, _ in grupo:
             if nome == manter:
                 continue

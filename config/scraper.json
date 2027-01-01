@@ -1,0 +1,27 @@
+{
+  "versao": 1,
+  "sistemas": [
+    "n64",
+    "nes",
+    "snes",
+    "megadrive",
+    "psx",
+    "ps2"
+  ],
+  "mercados": [
+    "br",
+    "pt",
+    "us",
+    "eu",
+    "jp",
+    "au",
+    "wor"
+  ],
+  "campos": [
+    "thumbnail"
+  ],
+  "limite": 30,
+  "dias_cache": 7,
+  "intervalo": 180,
+  "ajustes": []
+}
