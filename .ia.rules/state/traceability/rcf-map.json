@@ -428,15 +428,14 @@
     },
     {
       "artifacts": [
-        "roms/NormalizaNomesROMs.ps1",
         "roms/fbneo/rename.neogeo.ps1"
       ],
       "commit": "",
       "ft": "FT-002",
-      "id": "d2c34039f2189e2949ff1b8f",
+      "id": "cf1d41b3a147c0be9fce4c0c",
       "line": 39,
       "rcf": "_RCF/ferramentas.md",
-      "sentenceSha256": "0b3ecbfad6bfdb0bf1650565054745eef0aac543be46cf1096907879d26def9f",
+      "sentenceSha256": "0eaa48e05c33b6162be40d8784d3fb71f9b99bb09080ae2569295eeb0eb77129",
       "state": "pending",
       "syncCommit": ""
     },
@@ -562,6 +561,21 @@
       "rcf": "_RCF/ferramentas.md",
       "sentenceSha256": "a9baeb4c4f8a80dbbd8e31a1c0270cf7b172d40f27e5e7eac1b111850d06c076",
       "state": "synchronized",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        ".githooks/conferir.py",
+        ".githooks/pre-commit",
+        ".gitignore"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "12c9f9ff7ca30e09a9432f83",
+      "line": 69,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "6b8bbbd5a6de597214346b0efc05f629bf4edd3379fdb27d8af331c4de4df359",
+      "state": "pending",
       "syncCommit": ""
     },
     {
