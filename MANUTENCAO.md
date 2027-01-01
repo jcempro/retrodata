@@ -204,6 +204,26 @@ A montagem admite até cinco fontes e 256 MiB de conteúdo resultante. Cada comp
 
 O [saldo das 504 entradas](.ia.rules/state/requests/FT-002/arcade-12.md) usa o retrato local `.retrodata-local/base-504.json` do relatório anterior à recomposição. Na ausência desse arquivo, a exportação repete a primeira passagem e exige o SHA-256 da base original. Com os catálogos em cache e a mesma biblioteca, gere o CSV com `python -B -X utf8 scripts/saldo_arcade.py --exportar`. Após gerar o pacote, execute o mesmo comando sem `--exportar` para conferir arquivos, rotas, dependências e CSV em leitura. A coluna de comparação mostra ausências no ZIP individual, inclusive chips comuns de pai ou BIOS. O nome mais próximo é uma pista de investigação. Use o DAT do núcleo instalado para confirmar a variante antes de fornecer componentes. A presença de um arquivo CHD exige verificar também a edição e o SHA-1 do disco.
 
+### Como recuperar apenas as pendências
+
+Quando a biblioteca e o catálogo continuam os mesmos e você quer aproveitar as rotas já conferidas, feche o monitor e abra o PowerShell na raiz do projeto. Use os três comandos abaixo em ordem.
+
+```powershell
+python -B -X utf8 scripts/saldo_arcade.py
+python -B -X utf8 scripts/saldo_arcade.py --regularizar
+python -B -X utf8 scripts/saldo_arcade.py
+```
+
+O primeiro comando verifica o pacote e o relatório existentes. Em caso de divergência, confira se os arquivos locais pertencem à mesma biblioteca. Se apenas o instalador estiver desatualizado, use `python -B -X utf8 scripts/arcade.py --pacote`. O segundo comando procura novas combinações em arquivos locais, testa as montagens e atualiza mapa, relatório, pacote e CSV com proteção contra falha na gravação. O terceiro confere a entrega. Uma nova execução deve manter as associações já aprovadas. O comando não remove originais nem grava uma segunda coleção de jogos.
+
+A recuperação incremental depende do retrato local de 504 entradas, de `rotas-44.json` e das referências verificadas. Os arquivos privados ficam em `.retrodata-local`. Em um novo clone, use o mapa versionado com os arquivos correspondentes. Se o acervo mudou ou ainda não há referências, siga a reconstrução com `--baixar` descrita acima. A opção `--regularizar` usa só o cache local.
+
+Abra `.retrodata-local/arcade-504.csv` no PC que gerou o relatório e filtre a coluna **Grupo**. **Padrão** indica uma montagem para um núcleo previsto no mini PC. **Condicional** exige verificar se o núcleo opcional e seu arquivo de informações estão instalados. **Pendente** indica que falta comprovar uma edição completa. O campo **Diagnóstico** ajuda a localizar chips. Uma indicação por nome precisa ser confirmada no DAT antes de associar outro arquivo. Em caso de CRC inválido, mantenha o original e use uma cópia íntegra para a conferência.
+
+Os contêineres CP2 podem trazer os ZIPs do clone e do pai. O programa aceita apenas a edição indicada quando há dois ZIPs. Os bancos gráficos podem ter metades invertidas ou distribuídas em dois chips. Toda transformação precisa satisfazer a tabela de destino. Para conjuntos divididos, o clone precisa apresentar os chips exclusivos da edição. Na placa Crystal, o MAME escolhe uma das BIOS alternativas. O programa considera a padrão do DAT ou a primeira da lista se o driver não declarou uma padrão.
+
+Consulte o [resultado da revisão](.ia.rules/state/requests/FT-002/arcade-23.md). Para transferir a atualização, siga o [guia de instalação e homologação](GUIA-HOMOLOGACAO.md). O teste local de montagem não comprova partida, som, controles ou desempenho no equipamento.
+
 ### Aceite no equipamento
 
 - Em cada TV, desligue zoom e overscan, use o modo de jogo, confirme 1080p e verifique a frequência negociada. Em Area 51, confira a imagem inteira, centrada e sem moldura. Repita com um título vertical, um 4:3 e um 16:9.

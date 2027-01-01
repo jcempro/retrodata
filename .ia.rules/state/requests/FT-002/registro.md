@@ -190,3 +190,7 @@ Chat do desenvolvedor · SHA-256 cac1ab58a9b0d4d126c47c50e9789214a7914f29996cf33
 1. Fixar o saldo de 255 e comparar conjuntos e doadores por componentes nas referências da versão 44.
 2. Ensaiar conversão e compatibilidade com prova integral de variante, dependências, CRC e hashes disponíveis. Conservar arquivos, rotas existentes e uma receita por origem.
 3. Verificar montagem no código do alvo, repetibilidade, regressões, saldo e LocalWorker em leitura. Distinguir homologação em hardware. Documentar e sincronizar dev.
+
+### Execução do adendo 23
+
+[Resultado e evidência](arcade-23.md). A03 incorporado em e2d402728e e sincronizado em 8b9fbbfbe3. Das 255 entradas revistas, 19 tiveram montagem comprovada em núcleos padrão e 17 em núcleos opcionais. Os 219 casos sem prova permanecem pendentes. Todas as 983 rotas e 273 receitas anteriores permanecem iguais. A prova de preparação local das 36 entradas distinguiu 34 conjuntos e verificou a limpeza. Não houve partida no aparelho. Testes focados em Windows e WSL, 84 por ambiente, mais Ruff.

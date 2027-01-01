@@ -66,7 +66,7 @@ Confira `.retrodata-local/scraper-<sistema>.txt`. O JSON correspondente contém 
 | `automatizar.py` | Sem argumentos simula. `--aplicar` processa uma vez. `--forcar` solicita revalidação. `--observar --aplicar` monitora. `--intervalo 90` e `--estabilizar 5` são tempos em segundos, com mínimos de 15 e 1. |
 | `arcade.py` | `--testar` lê os arquivos de arcade, `--jsonl` detalha por linha, `--baixar` obtém referências públicas. `--rotas --recompor` confere alternativas. Acrescentar `--publicar` grava o mapa. `--pacote` é usado sozinho para gerar o instalador com o mapa já publicado. |
 | `recompor.py` | Módulo de conversões temporárias do arcade. Usa [arcade-opcionais-44.json](config/arcade-opcionais-44.json). O [fragmento de compilação](config/arcade-44.local.common) é opcional e não instala núcleos no SSD. |
-| `saldo_arcade.py` | Confere as pendências. `--exportar` grava a relação de referência para revisão. |
+| `saldo_arcade.py` | Confere as pendências. `--exportar` grava o CSV. [Recuperar somente as pendências](MANUTENCAO.md#como-recuperar-apenas-as-pendências) com `--regularizar` mantém as rotas já aprovadas. |
 | `psx_ccd.py` | Confere o conjunto CCD, IMG e SUB. `--preparar` gera uma cópia separada com hashes, sem publicar o jogo. |
 | `verificar_44.py` | Sem argumentos mostra a auditoria local. `--detalhes` amplia o relatório. Usa [bios-44.json](config/bios-44.json) para as comparações de BIOS. |
 | `windows_pc.py` | `--detalhes --excluir-id 81459` verifica os vínculos do Windows mantendo a suspensão. `--iniciar-vazios` grava mapas vazios preexistentes com reserva. Divergências devem ser investigadas. |

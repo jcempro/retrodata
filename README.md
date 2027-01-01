@@ -52,7 +52,7 @@ Abra [Monitorar.cmd](scripts/Monitorar.cmd) para acompanhar o arcade e conferir 
 
 ## TV e arcade
 
-O [perfil do miniPC para Batocera 44](MANUTENCAO.md#tv-e-arcade-no-batocera-44) limita a saída a Full HD, conserva a proporção e seleciona filtros em jogos 2D. O instalador local inclui a ponte de arcade por conteúdo. Confira a simulação antes de aplicar e guarde o ID de reversão. A [verificação inicial](.ia.rules/state/requests/FT-002/tv-arcade.md) e o [saldo das 504 entradas](.ia.rules/state/requests/FT-002/arcade-12.md) separam as rotas padrão das que exigem núcleos adicionais e dos testes nas TVs.
+O [perfil do miniPC para Batocera 44](MANUTENCAO.md#tv-e-arcade-no-batocera-44) limita a saída a Full HD, conserva a proporção e seleciona filtros em jogos 2D. O instalador local inclui a ponte de arcade por conteúdo. Confira a simulação antes de aplicar e guarde o ID de reversão. A [verificação inicial](.ia.rules/state/requests/FT-002/tv-arcade.md), o [saldo das 504 entradas](.ia.rules/state/requests/FT-002/arcade-12.md) e a [revisão das 255 pendências](.ia.rules/state/requests/FT-002/arcade-23.md) separam as rotas padrão das que exigem núcleos adicionais e dos testes nas TVs.
 
 ## Windows
 
