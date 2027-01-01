@@ -2,21 +2,43 @@
 # MPL-2.0 https://www.mozilla.org/MPL/2.0/ · Sem garantia.
 """Segunda passagem de arcade. Nenhuma alteração no acervo."""
 
+import errno
 import hashlib
 import json
 import re
 import subprocess
 import tempfile
+import time
 import zipfile
 import zlib
 from collections import defaultdict
+from contextlib import contextmanager
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
 from catalogo import exigir, filho
 from midias import digest
 
+FBA_BASE = (
+    'https://raw.githubusercontent.com/libretro/fbalpha2012/'
+    '0ce31536bef3162fe7e69ff5f555334ec4913cef/svn-current/trunk/src/burn/drv/'
+)
+FBA_EXTRAS = {
+    'd_sailormn.cpp': (
+        '5c795952da3472e551f4126e5e026bdc19bd5f2a7d4339ed7c94563780b06502',
+        FBA_BASE + 'cave/d_sailormn.cpp',
+    ),
+    'd_blktiger.cpp': (
+        '37bba5aba64db78c38161396a7578210361336d6fac8c44a9fb2445ddcb36c07',
+        FBA_BASE + 'pre90s/d_blktiger.cpp',
+    ),
+    'fbang.cpp': (
+        'a8664abe472ffba0e82852ce939efda65899ad846e964bfeeb823de5b5d823de',
+        FBA_BASE + 'neogeo/d_neogeo.cpp',
+    ),
+}
 EXTRAS = {
+    **FBA_EXTRAS,
     'mame0289lx.zip': (
         'd5d8f40223aef8afddbb846c003402d4e348d07d3a867e6686267895ddbd2817',
         'https://github.com/mamedev/mame/releases/download/mame0289/mame0289lx.zip',
@@ -109,6 +131,22 @@ def maquinas(p):
                 g.clear()
 
 
+def bios_padrao(g, registros):
+    """Sem padrão explícito, o MAME usa a primeira BIOS."""
+    opcoes = g.findall('biosset')
+    if not opcoes:
+        return registros
+    padroes = [b for b in opcoes if b.get('default') == 'yes']
+    if len(padroes) > 1:
+        return []
+    escolha = (padroes or opcoes)[0].get('name')
+    if not escolha or not any(
+        r.get('bios') == escolha for r in registros
+    ):
+        return []
+    return [r for r in registros if r.get('bios') in (None, escolha)]
+
+
 def atual(p, disponiveis, raiz=None):
     """Recusa CHDs e dispositivos externos sem prova de firmware."""
     dev = set()
@@ -155,7 +193,7 @@ def atual(p, disponiveis, raiz=None):
         ):
             continue
         itens = []
-        for r in registros:
+        for r in bios_padrao(g, registros):
             if (
                 r.get('optional') == 'yes'
                 or r.get('status') == 'nodump'
@@ -291,8 +329,40 @@ def antigos(dat, op, aux=None):
                 yield nome, aux.get(dep, dep), itens
 
 
-def tabelas(raiz, refs, disponiveis, obter_dat):
+def bios_fba(raiz):
+    """Confere quatro membros obrigatórios do Neo Geo 2012."""
+    try:
+        p = filho(raiz, 'bios/neogeo.zip')
+        with zipfile.ZipFile(p) as z:
+            for nome, crc in (
+                ('asia-s3.rom', 0x91B64BE3),
+                ('sm1.sm1', 0x94416D67),
+                ('sfix.sfix', 0xC2EA0CFD),
+                ('000-lo.lo', 0x5A86CFF2),
+            ):
+                m = z.getinfo(nome)
+                if m.file_size != 131072 or m.CRC != crc:
+                    return False
+                z.read(m)
+        return True
+    except FALHAS:
+        return False
+
+
+def fba_extra(raiz, nome, p):
+    """Só inclui placas verificadas, sem ignorar BIOS de cartucho."""
+    neo = nome == 'fbang.cpp'
+    if neo and not bios_fba(raiz):
+        return
+    for tag, _, itens in fba(p.read_text('latin1')):
+        if not neo or tag == 'diggerma':
+            yield tag, 'neogeo' if neo else None, itens
+
+
+def tabelas(raiz, refs, disponiveis, obter_dat, pais=None):
     """Mantém preferência por núcleos da imagem padrão x86_64."""
+    if pais is None:
+        pais = {}
     perfil = json.loads(
         filho(raiz, 'config/arcade-opcionais-44.json').read_bytes()
     )
@@ -318,6 +388,7 @@ def tabelas(raiz, refs, disponiveis, obter_dat):
         'imame4all',
         'fbalpha',
     ]:
+        pais.clear()
         if core == 'mame':
             if 'mame0289lx.zip' in refs:
                 yield (
@@ -326,8 +397,19 @@ def tabelas(raiz, refs, disponiveis, obter_dat):
                 )
         elif core == 'fbalpha':
             for nome, p in refs.items():
-                if nome.endswith('.cpp'):
-                    yield core, fba(p.read_text('latin1'))
+                pais.clear()
+                if nome in FBA_EXTRAS:
+                    yield core, fba_extra(raiz, nome, p)
+                elif nome.endswith('.cpp'):
+                    texto = p.read_text('latin1')
+                    pais.update(
+                        re.findall(
+                            r'struct BurnDriver \w+ = \{\s*'
+                            r'"(\w+)",\s*"(\w+)"',
+                            texto,
+                        )
+                    )
+                    yield core, fba(texto)
         else:
             op = perfil['opcionais'] if core == 'fbneo' else {}
             import retrodata_arcade as rt
@@ -337,6 +419,11 @@ def tabelas(raiz, refs, disponiveis, obter_dat):
                 suportes(raiz, dat, rt)
                 if core == 'mame078plus'
                 else {}
+            )
+            pais.update(
+                (g.get('name'), g.get('cloneof'))
+                for g in dat.findall('game')
+                if g.get('cloneof')
             )
             yield core, antigos(dat, op, aux)
 
@@ -442,7 +529,254 @@ def ler(p, rt):
         }
 
 
-def recuperar(raiz, rel, mapa, neo, doador, refs, obter_dat, listar7):
+def split_integro(p, entrada, exclusivos, precisa, core):
+    """Exige os chips exclusivos e recusa sobras conflitantes."""
+    if not exclusivos or not exclusivos <= entrada:
+        return False
+    with zipfile.ZipFile(p) as z:
+        pares = {
+            m.filename.lower()
+            for m in z.infolist()
+            if (m.file_size, f'{m.CRC:08x}') in entrada & precisa
+        }
+        for m in z.infolist():
+            if m.is_dir() or (m.file_size, f'{m.CRC:08x}') in precisa:
+                continue
+            nome = m.filename.lower()
+            if nome.endswith(('.html', '.txt', '.nfo', '.diz')):
+                continue
+            # Arquivos auxiliares CPS2 não substituem os programas.
+            if (
+                core == 'fbalpha'
+                and 'x.' in nome
+                and nome.replace('x.', '.') in pares
+            ):
+                continue
+            return False
+    return True
+
+
+def variantes_split(
+    raiz, core, pais, completos, indice, dados, pendentes
+):
+    """A diferença entre o clone e o pai vem do mesmo DAT."""
+    propostas = defaultdict(list)
+    for tag, op in completos.items():
+        pai = completos.get(pais.get(tag))
+        if not pai or pai[1] != op[1]:
+            continue
+        unicos = op[3] - pai[3]
+        if not unicos:
+            continue
+        for n in indice.get(max(unicos), set()) & pendentes:
+            if op[3] <= dados[n] or not unicos <= dados[n]:
+                continue
+            try:
+                p = filho(raiz, 'roms/fbneo/' + n.removeprefix('./'))
+                if split_integro(p, dados[n], unicos, op[3], core):
+                    propostas[n].append(op)
+            except FALHAS:
+                continue
+    return {n: ops for n, ops in propostas.items() if len(ops) == 1}
+
+
+def alternativas(
+    raiz,
+    refs,
+    obter_dat,
+    pendentes,
+    nomes,
+    dados,
+    origens,
+    neo,
+    doador,
+    faltas,
+):
+    """Tenta conjuntos diretos antes de converter bancos."""
+    indice = defaultdict(set)
+    por_nome = defaultdict(set)
+    for n in pendentes:
+        por_nome[nomes[n]].add(n)
+        for k in dados[n]:
+            if k[0] >= 1024:
+                indice[k].add(n)
+    disponiveis = set(origens)
+    proximos = defaultdict(list)
+    pais = {}
+    for core, jogos in tabelas(
+        raiz, refs, disponiveis, obter_dat, pais
+    ):
+        completos = {}
+        candidatos = defaultdict(list)
+        for tag, dep, itens in jogos:
+            usa_bios = core in ('fbneo', 'fbalpha')
+            if (
+                not re.fullmatch('[a-z0-9_+-]{1,64}', tag)
+                or dep == 'neogeo'
+                and not (neo if usa_bios else doador)
+            ):
+                continue
+            precisa = {tuple(r[1:3]) for r in itens}
+            if len(precisa) < 2:
+                continue
+            ausentes = precisa - disponiveis
+            chave = tuple(itens[0][1:3])
+            opcao = (tag, dep, itens, precisa)
+            if not ausentes and pais:
+                completos[tag] = opcao
+            # DATs antigos podem ordenar por nome e começar pela PROM.
+            # Só completar por essa via com o identificador exato e
+            # todos os chips maiores presentes na própria origem.
+            for n in por_nome.get(tag, ()):
+                if n not in pendentes:
+                    continue
+                fora = precisa - dados[n]
+                if ausentes and len(precisa & dados[n]) >= 2:
+                    faltas.setdefault(n, []).append(
+                        (
+                            len(ausentes),
+                            core,
+                            tag,
+                            [
+                                r[0]
+                                for r in itens
+                                if tuple(r[1:3]) in ausentes
+                            ],
+                        )
+                    )
+                if (
+                    not ausentes
+                    and chave not in dados[n]
+                    and len(precisa & dados[n]) >= 3
+                    and all(k[0] <= 256 for k in fora)
+                ):
+                    candidatos[n].append(opcao)
+            # Indexar por qualquer chip grande evita supor que o
+            # primeiro seja o programa, inclusive em DATs alfabéticos.
+            vistos = set()
+            for k in precisa:
+                vistos.update(indice.get(k, ()))
+            for n in vistos & pendentes:
+                proprio = dados[n]
+                if (
+                    not ausentes
+                    and chave in proprio
+                    and (
+                        nomes[n] == tag
+                        or all(k[0] <= 256 for k in precisa - proprio)
+                    )
+                ):
+                    candidatos[n].append(opcao)
+                else:
+                    comuns = len(precisa & proprio)
+                    if (
+                        comuns >= 2
+                        and comuns * 2 >= len(precisa)
+                        and precisa - proprio
+                    ):
+                        proximos[n].append((core, opcao))
+        yield core, candidatos, {}, False
+        splits = variantes_split(
+            raiz, core, pais, completos, indice, dados, pendentes
+        )
+        yield core, splits, {}, True
+    # A conversão nunca empresta dados de outra revisão. O mesmo
+    # algoritmo do alvo confere chips antes de propor uma montagem.
+    import retrodata_arcade as rt
+
+    for n in sorted(pendentes & proximos.keys()):
+        ops = proximos[n]
+        tamanhos = {k[0] for k in dados[n]}
+        ops = [
+            (c, op)
+            for c, op in ops
+            if all(
+                t in tamanhos or t * 2 in tamanhos
+                for t, _ in op[3] - dados[n]
+            )
+        ]
+        if not ops:
+            continue
+        falta = set().union(*(op[3] for _, op in ops)) - dados[n]
+        try:
+            p = filho(raiz, 'roms/fbneo/' + n.removeprefix('./'))
+            ampliado = dados[n] | {
+                rt.crc(b) for b in rt.ajustados(p, falta)
+            }
+        except FALHAS:
+            continue
+        integrais = defaultdict(list)
+        for core, op in ops:
+            if op[3] <= ampliado:
+                integrais[core].append(op)
+        for core, lista in integrais.items():
+            if n in pendentes:
+                yield core, {n: lista}, {n: ampliado}, False
+
+
+def limpar_temporario(pasta):
+    """Tolera atraso de exclusão no Windows e no WSL sobre exFAT."""
+    try:
+        pasta.cleanup()
+        return
+    except OSError as erro:
+        if erro.errno != errno.ENOTEMPTY and getattr(
+            erro, 'winerror', None
+        ) not in (5, 145):
+            raise
+    # A limpeza normal já removeu os arquivos. Nunca apague uma
+    # entrada nova durante as tentativas de remover diretórios vazios.
+    p = Path(pasta.name)
+    for espera in (0.1, 0.3, 0.6, 1.5, 2.5, 4):
+        time.sleep(espera)
+        try:
+            if p.is_symlink():
+                raise ValueError('temporário substituído')
+            for q in reversed(list(p.rglob('*'))):
+                if q.is_dir() and not q.is_symlink():
+                    q.rmdir()
+            p.rmdir()
+            return
+        except OSError:
+            if not p.exists():
+                return
+    raise OSError('temporário ainda ocupado', str(p))
+
+
+@contextmanager
+def temporario(raiz):
+    pasta = tempfile.TemporaryDirectory(dir=raiz / '.retrodata-local')
+    try:
+        yield Path(pasta.name)
+    finally:
+        limpar_temporario(pasta)
+
+
+def filtrar_cp2(p, tag, opcoes):
+    """O ZIP pai não autoriza trocar a edição declarada."""
+    with p.open('rb') as f:
+        cab = f.read(264)
+        if cab[:4] != b'CP2\0':
+            return opcoes
+        f.seek(int.from_bytes(cab[260:], 'little'), 1)
+        pai = f.read(256).split(b'\0', 1)[0]
+    if pai in (b'', b'cache', b'rominfo'):
+        return opcoes
+    return [op for op in opcoes if op[0] == tag]
+
+
+def recuperar(
+    raiz,
+    rel,
+    mapa,
+    neo,
+    doador,
+    refs,
+    obter_dat,
+    listar7,
+    *,
+    somente_saldo=False,
+):
     """Ensaia a montagem dos candidatos com a rotina do alvo."""
     import retrodata_arcade as rt
 
@@ -455,7 +789,9 @@ def recuperar(raiz, rel, mapa, neo, doador, refs, obter_dat, listar7):
             if p.suffix.lower() == '.7z' or 'CRC inválido' in str(v):
                 continue
             nomes[n], dados[n] = ler(p, rt)
-            if isinstance(v, str) or v[0] == 'imame4all':
+            if isinstance(v, str) or (
+                not somente_saldo and v[0] == 'imame4all'
+            ):
                 pendentes.add(n)
             if v == 'formato CP2':
                 hashes[digest(p)] = n
@@ -473,57 +809,44 @@ def recuperar(raiz, rel, mapa, neo, doador, refs, obter_dat, listar7):
     emitidas = {}
     fontes_sha = {}
     faltas = {}
-    indice = defaultdict(set)
-    for n in pendentes:
-        for k in dados[n]:
-            indice[k].add(n)
-    disponiveis = set(origens)
-    for core, jogos in tabelas(raiz, refs, disponiveis, obter_dat):
-        candidatos = defaultdict(list)
-        for tag, dep, itens in jogos:
-            if (
-                not re.fullmatch('[a-z0-9_+-]{1,64}', tag)
-                or dep == 'neogeo'
-                and not (neo if core == 'fbneo' else doador)
-            ):
-                continue
-            precisa = {tuple(r[1:3]) for r in itens}
-            if len(precisa) < 2:
-                continue
-            ausentes = precisa - disponiveis
-            if ausentes:
-                # Só diagnostica ausências para nomes exatos.
-                for n in indice.get(tuple(itens[0][1:3]), ()):
-                    if n in pendentes and nomes[n] == tag:
-                        faltas.setdefault(n, []).append(
-                            (
-                                len(ausentes),
-                                core,
-                                tag,
-                                [
-                                    r[0]
-                                    for r in itens
-                                    if tuple(r[1:3]) in ausentes
-                                ],
-                            )
-                        )
-                continue
-            for n in indice.get(tuple(itens[0][1:3]), ()):
-                if n in pendentes and (
-                    nomes[n] == tag
-                    or all(k[0] <= 256 for k in precisa - dados[n])
-                ):
-                    candidatos[n].append((tag, dep, itens, precisa))
+    for core, candidatos, conversoes, split in alternativas(
+        raiz,
+        refs,
+        obter_dat,
+        pendentes,
+        nomes,
+        dados,
+        origens,
+        neo,
+        doador,
+        faltas,
+    ):
         for n, ops in sorted(candidatos.items()):
             if core not in PADRAO and not isinstance(rel[n], str):
                 continue
-            selecionado = identificar(nomes[n], dados[n], ops)
+            ops = filtrar_cp2(filho(pasta, n), nomes[n], ops)
+            if not ops:
+                continue
+            proprio = conversoes.get(n, dados[n])
+            selecionado = (
+                ops[0]
+                if split
+                else identificar(nomes[n], proprio, ops)
+            )
+            if not selecionado and len(ops) == 1:
+                op = ops[0]
+                if (
+                    op[0] == nomes[n]
+                    and len(op[3] & proprio) >= 3
+                    and all(k[0] <= 256 for k in op[3] - proprio)
+                ):
+                    selecionado = op
             if not selecionado:
                 continue
             tag, dep, itens, precisa = selecionado
             try:
                 principal = filho(pasta, n)
-                outros = completar(precisa, dados[n], origens)
+                outros = completar(precisa, proprio, origens)
                 fontes = []
                 for caminho in [n, *outros]:
                     arq = filho(pasta, caminho)
@@ -536,9 +859,7 @@ def recuperar(raiz, rel, mapa, neo, doador, refs, obter_dat, listar7):
                         ]
                     )
                 receita = [core, tag, fontes, itens]
-                with tempfile.TemporaryDirectory(
-                    dir=raiz / '.retrodata-local'
-                ) as t:
+                with temporario(raiz) as t:
                     rt.montar(
                         pasta,
                         principal,

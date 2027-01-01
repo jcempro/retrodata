@@ -1,6 +1,6 @@
 # JeanCarloEM · https://github.com/jcempro/retrodata · RCF.md
 # MPL-2.0 https://www.mozilla.org/MPL/2.0/ · Sem garantia.
-"""FT-002. Exportação ou conferência do saldo em leitura."""
+"""FT-002. Conferência, exportação e recuperação incremental."""
 
 import argparse
 import csv
@@ -226,28 +226,15 @@ def csv_saldo(raiz, inicial, atual):
     return buf.getvalue().encode('utf-8-sig')
 
 
-def validar(raiz, inicial, atual):
+def validar(raiz, inicial, atual, *, candidato=None):
     """Confere pacote, fontes, catálogo, relatório e hashes."""
     p = filho(raiz, LOCAL + 'retrodata44.pyz')
-    arquivos = {'__main__.py': ES + 'perfil_tv.py'}
-    for nome in (
-        'arcade-44.json',
-        'es_systems_retrodata_arcade.cfg',
-        'retrodata_arcade.py',
-    ):
-        arquivos[ES + nome] = ES + nome
-    with zipfile.ZipFile(p) as z:
-        exigir(
-            sorted(z.namelist()) == sorted(arquivos),
-            'itens inesperados',
-        )
-        for alvo, origem in arquivos.items():
-            b = (
-                filho(raiz, origem)
-                .read_bytes()
-                .replace(b'\r\n', b'\n')
-            )
-            exigir(z.read(alvo) == b, alvo)
+    # O instalador também contém Windows, diagnóstico e inventário.
+    # Reproduzir o pacote cobre adições, omissões e conteúdo alterado.
+    bruto = p.read_bytes() if candidato is None else candidato
+    if candidato is None:
+        exigir(bruto == arcade.pacote(raiz), 'pacote divergente')
+    with zipfile.ZipFile(io.BytesIO(bruto)) as z:
         m = json.loads(z.read(ES + 'arcade-44.json'))
     exigir(m['versao'] == 44, 'versão incorreta')
     rotas = m['rotas']
@@ -303,7 +290,7 @@ def validar(raiz, inicial, atual):
                 lugar = 'bios/' if dep[0] == 'qsound_hle' else PASTA
                 exigir(ler(lugar + dep[1]) == dep[2], tag)
             elif dep == 'neogeo':
-                if core == 'fbneo':
+                if core in ('fbneo', 'fbalpha'):
                     exigir(ler('bios/neogeo.zip') == m['neogeo'], tag)
                 else:
                     exigir(
@@ -312,7 +299,7 @@ def validar(raiz, inicial, atual):
                     )
     print(
         'Pacote e fontes verificados',
-        digest(p),
+        hashlib.sha256(bruto).hexdigest(),
         len(vistos),
         'chaves,',
         len(receitas),
@@ -322,9 +309,86 @@ def validar(raiz, inicial, atual):
     )
 
 
+def incorporar(raiz, mapa, anterior, propostas, rotas, receitas):
+    """Preserva todas as opções e receitas anteriores."""
+    import automatizar
+
+    antes = {
+        k: v.copy()
+        for k, v in mapa.items()
+        if k in ('rotas', 'receitas')
+    }
+    resultado = anterior.copy()
+    for n, v in propostas.items():
+        if not isinstance(anterior[n], str):
+            continue
+        if isinstance(v, list):
+            chave = digest(filho(raiz, PASTA + Path(n).name))
+            exigir(chave not in antes['rotas'], 'origem já associada')
+            exigir(
+                rotas[chave][0] == v[:4]
+                and receitas[chave][:2] == v[:2],
+                'proposta divergente',
+            )
+            mapa['rotas'][chave] = rotas[chave]
+            mapa['receitas'][chave] = receitas[chave]
+        resultado[n] = v
+    automatizar.cobertura(antes, mapa)
+    return resultado
+
+
+def regularizar(raiz, inicial, atual):
+    """Reavalia o saldo sem descartar o mapa aprovado."""
+    import automatizar as au
+
+    with au.trava(raiz):
+        marca = au.marcas(raiz)
+        csv_local = LOCAL + 'arcade-504.csv'
+        originais = {
+            nome: au.ler(filho(raiz, nome))
+            for nome in (au.MAPA, au.REL, au.PYZ, csv_local)
+        }
+        exigir(json.loads(originais[au.REL]) == atual, 'saldo mudou')
+        mapa = json.loads(originais[au.MAPA])
+        propostas, rotas = atual.copy(), {}
+        refs = recompor.referencias(raiz, False, arcade.salvar)
+        receitas = recompor.recuperar(
+            raiz,
+            propostas,
+            rotas,
+            mapa['neogeo'],
+            mapa['legado'],
+            refs,
+            arcade.obter_dat,
+            arcade.listar7,
+            somente_saldo=True,
+        )
+        novo = incorporar(
+            raiz, mapa, atual, propostas, rotas, receitas
+        )
+        bruto = arcade.serializar(mapa)
+        pacote = arcade.pacote(raiz, mapa=bruto)
+        validar(raiz, inicial, novo, candidato=pacote)
+        novos = {
+            au.MAPA: bruto,
+            au.REL: arcade.serializar(novo),
+            au.PYZ: pacote,
+            csv_local: csv_saldo(raiz, inicial, novo),
+        }
+        exigir(au.marcas(raiz) == marca, 'acervo mudou')
+        au.publicar(raiz, novos, originais)
+        return novo
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument('--exportar', action='store_true')
+    modo = cli.add_mutually_exclusive_group()
+    modo.add_argument('--exportar', action='store_true')
+    modo.add_argument(
+        '--regularizar',
+        action='store_true',
+        help='incorporar apenas novas montagens provadas',
+    )
     args = cli.parse_args()
     raiz = arcade.RAIZ
     foto = filho(raiz, LOCAL + 'base-504.json')
@@ -342,6 +406,10 @@ def main():
         )
         arcade.salvar(foto, b, None)
     inicial, atual = carregar(raiz)
+    if args.regularizar:
+        novo = regularizar(raiz, inicial, atual)
+        print(dict(Counter(map(grupo, novo.values()))))
+        return
     saldo = csv_saldo(raiz, inicial, atual)
     p = filho(raiz, LOCAL + 'arcade-504.csv')
     if args.exportar:

@@ -53,8 +53,11 @@ class Conversao(unittest.TestCase):
     """Todos os caminhos são privados e vazios no início do teste."""
 
     def setUp(self):
-        self.temp = tempfile.TemporaryDirectory(dir=ROOT)
-        self.addCleanup(self.temp.cleanup)
+        local = ROOT / '.retrodata-local'
+        self.temp = tempfile.TemporaryDirectory(
+            dir=local if local.is_dir() else ROOT
+        )
+        self.addCleanup(host.limpar_temporario, self.temp)
         self.base = Path(self.temp.name).resolve()
         self.p = self.base / 'entrada.zip'
         self.out = self.base / 'sessao.zip'
@@ -96,6 +99,229 @@ class Conversao(unittest.TestCase):
             list(alvo.abrir_fonte(self.p)),
             [b'cpu', b'voz', b'\xff\0' * 32, bytes(64)],
         )
+
+    def test_bancos_separados_e_invertidos(self):
+        """Confere conteúdo, repetição e recusa de hash errado."""
+        a, b = bytes(range(64)), bytes(range(64, 128))
+        self.p.write_bytes(pacote({'chip': a + b}))
+        fonte = [['', alvo.sha(self.p)]]
+        itens = [item('a', a), item('b', b), item('troca', b + a)]
+        for arq in (self.out, self.base / 'novo.zip'):
+            alvo.montar(self.base, self.p, [fonte, itens], arq)
+            with zipfile.ZipFile(arq) as z:
+                self.assertEqual(z.read('a'), a)
+                self.assertEqual(z.read('b'), b)
+                self.assertEqual(z.read('troca'), b + a)
+        self.assertEqual(alvo.sha(self.out), alvo.sha(arq))
+        self.assertEqual(alvo.sha(self.p), fonte[0][1])
+        itens[0][-1] = '0' * 40
+        with self.assertRaisesRegex(ValueError, 'SHA-1'):
+            alvo.montar(
+                self.base,
+                self.p,
+                [fonte, itens],
+                self.base / 'errado.zip',
+            )
+
+    def test_bancos_graficos_de_dois_chips(self):
+        a, b, c, d = (bytes([i]) * (1 << 20) for i in range(4))
+        self.p.write_bytes(pacote({'um': a + b, 'dois': c + d}))
+        esperado = [a + c, b + d]
+        chaves = set(map(alvo.crc, esperado))
+        self.assertEqual(
+            list(alvo.ajustados(self.p, chaves)), esperado
+        )
+        self.assertEqual(
+            list(alvo.ajustados(self.p, {(32, '00')})), []
+        )
+
+    def test_bios_fba(self):
+        """Recusa BIOS com nome esperado e dados incorretos."""
+        (self.base / 'bios').mkdir()
+        p = self.base / 'bios/neogeo.zip'
+        p.write_bytes(pacote({'asia-s3.rom': bytes(131072)}))
+        self.assertFalse(host.bios_fba(self.base))
+
+    def test_cp2_orcamento_zip(self):
+        """Um cache não fornece chips, mesmo com cabeçalho de ZIP."""
+        self.p.write_bytes(
+            b'CP2\0'
+            + secao(b'jogo', pacote({'a': b'a'}))
+            + secao(b'cache', pacote({'b': b'b'}))
+        )
+        self.assertEqual(list(alvo.abrir_fonte(self.p)), [b'a'])
+
+    def test_clone_exige_diferenca_inteira(self):
+        """Aceita documento e recusa programas de outra versão."""
+        a, b, c = map(alvo.crc, (b'unico', b'comum', b'outro'))
+        for extra, esperado in [
+            ({'readme.html': b'info'}, True),
+            ({'extra.bin': b'programa'}, False),
+        ]:
+            self.p.write_bytes(pacote({'cpu': b'unico', **extra}))
+            presentes = {
+                alvo.crc(x) for x in alvo.abrir_fonte(self.p)
+            }
+            self.assertEqual(
+                host.split_integro(
+                    self.p, presentes, {a}, {a, b}, 'fbneo'
+                ),
+                esperado,
+            )
+            self.assertFalse(
+                host.split_integro(
+                    self.p, presentes, {a, c}, {a, b, c}, 'fbneo'
+                )
+            )
+
+    def test_clone_ambiguo(self):
+        """Recusa candidatos com a mesma diferença de chips."""
+        pasta = self.base / 'roms/fbneo'
+        pasta.mkdir(parents=True)
+        nome = './teste.zip'
+        (pasta / nome).write_bytes(pacote({'cpu': b'unico'}))
+        a, b = map(alvo.crc, (b'unico', b'comum'))
+        jogos = {
+            'pai': ('pai', None, [], {b}),
+            'j': ('j', None, [], {a, b}),
+        }
+        pais = {'j': 'pai'}
+        args = (
+            self.base,
+            'fbneo',
+            pais,
+            jogos,
+            {a: {nome}},
+            {nome: {a}},
+            {nome},
+        )
+        self.assertEqual(
+            host.variantes_split(*args), {nome: [jogos['j']]}
+        )
+        pais['k'] = 'pai'
+        jogos['k'] = ('k', None, [], {a, b})
+        self.assertFalse(host.variantes_split(*args))
+
+    def test_bios_neo_geo_na_sessao_fba(self):
+        tmp = self.base / 'tmp'
+        tmp.mkdir()
+        pasta = self.base / 'userdata/bios'
+        pasta.mkdir(parents=True)
+        bios = pasta / 'neogeo.zip'
+        bios.write_bytes(pacote({'chip': b'dados'}))
+        mapa = {'neogeo': alvo.sha(bios)}
+        alvo.suporte(self.base, 'fbalpha', 'neogeo', mapa, tmp)
+        self.assertEqual(alvo.sha(tmp / bios.name), mapa['neogeo'])
+        bios.write_bytes(b'alterado')
+        with self.assertRaises(ValueError):
+            alvo.suporte(self.base, 'fbalpha', 'neogeo', mapa, tmp)
+
+    def test_bios_padrao_mame(self):
+        """Só exclui membros pertencentes à opção inativa."""
+        from xml.etree import ElementTree as ET
+
+        g = ET.fromstring(
+            '<machine><biosset name="a"/><biosset name="b"/>'
+            '<rom name="jogo"/><rom name="um" bios="a"/>'
+            '<rom name="dois" bios="b"/></machine>'
+        )
+        roms = g.findall('rom')
+        self.assertEqual(host.bios_padrao(g, roms), roms[:2])
+        g[1].set('default', 'yes')
+        self.assertEqual(
+            host.bios_padrao(g, roms), [roms[0], roms[2]]
+        )
+        self.assertFalse(host.bios_padrao(g, roms[:2]))
+        g[0].set('default', 'yes')
+        self.assertFalse(host.bios_padrao(g, roms))
+
+    def test_cp2_preserva_variante(self):
+        """O pai completo não substitui a variante."""
+        self.p.write_bytes(
+            b'CP2\0'
+            + secao(b'filho', pacote({'cpu': b'local'}))
+            + secao(b'pai', pacote({'cpu': b'outro'}))
+        )
+        opcoes = [('pai',), ('filho',)]
+        self.assertEqual(
+            host.filtrar_cp2(self.p, 'filho', opcoes), [('filho',)]
+        )
+        self.assertFalse(
+            host.filtrar_cp2(self.p, 'filho', opcoes[:1])
+        )
+
+    def test_saldo_preserva_anterior_e_recusa_colisao(self):
+        """Processa duas vezes sem duplicar ou trocar a receita."""
+        import saldo_arcade
+
+        pasta = self.base / 'roms/fbneo'
+        pasta.mkdir(parents=True)
+        arquivo = pasta / 'jogo.zip'
+        arquivo.write_bytes(pacote({'a': b'exemplo'}))
+        k = alvo.sha(arquivo)
+        mapa = {
+            'rotas': {'antes': [['x']]},
+            'receitas': {'antes': []},
+        }
+        novo = ['fbneo', 'jogo', 'zip', None, 'montagem']
+        anterior = {'./jogo.zip': 'pendente', './a.zip': ['x']}
+        propostas = {'./jogo.zip': novo, './a.zip': ['y']}
+        fontes = {k: [novo[:4]]}
+        receitas = {
+            k: novo[:2] + [[['', k]], [item('a', b'exemplo')]]
+        }
+
+        def aplicar(base):
+            return saldo_arcade.incorporar(
+                self.base, mapa, base, propostas, fontes, receitas
+            )
+
+        atual = aplicar(anterior)
+        self.assertEqual(atual['./a.zip'], ['x'])
+        self.assertEqual(aplicar(atual), atual)
+        self.assertEqual(len(mapa['rotas']), 2)
+        self.assertEqual(mapa['rotas']['antes'], [['x']])
+        with self.assertRaises(ValueError):
+            aplicar(anterior)
+
+    def test_cp2_pai(self):
+        """O segundo ZIP fornece chips sem abrir caminhos internos."""
+        self.p.write_bytes(
+            b'CP2\0'
+            + secao(b'variante', pacote({'programa': b'local'}))
+            + secao(b'pai', pacote({'../arte': b'grafico'}))
+            + secao(b'cache', pacote({'outro': b'inativo'}))
+        )
+        self.assertEqual(
+            list(alvo.abrir_fonte(self.p)), [b'local', b'grafico']
+        )
+        itens = [item('p', b'local'), item('g', b'grafico')]
+        fonte = [['', alvo.sha(self.p)]]
+        alvo.montar(self.base, self.p, [fonte, itens], self.out)
+        with zipfile.ZipFile(self.out) as z:
+            self.assertEqual(z.namelist(), ['p', 'g'])
+            self.assertEqual(z.read('g'), b'grafico')
+        self.assertFalse((self.base / 'arte').exists())
+
+    def test_cp2_recusa_pai_invalido(self):
+        cab = b'CP2\0' + secao(b'v', pacote({'a': b'a'}))
+        for bloco in (
+            secao(b'../pai', pacote({'b': b'b'})),
+            secao(b'pai', b'bytes'),
+            secao(b'pai', pacote({'b': b'b'}))[:-4],
+            b'pai',
+        ):
+            self.p.write_bytes(cab + bloco)
+            with self.assertRaises((ValueError, zipfile.BadZipFile)):
+                list(alvo.abrir_fonte(self.p))
+
+    def test_limites_zip_conjuntos(self):
+        """Limita o total de bytes e membros dos dois ZIPs."""
+        for saldo in ([1, 10], [10, 3]):
+            dados = pacote({'chip': b'aa'})
+            list(alvo.membros_zip(io.BytesIO(dados), saldo))
+            with self.assertRaises(ValueError):
+                list(alvo.membros_zip(io.BytesIO(dados), saldo))
 
     def test_cp2_e_doador(self):
         """Apenas membros do DAT atravessam para o ZIP transitório."""

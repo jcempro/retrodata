@@ -164,33 +164,63 @@ def blocos_mvs(f, tag):
         offset = max(offset, fim)
 
 
+def membros_zip(origem, limites_zip):
+    """Limita bytes e membros somados entre ZIPs CP2."""
+    with zipfile.ZipFile(origem) as z:
+        itens = z.infolist()
+        tamanho = sum(m.file_size for m in itens)
+        limites(len(itens), limites_zip[0])
+        limites(tamanho, limites_zip[1])
+        limites_zip[0] -= len(itens)
+        limites_zip[1] -= tamanho
+        for m in itens:
+            if m.is_dir():
+                continue
+            if m.flag_bits & 1 or m.file_size > 64 << 20:
+                raise ValueError('membro incompatível')
+            yield z.read(m)
+
+
 def abrir_fonte(p):
-    """Lê membros em memória, sem materializar caminhos do ZIP."""
+    """Lê os chips em memória. Nomes internos nunca viram caminhos."""
     limites(p.stat().st_size, 256 << 20)
+    saldo = [4096, 256 << 20]
     with p.open('rb') as f:
         cab = f.read(264)
         tipo = cab[:4]
-        if tipo in (b'MVS\0', b'CP2\0'):
-            tamanho = int.from_bytes(cab[260:], 'little')
-            limites(tamanho, 128 << 20)
-            origem = io.BytesIO(ler_exato(f, tamanho))
-        elif tipo == b'PK\x03\x04':
-            origem = p
-        else:
+        if tipo == b'PK\x03\x04':
+            f.seek(0)
+            yield from membros_zip(f, saldo)
+            return
+        if tipo not in (b'MVS\0', b'CP2\0'):
             raise ValueError('formato sem decodificador')
-        with zipfile.ZipFile(origem) as z:
-            itens = z.infolist()
-            limites(len(itens), 4096)
-            limites(sum(m.file_size for m in itens), 256 << 20)
-            for m in itens:
-                if m.is_dir():
-                    continue
-                if m.flag_bits & 1 or m.file_size > 64 << 20:
-                    raise ValueError('membro incompatível')
-                yield z.read(m)
+        tamanho = int.from_bytes(cab[260:], 'little')
+        limites(tamanho, 128 << 20)
+        with io.BytesIO(ler_exato(f, tamanho)) as origem:
+            yield from membros_zip(origem, saldo)
         if tipo == b'MVS\0':
             tag = cab[4:260].split(b'\0')[0].decode('ascii')
             yield from blocos_mvs(f, tag)
+            return
+        # Uma variante pode guardar o ZIP pai antes do cache gráfico.
+        # Nunca procurar assinaturas PK dentro de cache ou rominfo.
+        pai = f.read(260)
+        if not pai or pai.split(b'\0', 1)[0] in (
+            b'cache',
+            b'rominfo',
+        ):
+            return
+        if len(pai) != 260 or not re.fullmatch(
+            rb'[a-z0-9_+-]{1,64}\x00+', pai[:256]
+        ):
+            raise ValueError('cabeçalho CP2 inválido')
+        tamanho = int.from_bytes(pai[256:], 'little')
+        limites(tamanho, 128 << 20)
+        with io.BytesIO(ler_exato(f, tamanho)) as origem:
+            if origem.read(4) != b'PK\x03\x04':
+                raise ValueError('ZIP pai CP2 inválido')
+            origem.seek(0)
+            yield from membros_zip(origem, saldo)
 
 
 def componentes(p):
@@ -225,10 +255,15 @@ def suporte(raiz, core, dep, mapa, tmp):
     """Prepara apenas a dependência exigida na pasta da sessão."""
     pasta = raiz / 'userdata/roms/fbneo'
     if dep == 'neogeo':
-        if core == 'fbneo':
+        if core in ('fbneo', 'fbalpha'):
             bios = raiz / 'userdata/bios/neogeo.zip'
             if not local(raiz, bios) or sha(bios) != mapa['neogeo']:
                 raise ValueError('BIOS divergente')
+            if core == 'fbalpha':
+                destino = tmp / 'neogeo.zip'
+                shutil.copyfile(bios, destino)
+                if sha(destino) != mapa['neogeo']:
+                    raise ValueError('BIOS alterada durante a cópia')
             return
         fonte = auxiliar(pasta, *mapa['legado'])
         chips = componentes(fonte)
@@ -322,6 +357,43 @@ def argumentos(rom, args, core=None):
     return cmd
 
 
+def ajustados(p, alvos):
+    """Reordena metades e separa bancos. Só devolve chaves do DAT."""
+    tamanhos = {n for n, _ in alvos}
+    pares = []
+    for b in abrir_fonte(p):
+        n = len(b)
+        if n < 32 or n % 2:
+            continue
+        meio = n // 2
+        if meio in tamanhos:
+            for parte in (b[:meio], b[meio:]):
+                if crc(parte) in alvos:
+                    yield parte
+        if n in tamanhos:
+            troca = b[meio:] + b[:meio]
+            if crc(troca) in alvos:
+                yield troca
+            # Cartuchos com dois pares de bancos gráficos de 2 MiB.
+            # Limita memória adicional e trabalho combinatório.
+            if n == 2 << 20 and len(pares) < 8:
+                for outro in pares:
+                    for pos in (0, meio):
+                        a = b[pos : pos + meio]
+                        c = outro[pos : pos + meio]
+                        for unido in (a + c, c + a):
+                            if crc(unido) in alvos:
+                                yield unido
+                pares.append(b)
+
+
+def blocos_para_montagem(p, pendentes, unico):
+    """Só tenta conversão após esgotar os membros diretos."""
+    yield from abrir_fonte(p)
+    if unico and pendentes:
+        yield from ajustados(p, pendentes)
+
+
 def montar(pasta, rom, receita, destino):
     """Recria só os membros do DAT em ZIP privado da sessão.
     Confere SHA-256 da origem, CRC e tamanho por chip, mais SHA-1
@@ -350,7 +422,9 @@ def montar(pasta, rom, receita, destino):
     with zipfile.ZipFile(destino, 'x') as z:
         for fonte, esperado in fontes:
             p = auxiliar(pasta, fonte or rom.name, esperado)
-            for bloco in abrir_fonte(p):
+            for bloco in blocos_para_montagem(
+                p, pendentes, len(fontes) == 1
+            ):
                 k = crc(bloco)
                 if k not in pendentes:
                     continue

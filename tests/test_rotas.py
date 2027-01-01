@@ -16,6 +16,7 @@ sys.path[:0] = [
     str(RAIZ / 'system/configs/emulationstation'),
 ]
 import arcade  # noqa: E402
+import recompor  # noqa: E402
 import retrodata_arcade as a  # noqa: E402
 
 
@@ -24,7 +25,7 @@ class Carga(unittest.TestCase):
 
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory(dir=RAIZ)
-        self.addCleanup(self.temp.cleanup)
+        self.addCleanup(recompor.limpar_temporario, self.temp)
         self.base = Path(self.temp.name).resolve()
         (self.base / 'tmp').mkdir()
         self.rom = self.criar(
@@ -53,6 +54,7 @@ class Carga(unittest.TestCase):
         p = self.base / rel
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_bytes(b)
+        self.addCleanup(p.unlink, missing_ok=True)
         return p
 
     def mapa(self, ops):
