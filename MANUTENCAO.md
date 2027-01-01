@@ -31,6 +31,27 @@ Saída 0 indica ciclo concluído, 3 indica atualização de arcade prevista na s
 
 O instalador atualizado fica em `.retrodata-local/retrodata44.pyz`. Para ativar a ponte no aparelho, siga [Instalação e reversão](#instalação-e-reversão). O histórico guarda até 128 ocorrências distintas por nome, núcleo, retorno e avisos. É possível ter retorno zero com rota nativa. Isso só informa a saída do processo. A simulação com `--verificar` não alimenta o histórico. Uma falha ao gravar o diagnóstico não dispara nova partida.
 
+## Conferir Windows e WSL com a mesma suíte
+
+Use esta verificação depois de alterar scripts, coleções, perfis ou configurações. Feche o monitor e o scraper antes de começar. Os dois ambientes precisam enxergar a mesma pasta. A rotina executa os testes em dados de ensaio e lê também os catálogos e as configurações reais. Ela não inicia os jogos.
+
+1. Abra o PowerShell na raiz do projeto. Use Git Bash, PowerShell 7 e 7-Zip para Windows. A opção **5** de [Scraper.cmd](scripts/Scraper.cmd) prepara o Python privado do Windows.
+2. No Ubuntu WSL, use Bash, Python 3.12 com venv, PowerShell 7 para Linux e 7-Zip nativo. Neste computador os binários privados já foram preparados em `.retrodata-local`. Em outra instalação disponibilize `pwsh` e `7zz` no PATH do Linux. O Python privado é preparado pelo lançador do scraper. A primeira instalação de dependências exige conexão.
+3. Execute as linhas a seguir no PowerShell, uma de cada vez. Espere aparecer o resultado antes de passar à próxima. No WSL a leitura de muitos arquivos no disco compartilhado pode demorar vários minutos.
+
+```powershell
+.\.retrodata-local\scrapy-env\Scripts\python.exe -B -X utf8 tests/validar_plataforma.py
+wsl.exe -d Ubuntu --exec python3 -I -B scripts/scraper.py --preparar
+wsl.exe -d Ubuntu --exec .retrodata-local/scrapy-linux-cpython-312/bin/python -B -X utf8 tests/validar_plataforma.py
+.\.retrodata-local\scrapy-env\Scripts\python.exe -B -X utf8 tests/validar_plataforma.py --comparar
+```
+
+Se o Ubuntu usar outra versão do Python, use na terceira linha o caminho informado pela segunda. O verificador procura os binários privados de Linux em `.retrodata-local/pwsh-linux/pwsh` e `.retrodata-local/7zip-linux/7zz`. Este último é a edição oficial Linux x64 26.07 e passa por conferência de SHA-256. O PowerShell para Linux serve às ferramentas de manutenção e aos testes de integração.
+
+O resultado esperado é **Paridade confirmada**. Abra `.retrodata-local/testes-windows.json` e `.retrodata-local/testes-linux.json` para conferir casos, erros e testes ignorados. O comando retorna erro se faltar um caso, se houver falha ou teste ignorado, ou se a assinatura dos arquivos monitorados mudar. Depois de corrigir um problema, repita as duas execuções antes de comparar.
+
+A suíte compara o código, os arquivos de configuração, as coleções e os catálogos. Verifica também a sintaxe Bash dos encaminhadores e usa arquivos sintéticos para testar conversão e restauração. O WSL usa o Linux do Ubuntu com a unidade do Windows montada. A validação de drivers, permissões da cópia instalada, núcleos, Wine, saída HDMI e controles continua no Batocera 44. O diagnóstico `scripts/verificar_44.py` é separado e pode registrar pendências do acervo mesmo com a suíte aprovada.
+
 ## Rotina offline
 
 ```powershell
@@ -188,7 +209,7 @@ O [saldo das 504 entradas](.ia.rules/state/requests/FT-002/arcade-12.md) usa o r
 - `python -B -X utf8 scripts/acervo.py --consultar-wikidata` lê os QIDs de `config/fontes.json` sem cache de data, exige dia gregoriano completo, plataforma e país da edição e registra a revisão com `--aplicar`. O campo `artigo` fixa a identidade da página no idioma `wiki`. Sem ID local, exija o caminho exato associado ao título no sistema. A opção é combinável com `--consultar-steam`. Nenhum modelo decide a gravação.
 - `python -B -X utf8 scripts/revisao.py` gera JSONL com título, sistema, ID, região e motivo. É a entrada de triagem para revisão humana ou LocalWorker. O comando é offline. As hipóteses do revisor exigem confirmação antes de entrar na base.
 - `python -B -X utf8 scripts/arcade.py --baixar --testar --jsonl` usa o [DAT de arcade do FBNeo](https://github.com/libretro/FBNeo/tree/a251c76229f1637e433b93e29845039752771b6d/dats) indicado pela [receita de compilação da versão 44](https://github.com/batocera-linux/batocera.linux/blob/44/package/batocera/emulators/retroarch/libretro/libretro-fbneo/libretro-fbneo.mk). A opção de download obtém somente o DAT ausente e verifica o SHA-256. Depois, omita `--baixar`. Sem `--testar` a consulta se limita aos diretórios dos pacotes. `exato` significa correspondência de nomes, CRC e tamanhos dos membros catalogados. `split` exige investigar o pai. Conjuntos mesclados não confirmados, extras, BIOS e caminhos de busca exigem conferência antes de qualquer troca. O código 3 mantém a revisão aberta.
-- `python -B -X utf8 scripts/psx_ccd.py` testa o 7z com CCD, IMG e SUB. `--preparar` extrai o conjunto em `.retrodata-local/psx/<SHA-256>/`, verifica os arquivos e não publica entradas duplicadas. O suporte do núcleo ao CCD precisa ser conferido no aparelho. Os testes 7z usam `C:/Program Files/7-Zip/7z.exe`.
+- `python -B -X utf8 scripts/psx_ccd.py` testa o 7z com CCD, IMG e SUB. `--preparar` extrai o conjunto em `.retrodata-local/psx/<SHA-256>/`, verifica os arquivos e não publica entradas duplicadas. O suporte do núcleo ao CCD precisa ser conferido no aparelho. A verificação procura 7-Zip nativo no Windows ou no Linux. Veja [como testar nos dois ambientes](#conferir-windows-e-wsl-com-a-mesma-suíte).
 - `python -B -X utf8 scripts/controles.py --detalhes` confronta controles avulsos com controles de nomes atuais e SHA-256 integral do jogo. `--aplicar` reserva os antigos comprovados e corrige nomes internos confirmados. Ambiguidades ou hashes divergentes ficam pendentes.
 - `python -B -X utf8 scripts/restaurar.py ID_DO_LOTE` verifica o plano e simula a reversão. `--aplicar` reabre o lote para desfazê-lo. O identificador é o nome hexadecimal da pasta de backup. Reverta primeiro os lotes mais recentes que afetaram os mesmos arquivos. Em caso de erro, verifique o marcador e os hashes antes de repetir. A restauração local não desfaz commits do Git.
 
