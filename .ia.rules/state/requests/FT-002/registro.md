@@ -43,3 +43,11 @@ Chat do desenvolvedor · SHA-256 8f883084f7f728bb0681f74895b825ec17a5bd3f59236ab
 1. Confrontar vídeo, filtros e carga com a versão 44 para x86_64 Intel. Preparar perfil persistente, reversível e diagnóstico no alvo.
 2. Conferir firmware local antes de buscar fonte gratuita autorizada. Cruzar componentes com DAT fixado. Integrar carga por nome curto sem mover originais nem duplicar permanentemente o acervo.
 3. Testar regressões, integridade, fallback, repetição e reversão. Separar cobertura local de FPS e imagem nas duas TVs.
+
+## [Adendo 12](adendo-12.md) · 2027-01-01
+
+Chat do desenvolvedor · SHA-256 1f2b2f43bb20dfe38884dab741765025800a10271934b205d752dd160e70fd40. FT-002, item 3/3, tarefa 4/5, S05 e A01. Norma e execução autorizadas sem custos. Base 2c7eefeb49, 734 rotas e 504 pendentes. Preservar a cobertura anterior, os originais, as referências e os saves.
+
+1. Identificar contêineres e coincidências integrais em DATs da versão 44. Estudar conversão e compatibilidade por evidência verificável.
+2. Integrar soluções transitórias sem duplicar ativos. Controlar limites, origem, integridade e falhas. Separar casos incompletos por motivo.
+3. Testar contra amostras reais, revisar com LocalWorker, verificar regressão, reproduzir o pacote e registrar o saldo.
