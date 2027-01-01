@@ -168,3 +168,11 @@ Chat do desenvolvedor · SHA-256 a818ae8f78b69b65d72ec279d0ee5dea5e92fdb01d02c84
 F17 em 6c482e89f6. [Guia](../../../../GUIA-SCRAPER.md). Índices conferidos das coleções públicas Justme488 e xlenore, com referências fixadas para os seis sistemas. Em simulação restrita a caixas públicas, 17 campos livres em 16 jogos, 3 de Nintendo 64, 7 de NES, 2 de PSX e 4 de PS2. TimeSplitters compartilha os mesmos bytes em dois campos. Pares vagos sem correspondência segura no SNES e Mega Drive preservados. Amostras reais conferidas também para SNES, Mega Drive e PSX via xlenore. Ensaio completo de N64 em cópia temporária sem credenciais com 10 associações, 10 arquivos distintos e reversão integral. Nenhuma mudança em ROMs ou catálogos originais.
 
 Windows apresentou WinError 145 ao limpar temporários e WinError 5 ao renomear uma pasta de teste durante execuções concorrentes. A suíte sequencial no Windows Python 3.14.0 em 130.74 s e a execução em Ubuntu WSL2 Python 3.12.3 em 662.03 s passaram com 193 casos sem omissão. SHA-256 das entradas d1e4e149d807985962b027104fd83bff70396e8030080492e403dc920e657165. SHA-256 do pacote 5e0590adaaee1a91a686a30d78b8c43c1cb0cf8c17a9bb303bcf48be192a3035.
+
+## [Adendo 22](adendo-22.md) · 2027-01-01
+
+Chat do desenvolvedor · SHA-256 882bbef2dfb72607d9f8a6587984737fec16b23797d9ed93a4a99d96badc17a3. FT-002. _RCF/ferramentas.md. Autorizados rastreamento seletivo, conferência recorrente, commit e push em dev, mantendo a árvore limpa.
+
+1. Conferir inventário físico, índice Git e regras de exclusão. Preservar a suspensão 81459 e separar scripts e listas do conteúdo de jogos, música e vídeo.
+2. Versionar os recursos reutilizáveis, validar formatos e proteger o índice contra omissões e conteúdo indevido. Não incluir relatórios privados, backups nem utilitários de terceiros.
+3. Provar os controles com entradas positivas e negativas, conferir a árvore final e confirmar o hash remoto.
