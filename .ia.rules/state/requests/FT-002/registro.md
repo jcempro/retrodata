@@ -99,3 +99,11 @@ C10 implementado em 53e93f453a e vinculado em d3404dc329. [Guia de uso](../../..
 - Aplicação em dev com o menu e a rotina de coleções. Conferidos os 1.487 caminhos na união de 21 gêneros, ordem, ausência de repetições, integridade das 33 listas e igualdade da interseção Coop e Versus com a lista mista. Segunda simulação sem arquivos a gravar. Lotes locais em ordem de criação fa8a5bacf0bc44cbadfe7829813ed70c, 562bd72a22ec411cbf913a9adf3be1be e fa1f91585fbf4f76800241ab8716d966. Desfazer do último para o primeiro.
 - Passaram 122 testes em Windows e 16 específicos no Ubuntu WSL. Reversão exercitada em cópia. 418 Coop, 371 Versus, 34 em ambos e 537 entradas com alternância indicada. 146 em Beat 'em up. Sem alterar as ROMs ou os XMLs. A classificação combina curadoria e regras locais. Divergências no CSV exigem revisão no aparelho.
 - Conferir modo local de Cerberus, Ginkun, Quiz Tonosama no Yabou 2 e ICO e quantidades locais de Phantom Breaker. Preservar a suspensão de segurança anterior. A TV ainda depende da instalação, ativação e validação das listas no Batocera 44.
+
+## [Adendo 17](adendo-17.md) · 2027-01-01
+
+Chat do desenvolvedor · SHA-256 80ee30c8a88926bf0352277d2501724b6a9a9583211542e26d79e78a6b9c8d30. FT-002. Validação de compatibilidade sob os contratos existentes de _RCF/ferramentas.md, _RCF/catalogos.md e _RCF/sistemas.md. Autorização técnica vigente. Plano de aceite.
+
+1. Executar a suíte completa no Ubuntu WSL, identificar diferenças do Windows e resolver falhas reproduzíveis sem ocultar testes.
+2. Ampliar a verificação dos scripts, configurações e caminhos usados no Batocera. Manter o acervo intacto.
+3. Repetir em ambos os ambientes, comparar os casos executados, registrar evidências e delimitar o que depende do equipamento.
