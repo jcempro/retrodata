@@ -5,6 +5,8 @@ O **scraper** é o programa que procura imagens dos seus jogos na coleção [Lib
 
 **Comece pelo Nintendo 64 e simule.** Assim você vê o que aconteceria com uma única pasta antes de mudar a biblioteca.
 
+Para organizar jogos por gênero e número de jogadores, use as opções **6** e **7** do mesmo menu. Veja o [guia das coleções](GUIA-COLECOES.md).
+
 ## 1. Abrir e fazer a primeira simulação
 
 1. Abra a pasta do projeto no Explorador de Arquivos. Você deve ver as pastas `roms`, `scripts` e `config` lado a lado. Mantenha a estrutura como está.

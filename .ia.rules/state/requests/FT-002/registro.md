@@ -91,3 +91,11 @@ Chat do desenvolvedor · SHA-256 badf3c2f65d0f082e9ccaf7ac2025dc6bbbaaa63e992352
 1. Inventariar gêneros, modos e jogadores por edição nos oito catálogos. Conferir o contrato de coleções do Batocera e as fontes de multiplayer.
 2. Gerar coleções por referência, com gênero, Beat 'em up, Coop, Versus e quantidades independentes por modo. Preservar ROMs, listas manuais e catálogos.
 3. Testar limites, partidas alternadas, sobreposição, repetição e recuperação. Aplicar e documentar a ativação no aparelho e as incertezas.
+
+### Entrega do adendo 16
+
+C10 implementado em 53e93f453a e vinculado em d3404dc329. [Guia de uso](../../../../GUIA-COLECOES.md). Oito catálogos com 1.486 jogos e um cartucho avulso de SNES identificado por conteúdo. Choplifter III descompactado em memória coincide byte a byte com o .smc. Os três diretórios de Windows sem .pc têm classificação documentada à parte. Treze arquivos de suporte do arcade fora da lista de jogos.
+
+- Aplicação em dev com o menu e a rotina de coleções. Conferidos os 1.487 caminhos na união de 21 gêneros, ordem, ausência de repetições, integridade das 33 listas e igualdade da interseção Coop e Versus com a lista mista. Segunda simulação sem arquivos a gravar. Lotes locais em ordem de criação fa8a5bacf0bc44cbadfe7829813ed70c, 562bd72a22ec411cbf913a9adf3be1be e fa1f91585fbf4f76800241ab8716d966. Desfazer do último para o primeiro.
+- Passaram 122 testes em Windows e 16 específicos no Ubuntu WSL. Reversão exercitada em cópia. 418 Coop, 371 Versus, 34 em ambos e 537 entradas com alternância indicada. 146 em Beat 'em up. Sem alterar as ROMs ou os XMLs. A classificação combina curadoria e regras locais. Divergências no CSV exigem revisão no aparelho.
+- Conferir modo local de Cerberus, Ginkun, Quiz Tonosama no Yabou 2 e ICO e quantidades locais de Phantom Breaker. Preservar a suspensão de segurança anterior. A TV ainda depende da instalação, ativação e validação das listas no Batocera 44.

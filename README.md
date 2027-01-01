@@ -27,6 +27,10 @@ O resultado depende dos sistemas disponíveis. A presença do XML em um clone n�
 - Em `bios/`, compare o requisito do núcleo com a verificação de BIOS da instalação. Em `music/`, confira o conteúdo destinado ao menu.
 - Em `roms/`, [bindBRs.ps1](roms/bindBRs.ps1) refaz o índice de nomes BR. Use `-VerifyOnly` para conferir. [NormalizaNomesROMs.ps1](roms/NormalizaNomesROMs.ps1) simula por padrão. Reserve `-Fix` para uma cópia de teste com seleção explícita.
 
+## Procurar jogos para jogar com amigos
+
+Abra o [guia das coleções](GUIA-COLECOES.md) para exibir gêneros, Coop, Versus e número de jogadores na TV. As [listas do Batocera](system/configs/emulationstation/collections) usam os arquivos existentes. Para atualizá-las no Windows, abra [Scraper.cmd](scripts/Scraper.cmd) e escolha **6** para simular ou **7** para aplicar.
+
 ## Capas dos jogos
 
 No Windows, abra [Scraper.cmd](scripts/Scraper.cmd) e escolha **1** para simular. O programa prepara as dependências e mostra o que encontrou sem alterar a biblioteca. O [guia passo a passo](GUIA-SCRAPER.md) explica como aplicar, desfazer e transferir o resultado para o Batocera.
