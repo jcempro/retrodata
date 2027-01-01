@@ -139,3 +139,10 @@ Chat do desenvolvedor · SHA-256 3cef9d90a2b25aa1b0c83872f1964b5981ed772efb6b9d5
 1. Estender a distribuição e a homologação para integrar SSH autenticado e SHARE, com verificação do destino, da versão e da cópia.
 2. Proteger instalação e atualização com reserva e reversão, ativar o serviço pela ferramenta do Batocera e validar o relatório recém-gerado.
 3. Ensaiar falhas e repetição em isolamento. Documentar o atalho no Windows, autenticação, coleta e limites da comprovação física.
+
+## [Adendo 20](adendo-20.md) · 2027-01-01
+
+Chat do desenvolvedor · SHA-256 a73dd41da8122c48073e2043d14631b5d2aad7dece6cec5ab99f458359d1aa12. FT-002. _RCF/ferramentas.md. Extensão do scraper e da documentação autorizada.
+
+1. Integrar a API ScreenScraper com preferência por caixa 3D, mercado e identidade, sem custos automáticos ou exposição de credenciais. Preservar o fluxo Libretro.
+2. Testar seleção, indisponibilidade, identidade e deduplicação. Orientar credenciais, configuração e uso de todos os scripts e bibliotecas.
