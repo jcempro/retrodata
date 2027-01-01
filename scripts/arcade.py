@@ -403,9 +403,9 @@ def salvar(p, bruto, anterior):
         caminho.unlink(missing_ok=True)
 
 
-def publicar(p, dados):
-    """Poupa escrita de relatório e mapa na segunda aplicação."""
-    bruto = (
+def serializar(dados):
+    """Usa bytes idênticos no pacote e na publicação local."""
+    return (
         json.dumps(
             dados,
             ensure_ascii=False,
@@ -414,6 +414,11 @@ def publicar(p, dados):
         )
         + '\n'
     ).encode()
+
+
+def publicar(p, dados):
+    """Poupa escrita de relatório e mapa na segunda aplicação."""
+    bruto = serializar(dados)
     anterior = p.read_bytes() if p.exists() else None
     if anterior != bruto:
         salvar(p, bruto, anterior)
@@ -439,7 +444,9 @@ def completar(pendentes, splits, fontes, mapa, relatorio):
                 break
 
 
-def rotas(raiz, baixar=False, gravar=False, recompor=False):
+def rotas(
+    raiz, baixar=False, gravar=False, recompor=False, *, entregar=None
+):
     """Gera índice por conteúdo sem incorporar binários."""
     from midias import digest
 
@@ -598,23 +605,25 @@ def rotas(raiz, baixar=False, gravar=False, recompor=False):
                 not (antigos.keys() - mapa.keys()),
                 'perda de rotas, publicação cancelada',
             )
-        publicar(
-            destino,
-            {
-                'versao': 44,
-                'neogeo': neo,
-                'legado': doador,
-                'rotas': mapa,
-                'receitas': receitas,
-            },
+        dados = dict(
+            versao=44,
+            neogeo=neo,
+            legado=doador,
+            rotas=mapa,
+            receitas=receitas,
         )
-        publicar(
-            filho(raiz, '.retrodata-local/rotas-44.json'), relatorio
-        )
+        if entregar:
+            entregar(dados, relatorio)
+        else:
+            publicar(destino, dados)
+            publicar(
+                filho(raiz, '.retrodata-local/rotas-44.json'),
+                relatorio,
+            )
     return relatorio
 
 
-def pacote(raiz):
+def pacote(raiz, *, mapa=None):
     """Empacota só o instalador e os três arquivos de arcade."""
     from io import BytesIO
 
@@ -624,7 +633,14 @@ def pacote(raiz):
     with zipfile.ZipFile(memoria, 'w') as z:
         for nome in [ES + 'perfil_tv.py', *ARCADE]:
             origem = filho(raiz, nome)
-            dados = origem.read_bytes().replace(b'\r\n', b'\n')
+            if mapa is not None and nome.endswith('arcade-44.json'):
+                dados = mapa
+            else:
+                dados = origem.read_bytes().replace(b'\r\n', b'\n')
+            exigir(
+                len(dados) <= 2**20,
+                'arquivo excede limite do instalador',
+            )
             if nome.endswith('.py'):
                 compile(dados, nome, 'exec')
             elif nome.endswith('.json'):

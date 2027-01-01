@@ -272,12 +272,15 @@ def local(raiz, p):
     )
 
 
-def candidatos(raiz, rom, mapa):
+def candidatos(raiz, rom, mapa, avisos=None):
     """Seleciona rotas com núcleo disponível."""
     if mapa['versao'] != 44:
         raise ValueError('mapa incompatível')
     chave = sha(rom)
-    for core, curto, tipo, dep in mapa['rotas'].get(chave, []):
+    ops = mapa['rotas'].get(chave, [])
+    if not ops and avisos is not None:
+        avisos.append('SHA-256 sem rota, atualizar mapa no PC')
+    for core, curto, tipo, dep in ops:
         if (
             core not in CORES
             or not re.fullmatch(r'[a-z0-9_+-]{1,64}', curto)
@@ -291,6 +294,8 @@ def candidatos(raiz, rom, mapa):
         biblioteca = raiz / f'usr/lib/libretro/{core}_libretro.so'
         info = raiz / f'usr/share/libretro/info/{core}_libretro.info'
         if not biblioteca.is_file() or not info.is_file():
+            if avisos is not None:
+                avisos.append(core + ' sem .so ou .info')
             print(f'Arcade: {core} sem .so ou .info', file=sys.stderr)
             continue
         yield core, curto + '.' + tipo, chave, dep
@@ -376,7 +381,7 @@ def montar(pasta, rom, receita, destino):
             raise ValueError('falha no ZIP de sessão')
 
 
-def preparar(raiz, rom, args, tmp):
+def preparar(raiz, rom, args, tmp, avisos=None):
     """Tenta núcleos na ordem do mapa até montar sessão íntegra."""
     versao = raiz / 'usr/share/batocera/batocera.version'
     if not re.match(r'^44(?:\D|$)', versao.read_text().strip()):
@@ -386,7 +391,7 @@ def preparar(raiz, rom, args, tmp):
         raise ValueError('mapa indisponível')
     mapa = json.loads(m.read_bytes())
     for i, (core, nome, esperado, dep) in enumerate(
-        candidatos(raiz, rom, mapa)
+        candidatos(raiz, rom, mapa, avisos)
     ):
         try:
             pasta_jogo = Path(tmp) / str(i)
@@ -417,12 +422,14 @@ def preparar(raiz, rom, args, tmp):
             zlib.error,
             IndexError,
         ) as erro:
+            if avisos is not None:
+                avisos.append(core + ' ' + str(erro)[:140])
             print('Arcade:', erro, file=sys.stderr)
     raise ValueError('sem correspondência, núcleo ou BIOS')
 
 
 @contextmanager
-def sessao(raiz, rom, args):
+def sessao(raiz, rom, args, avisos=None):
     """Retém a pasta privada até a saída. Nunca repete um jogo
     já iniciado, inclusive se o processo encerrar com erro.
     """
@@ -440,13 +447,17 @@ def sessao(raiz, rom, args):
                     rom.stat().st_size + 128 * 1024**2
                     > shutil.disk_usage(base).free
                 ):
+                    if avisos is not None:
+                        avisos.append(
+                            'espaço insuficiente em ' + volume
+                        )
                     continue
                 tmp = pilha.enter_context(
                     tempfile.TemporaryDirectory(
                         prefix='.retrodata-arcade-', dir=base
                     )
                 )
-                cmd = preparar(raiz, rom, args, tmp)
+                cmd = preparar(raiz, rom, args, tmp, avisos)
                 print(
                     'Arcade:',
                     cmd[-1],
@@ -455,6 +466,10 @@ def sessao(raiz, rom, args):
                 )
                 break
             except OSError as erro:
+                if avisos is not None:
+                    avisos.append(
+                        'falha de armazenamento ' + str(erro.errno)
+                    )
                 print('Arcade:', erro, file=sys.stderr)
             except (
                 ValueError,
@@ -462,6 +477,8 @@ def sessao(raiz, rom, args):
                 TypeError,
                 AttributeError,
             ) as erro:
+                if avisos is not None and not avisos:
+                    avisos.append(str(erro)[:140])
                 print('Arcade:', erro, file=sys.stderr)
                 break
         if '-core' not in cmd:
@@ -508,6 +525,78 @@ def verificar(raiz):
     return 3 if falhas else 0
 
 
+LOG = 'userdata/system/.retrodata-arcade.json'
+
+
+def registrar(raiz, rom, core, retorno, avisos):
+    """Últimos incidentes distintos. Nunca afeta o retorno do jogo."""
+    try:
+        p = raiz / LOG
+        if p.resolve() != p or p.is_symlink():
+            return
+        if p.exists() and (
+            not local(raiz, p) or p.stat().st_size > 512 * 1024
+        ):
+            return
+        anterior = p.read_bytes() if p.exists() else None
+        dados = (
+            json.loads(anterior)
+            if anterior is not None
+            else {'versao': 1, 'eventos': []}
+        )
+        if dados.get('versao') != 1 or not isinstance(
+            dados.get('eventos'), list
+        ):
+            return
+        evento = dict(
+            arquivo=rom.name,
+            nucleo=core,
+            retorno=retorno,
+            avisos=list(dict.fromkeys(avisos))[:5],
+        )
+        if evento in dados['eventos']:
+            return
+        dados['eventos'] = [*dados['eventos'][-127:], evento]
+        b = (
+            json.dumps(dados, ensure_ascii=False, indent=1) + '\n'
+        ).encode()
+        if len(b) > 512 * 1024:
+            return
+        with tempfile.TemporaryDirectory(dir=p.parent) as d:
+            tmp = Path(d) / 'eventos'
+            tmp.write_bytes(b)
+            if (
+                p.resolve() == p
+                and (p.read_bytes() if p.exists() else None)
+                == anterior
+            ):
+                tmp.replace(p)
+    except Exception as erro:
+        print(
+            'Arcade: registro indisponível',
+            type(erro).__name__,
+            file=sys.stderr,
+        )
+
+
+def executar(raiz, rom, args):
+    avisos = []
+    core = 'nativo'
+    try:
+        with sessao(raiz, rom, args, avisos) as cmd:
+            if '-core' in cmd:
+                core = cmd[-1]
+            retorno = subprocess.run(cmd, check=False).returncode
+    except (OSError, ValueError) as erro:
+        registrar(
+            raiz, rom, core, None, avisos + [type(erro).__name__]
+        )
+        raise
+    if retorno or core == 'nativo':
+        registrar(raiz, rom, core, retorno, avisos)
+    return retorno
+
+
 def main():
     """Aguarda o término do núcleo antes de liberar o ZIP privado."""
     try:
@@ -515,8 +604,7 @@ def main():
             return verificar(Path('/'))
         rom = Path(sys.argv[1])
         args = sys.argv[2:]
-        with sessao(Path('/'), rom, args) as cmd:
-            return subprocess.run(cmd, check=False).returncode
+        return executar(Path('/'), rom, args)
     except (OSError, ValueError, IndexError) as erro:
         print(f'Arcade: {erro}', file=sys.stderr)
         return 1
