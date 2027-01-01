@@ -2,3 +2,4 @@
 * text=auto eol=crlf
 *.sh text eol=lf
 roms/windows/*/*.pc text eol=lf
+shaders/configs/retrodata-*/rendering-defaults.yml text eol=lf

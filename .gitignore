@@ -22,6 +22,7 @@ desktop.ini
 # Transações locais do acervo, com cópias de segurança e relatórios.
 /.retrodata-local/
 /system/logs/retrodata-windows/
+/system/.retrodata-tv/
 
 
 # ============================================================================
@@ -30,7 +31,14 @@ desktop.ini
 
 bios/
 media/
-shaders/
+/shaders/*
+!/shaders/configs/
+/shaders/configs/*
+!/shaders/configs/retrodata-xbrz/
+!/shaders/configs/retrodata-anime/
+/shaders/configs/retrodata-*/*
+!/shaders/configs/retrodata-xbrz/rendering-defaults.yml
+!/shaders/configs/retrodata-anime/rendering-defaults.yml
 themes/
 splash/
 
