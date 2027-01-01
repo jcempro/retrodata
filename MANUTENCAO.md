@@ -242,6 +242,7 @@ Em [config/scraper.json](config/scraper.json), conserve `versao` igual a 1. List
 |---|---|
 | `sistemas` | Ordena o menu e limita os consoles. São aceitos n64, nes, snes, megadrive, psx e ps2. |
 | `mercados` | Prioridade entre regiões declaradas da edição. Ordem inicial br, pt, us, eu, jp, au, wor. |
+| `caixas3d_publicas` | Ativo por padrão. Consulta fontes gratuitas sem credenciais quando não há caixa 3D elegível do ScreenScraper. |
 | `screenscraper` | Ativo por padrão. A opção 8 pede os dados do aplicativo e, opcionalmente, da conta. Contato direto por HTTPS, limite de uma consulta por vez e pausa de um segundo entre pedidos. |
 | `campos` | `thumbnail` permite procurar a caixa 3D, a capa 2D e depois Named_Boxarts e `image` busca a captura em Named_Snaps. Para arquivos novos, mantenha as pastas correspondentes `media/image` e `media/screenshots`. |
 | `limite` | De 1 a 500 imagens de origem distintas por sistema por rodada. Padrão 30. |
@@ -272,6 +273,18 @@ Modelo de um objeto para inserir entre os colchetes de `ajustes`. Substitua os q
 `nome` altera o nome exibido e deve preservar os identificadores entre colchetes e as marcações entre parênteses. `regiao` requer evidência da edição. `titulo_fonte` determina apenas o título consultado, sem a região final e sem extensão. Uma identidade divergente interrompe a publicação daquele sistema. Para SNES sem região nem ajuste explícito, o coletor pode reconhecer uma edição pelo [cabeçalho](https://snes.nesdev.org/wiki/ROM_header) após conferir a identidade e os dados do cartucho. Uma tradução BR ou PT não basta para definir a região.
 
 A publicação por sistema protege os campos já ocupados. Compara os bytes por SHA-256 entre subpastas do sistema, prioriza as mídias em uso e mantém uma só cópia nova por conteúdo. O nome novo deriva de `title` ou `name`, seguido por hífen e os 12 últimos dígitos hexadecimais do hash em maiúsculas. O arquivo lateral `.sha256` traz o valor completo. As reservas ficam na pasta privada. Os relatórios mais recentes são `.retrodata-local/scraper-<sistema>.txt` e `.json`.
+
+### Índices de caixas 3D
+
+O [módulo de caixas públicas](scripts/caixas3d.py) usa a biblioteca padrão de Python e a conferência de PNG já utilizada pelo coletor. Os repositórios, revisões e hashes esperados ficam no código. O [Justme488](https://github.com/Justme488/3-D-Box-Art/tree/92dc600403b035c25a2ea51100f7a0e914b89495) usa nomes em `Named_Boxarts`. Cada uma das coleções xlenore para [PlayStation](https://github.com/xlenore/psx-covers/tree/2cf4ba0b378f0f18e09783e7e48eb26f0bb6f0fd) e [PS2](https://github.com/xlenore/ps2-covers/tree/08a8734ee31aca74a7471425f73384f16e29ecbc) associa arquivos PNG aos códigos dos discos. O projeto reutiliza as referências públicas de cada versão e exclui as caixas genéricas de PS2.
+
+A consulta aceita somente correspondências de mercado e nome normalizado. Não retira revisão, número de disco ou sufixo de edição para forçar um resultado. Arquivos com uma lista explícita de países podem atender aos respectivos mercados quando a referência é única. As fontes públicas exigem região confirmada. As exceções locais de título e região seguem as mesmas regras de identidade do scraper.
+
+Os índices ficam em `.retrodata-local/caixas3d/` por SHA-256. O prazo é `dias_cache`. A opção `--atualizar` tenta obter novamente a versão aprovada. Se a fonte falhar, um índice anterior com o hash correto continua utilizável. Sem índice válido o programa passa ao próximo provedor. Não apague as reservas para renovar o cache.
+
+A fonte principal das imagens é o GitHub e o espelho é o jsDelivr. O coletor verifica o tamanho, o identificador do objeto Git e a leitura da imagem antes do SHA-256 da mídia. O lote usa a mesma área temporária e a mesma transação das outras fontes. Se o Libretro ficar indisponível após a validação das caixas, confira os avisos no relatório e repita a busca para os campos restantes.
+
+Para atualizar as referências públicas em manutenção, confira a nova revisão do provedor, valide as bases de nomes, os mercados e a lista de genéricos, recalcule os hashes dos arquivos de referência e da lista compacta produzida por `reduzir`, depois execute `test_caixas3d.py` e o ensaio de N64 antes de publicar. A versão fixada evita que uma alteração remota troque silenciosamente os dados usados em uma repetição.
 
 ### Nomes físicos dos cartuchos
 

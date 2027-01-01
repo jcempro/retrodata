@@ -1,15 +1,44 @@
 <!-- JeanCarloEM · https://github.com/jcempro/retrodata · MPL-2.0 https://www.mozilla.org/MPL/2.0/ · Sem garantia. Referência RCF.md. -->
 # Como completar as capas dos jogos pelo Windows
 
-O **scraper** procura primeiro caixas 3D no [ScreenScraper](https://www.screenscraper.fr/) quando há acesso à API. Também consulta a coleção [Libretro](https://github.com/libretro-thumbnails/libretro-thumbnails). Ele lê a lista de jogos de cada console, chamada `gamelist.xml`. Por padrão, procura capas que faltam. Também pode propor correções de região ou de nome do menu quando houver dados suficientes.
+O **scraper** procura primeiro caixas 3D no [ScreenScraper](https://www.screenscraper.fr/) quando há acesso à API. Em seguida tenta caixas 3D públicas e, para os campos restantes, pode consultar a coleção [Libretro](https://github.com/libretro-thumbnails/libretro-thumbnails). Ele lê a lista de jogos de cada console, chamada `gamelist.xml`. Por padrão, procura capas que faltam. Também pode propor correções de região ou de nome do menu quando houver dados suficientes.
 
 **Comece pelo Nintendo 64 e simule.** Assim você vê o que aconteceria com uma única pasta antes de mudar a biblioteca.
 
 Para organizar jogos por gênero e número de jogadores, use as opções **6** e **7** do mesmo menu. Veja o [guia das coleções](GUIA-COLECOES.md).
 
-## Acesso ao ScreenScraper e prioridade das caixas 3D
+## Caixas 3D sem senha
 
-**Se você tem apenas uma conta comum**, já pode usar o coletor pelo Libretro. A [API do ScreenScraper](https://www.screenscraper.fr/webapi2.php) pede uma identificação e uma senha de desenvolvedor para o aplicativo. O nome de usuário e a senha da conta pessoal são um par separado e opcional na API. Uma conta comum sozinha não substitui o acesso de desenvolvedor. Use credenciais próprias autorizadas pelo site. Não é necessário contratar um serviço para usar o caminho gratuito do Libretro.
+**Já está ativado.** Abra [Scraper.cmd](scripts/Scraper.cmd), escolha **1** para simular e depois o console. Não é preciso entrar na opção 8. Abra o relatório em `.retrodata-local`, por exemplo `scraper-n64.txt`. Procure `box-3D`, o mercado e o nome da fonte. A opção **2** aplica as mudanças com reserva. A opção **3** usa a mesma ordem de busca ao detectar alterações.
+
+### Quais fontes o programa usa
+
+| Prioridade | Fonte | Como o jogo é identificado |
+|---|---|---|
+| 1 | [ScreenScraper](https://www.screenscraper.fr/webapi2.php), se configurado | ID do catálogo, sistema e região. Primeiro tenta a caixa 3D. |
+| 2 | [Justme488](https://github.com/Justme488/3-D-Box-Art) | Título e mercado em pastas de NES, SNES, Nintendo 64, Mega Drive e PlayStation. |
+| 2 | [xlenore para PS1](https://github.com/xlenore/psx-covers) e [xlenore para PS2](https://github.com/xlenore/ps2-covers) | Cruza o nome e o mercado com o índice de códigos dos discos. No PS1, tenta Justme488 primeiro em cada mercado. |
+| 3 | ScreenScraper, quando disponível | Tenta a capa frontal 2D para a miniatura. |
+| 4 | [Libretro](https://github.com/libretro-thumbnails/libretro-thumbnails) | Procura a miniatura ou captura que ainda estiver faltando. |
+
+O programa pula a primeira fonte se faltar acesso, a cota acabar ou a imagem não passar na conferência. As coleções públicas são consultadas sem senha. A disponibilidade varia por região e edição. Por exemplo, se o catálogo declarar Europa e a única caixa for americana, ela será ignorada. Se o mesmo título puder apontar para dois discos, nenhum deles será escolhido automaticamente. O coletor também ignora os códigos da lista de capas genéricas do projeto de PS2.
+
+### Como configurar
+
+Abra [config/scraper.json](config/scraper.json) e mantenha `thumbnail` na lista `campos`. As duas opções abaixo são independentes. Troque somente os valores correspondentes, sem apagar o restante do arquivo.
+
+| Resultado desejado | `screenscraper` | `caixas3d_publicas` |
+|---|---|---|
+| Ordem automática padrão, funciona também sem senha | `true` | `true` |
+| Somente fontes sem credenciais | `false` | `true` |
+| ScreenScraper e Libretro | `true` | `false` |
+| Somente Libretro | `false` | `false` |
+
+O relatório pode mostrar **sem credenciais de API válidas** para ScreenScraper e ainda assim listar caixas 3D públicas. Confira os itens individuais. O arquivo JSON registra também a origem, a versão do índice público e o hash do conteúdo.
+
+## Acesso opcional ao ScreenScraper
+
+A [API do ScreenScraper](https://www.screenscraper.fr/webapi2.php) pede uma identificação e uma senha de desenvolvedor para o aplicativo. O nome de usuário e a senha da conta pessoal são um par separado e opcional na API. Uma conta comum sozinha não substitui o acesso de desenvolvedor. Use credenciais próprias autorizadas pelo site. Não é necessário contratar um serviço para usar o caminho gratuito do Libretro.
 
 ### Onde digitar usuário e senha
 
@@ -29,14 +58,14 @@ Para organizar jogos por gênero e número de jogadores, use as opções **6** e
 
 ### Como é escolhida a imagem
 
-Com `screenscraper` em `true` e `thumbnail` em `campos`, o programa procura capas para os seis consoles configurados. O pedido usa o ID do catálogo e o sistema. Os arquivos dos jogos permanecem no computador. A resposta precisa corresponder aos dois identificadores.
+O pedido ao ScreenScraper usa o ID do catálogo e o sistema. Os arquivos dos jogos permanecem no computador. A resposta precisa corresponder aos dois identificadores.
 
-1. O scraper procura **caixa 3D** nos mercados compatíveis configurados. Se permitido, tenta também a edição mundial `wor`. Na ausência de região, limita a consulta à opção mundial. Uma tradução brasileira não define o mercado da edição.
-2. Sem caixa 3D válida, tenta a capa frontal 2D do ScreenScraper para a miniatura. Quando faltar acesso, a cota terminar ou a fonte não tiver uma imagem válida, o Libretro pode fornecer a miniatura conforme título e região. Só uma captura de tela é usada para o campo opcional `image`.
+1. O ScreenScraper procura **caixa 3D** nos mercados compatíveis configurados. Se permitido, tenta também a edição mundial `wor`. Na ausência de região, limita a consulta à opção mundial. Uma tradução brasileira não define o mercado da edição.
+2. O coletor verifica as fontes 3D públicas antes de passar às miniaturas planas. Só uma captura de tela é usada para o campo opcional `image`.
 3. Uma caixa 3D pode ocupar os dois campos livres `boxart` e `thumbnail` usando **um único arquivo**. Se um deles já estiver preenchido, o programa preserva o valor existente. Não há substituição automática de uma capa 2D em uso. Um conteúdo idêntico localizado em outra pasta do mesmo sistema é reaproveitado pelo hash.
 4. O relatório JSON inclui a origem, o mercado e o SHA-256 da imagem aceita. Uma quota, indisponibilidade ou falta de identidade pode deixar jogos sem imagem. Se uma coleta falhar, confira a data do último relatório antes de aplicar.
 
-Para usar exclusivamente o Libretro, altere `"screenscraper": true` para `"screenscraper": false` em [config/scraper.json](config/scraper.json). A opção **8** fornece acesso para a sessão e não modifica essa configuração. O botão de observar acompanha o catálogo e a configuração. Para fazer outra tentativa após recuperar acesso ou cota, inicie uma nova simulação.
+A opção **8** fornece acesso para a sessão e não modifica essa configuração. O botão de observar acompanha o catálogo e a configuração. Para fazer outra tentativa após recuperar acesso ou cota, inicie uma nova simulação.
 
 ## 1. Abrir e fazer a primeira simulação
 

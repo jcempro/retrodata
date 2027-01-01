@@ -6,7 +6,7 @@ Configuração, catálogos e ferramentas para manter um acervo Batocera em portu
 ## Começar pelo Windows
 
 - [Instalar ou atualizar o diagnóstico do mini PC](GUIA-HOMOLOGACAO.md) usando [Instalar.cmd](scripts/Instalar.cmd).
-- [Obter caixas 3D e configurar o acesso ao ScreenScraper](GUIA-SCRAPER.md) na opção **8** de [Scraper.cmd](scripts/Scraper.cmd).
+- [Obter caixas 3D sem senha](GUIA-SCRAPER.md#caixas-3d-sem-senha) na opção **1** de [Scraper.cmd](scripts/Scraper.cmd). A opção **8** também permite incluir o ScreenScraper.
 - [Consultar todos os scripts e bibliotecas](GUIA-FERRAMENTAS.md) por tarefa, configuração e efeito nos arquivos.
 
 ## Primeira conferência

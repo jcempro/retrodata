@@ -8,8 +8,8 @@
 |---|---|---|
 | Instalar ou atualizar o diagnóstico no mini PC | [Instalar.cmd](scripts/Instalar.cmd) | Atualiza o pacote se necessário, ativa o serviço, executa o teste e recolhe o log |
 | Trazer apenas o relatório já existente | [Diagnostico.cmd](scripts/Diagnostico.cmd) | Copia o último JSON do SHARE |
-| Buscar caixas 3D | [Scraper.cmd](scripts/Scraper.cmd) → **8** → **1** | Pede o acesso ao ScreenScraper na janela e simula uma coleta |
-| Buscar capas sem credenciais | **Scraper.cmd** → **1** | Simula com o Libretro quando não há credenciais de API |
+| Buscar caixas 3D sem senha | [Scraper.cmd](scripts/Scraper.cmd) → **1** | Tenta as coleções 3D públicas, depois as miniaturas do Libretro |
+| Incluir o ScreenScraper | **Scraper.cmd** → **8** → **1** | Recebe as credenciais na janela, prioriza as caixas 3D da API e mantém as fontes públicas |
 | Aplicar a coleta ou repeti-la automaticamente | **Scraper.cmd** → **2** ou **3** | Publica com reserva. A opção 3 aplica já na primeira rodada |
 | Desfazer um lote local | **Scraper.cmd** → **4** | Confere a reserva e pede o código do lote |
 | Conferir ou criar listas de gênero, Coop e Versus | **Scraper.cmd** → **6** ou **7** | Simula ou aplica as coleções, respectivamente |
@@ -54,6 +54,7 @@ Em PowerShell 7, abra a pasta `roms` antes de executar `.\bindBRs.ps1 -VerifyOnl
 | `scraper.py` | Prepara as bibliotecas privadas e abre o menu com `--menu`. O atalho repassa `--sistema n64`, `--atualizar` para renovar o índice, `--aplicar` para publicar e `--observar --aplicar` para acompanhar mudanças. |
 | `coleta.py` | Módulo de execução chamado pelo lançador. Usa [scraper.json](config/scraper.json) para sistemas, mercados, fontes, papéis, limite, cache, intervalo e exceções. `--organizar-cartuchos` é um modo separado para um sistema de cartucho. |
 | `screenscraper.py` | Consulta a API2, compara ID e plataforma, seleciona o mercado e tenta caixa 3D antes da 2D. A [opção 8](GUIA-SCRAPER.md#onde-digitar-usuário-e-senha) recebe os dados privados. |
+| `caixas3d.py` | Busca caixas no Justme488 e no xlenore. Mantém índices conferidos em `.retrodata-local/caixas3d`. Ativo por padrão em [scraper.json](config/scraper.json) com `caixas3d_publicas`. Consulte [como funciona](GUIA-SCRAPER.md#caixas-3d-sem-senha). |
 | `entrada.py` | `--sistema n64` compara a pasta de entrada. `--manifesto` simula associações. Só use `--manifesto --aplicar` após conferir o resultado. Veja o [modelo do manifesto](MANUTENCAO.md#integração-por-manifesto-de-scraper). |
 
 Confira `.retrodata-local/scraper-<sistema>.txt`. O JSON correspondente contém o plano e os hashes. Quando uma caixa atende a dois campos, ambos podem apontar para o mesmo caminho. Isso evita duplicar a imagem. Uma lista de jogos sem correspondência indica que faltaram evidências ou mídias válidas.
@@ -99,6 +100,6 @@ Os cinco módulos Python do aparelho ficam em `system/configs/emulationstation`.
 
 As versões diretas são fixadas em `scripts/scraper.py`. As dependências indiretas são resolvidas pelo instalador. Para listar a cadeia instalada no Windows, execute `.\.retrodata-local\scrapy-env\Scripts\python.exe -m pip list`. Não altere manualmente os arquivos internos do ambiente.
 
-A [conferência de Windows e WSL](MANUTENCAO.md#conferir-windows-e-wsl-com-a-mesma-suíte) usa `tests/validar_plataforma.py` e depois `--comparar`. Os arquivos `tests/test_*.py` são descobertos automaticamente. Para rodar uma parte, use `.\.retrodata-local\scrapy-env\Scripts\python.exe -B -m unittest discover -s tests -p test_implantar.py`. Troque o último nome por `test_screenscraper.py` para validar as caixas com respostas simuladas.
+A [conferência de Windows e WSL](MANUTENCAO.md#conferir-windows-e-wsl-com-a-mesma-suíte) usa `tests/validar_plataforma.py` e depois `--comparar`. Os arquivos `tests/test_*.py` são descobertos automaticamente. Para rodar uma parte, use `.\.retrodata-local\scrapy-env\Scripts\python.exe -B -m unittest discover -s tests -p test_implantar.py`. Troque o último nome por `test_screenscraper.py` para testar a API simulada ou `test_caixas3d.py` para validar as alternativas públicas sem acesso à rede.
 
 O teste opcional `tests/ensaio_scraper.py` usa internet e o ambiente do scraper. Trabalha em cópia temporária de Nintendo 64 com jogos simulados, procura imagens reais e confere repetição e reversão. Requer imagens disponíveis para os campos vagos. Não use esse ensaio para comprovar o funcionamento da GPU ou da TV.
