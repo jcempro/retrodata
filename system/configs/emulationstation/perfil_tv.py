@@ -57,13 +57,29 @@ ARCADE = [
 ]
 
 
+SERVICO = 'system/services/Retrodata44'
+WINDOWS = [
+    ES + 'retrodata_windows.py',
+    ES + 'homologar_windows.py',
+    ES + 'es_systems_retrodata.cfg',
+]
+EXTRAS = {
+    'homologar_44.py': ES + 'homologar_44.py',
+    'homologar_windows.py': WINDOWS[1],
+    WINDOWS[0]: WINDOWS[0],
+    WINDOWS[2]: WINDOWS[2],
+    'bios.json': 'config/bios-44.json',
+}
+MEMBROS = ['__main__.py', *ARCADE, *EXTRAS, 'versoes.json']
+
+
 def integrar(dados, pacote, plano):
     """Instala a sobreposição por último, sem extrair nomes do ZIP."""
     import zipfile
 
     with zipfile.ZipFile(pacote) as z:
         exigir(
-            sorted(z.namelist()) == sorted(['__main__.py', *ARCADE]),
+            sorted(z.namelist()) == sorted(MEMBROS),
             'pacote divergente',
         )
         for nome in ARCADE:
@@ -302,9 +318,16 @@ def restaurar(dados, boot, identificador):
     for nome, (i, anterior, novo) in m.items():
         exigir(
             nome
-            in {CONF, BOOT, *ARCADE, *(destino(t) for t in FILTROS)}
+            in {
+                CONF,
+                BOOT,
+                SERVICO,
+                *WINDOWS,
+                *ARCADE,
+                *(destino(t) for t in FILTROS),
+            }
             and type(i) is int
-            and 0 <= i < 5 + len(ARCADE),
+            and 0 <= i < 6 + len(ARCADE) + len(WINDOWS),
             'mapa inválido',
         )
         p = arquivo(boot if nome == BOOT else dados, nome)
@@ -488,7 +511,27 @@ def main():
     cli.add_argument(
         '--leve', action='store_true', help='sem filtros'
     )
+    acao.add_argument('--homologar', action='store_true')
+    cli.add_argument('--corrigir', action='store_true')
+    cli.add_argument('--rapido', action='store_true')
+    cli.add_argument('--instalar-servico', action='store_true')
     args = cli.parse_args()
+    if (
+        args.corrigir or args.rapido or args.instalar_servico
+    ) and not args.homologar:
+        cli.error('use --homologar')
+    if args.instalar_servico and not args.corrigir:
+        cli.error('o serviço exige --corrigir')
+    if args.rapido and args.corrigir:
+        cli.error('modo rápido é somente diagnóstico')
+    if args.homologar:
+        if not sys.argv[0].endswith('.pyz'):
+            cli.error('use retrodata44.pyz --homologar')
+        from homologar_44 import executar
+
+        return executar(
+            sys.modules[__name__], Path(sys.argv[0]).resolve(), args
+        )
     dados, boot = Path('/userdata'), Path('/boot')
     if args.restaurar:
         print(

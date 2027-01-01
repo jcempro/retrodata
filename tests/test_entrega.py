@@ -88,7 +88,11 @@ class Entrega(unittest.TestCase):
                         ):
                             self.assertIn(
                                 no.module.split('.')[0],
-                                sys.stdlib_module_names,
+                                sys.stdlib_module_names
+                                | {
+                                    'homologar_44',
+                                    'homologar_windows',
+                                },
                             )
                         if isinstance(no, ast.Import):
                             for item in no.names:

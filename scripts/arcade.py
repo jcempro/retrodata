@@ -654,17 +654,54 @@ def rotas(
     return relatorio
 
 
+def versoes(raiz):
+    """Impressões da entrega sem jogos nem segredos."""
+    saida = {}
+    for glob in (
+        'roms/windows/windows.launcher.sh',
+        'roms/windows/*/*.pc',
+        'system/configs/emulationstation/collections/custom-*.cfg',
+        'system/configs/emulationstation/collections/retrodata.json',
+        'scripts/*.py',
+        'scripts/*.ps1',
+        'scripts/*.cmd',
+        'roms/*.ps1',
+        'config/*.json',
+        'config/*.common',
+        'shaders/configs/retrodata-*/rendering-defaults.yml',
+    ):
+        for p in raiz.glob(glob):
+            if '[81459]' in p.name:
+                continue
+            rel = p.relative_to(raiz).as_posix()
+            b = filho(raiz, rel).read_bytes()
+            if rel.endswith('.py'):
+                compile(b, rel, 'exec')
+            elif rel.endswith('.json'):
+                json.loads(b)
+            saida[rel] = hashlib.sha256(b).hexdigest()
+    return serializar(saida)
+
+
 def pacote(raiz, *, mapa=None):
-    """Empacota só o instalador e os três arquivos de arcade."""
+    """Empacota o perfil, as pontes e o diagnóstico sem jogos."""
     from io import BytesIO
 
-    from perfil_tv import ARCADE, ES
+    from perfil_tv import ARCADE, ES, EXTRAS
 
     memoria = BytesIO()
     with zipfile.ZipFile(memoria, 'w') as z:
-        for nome in [ES + 'perfil_tv.py', *ARCADE]:
+        membros = {
+            '__main__.py': ES + 'perfil_tv.py',
+            **{n: n for n in ARCADE},
+            **EXTRAS,
+            'versoes.json': 'versoes.json',
+        }
+        for alvo, nome in membros.items():
             origem = filho(raiz, nome)
-            if mapa is not None and nome.endswith('arcade-44.json'):
+            if alvo == 'versoes.json':
+                dados = versoes(raiz)
+            elif mapa is not None and nome.endswith('arcade-44.json'):
                 dados = mapa
             else:
                 dados = origem.read_bytes().replace(b'\r\n', b'\n')
@@ -675,14 +712,19 @@ def pacote(raiz, *, mapa=None):
             if nome.endswith('.py'):
                 compile(dados, nome, 'exec')
             elif nome.endswith('.json'):
-                exigir(json.loads(dados)['rotas'], 'mapa vazio')
+                obj = json.loads(dados)
+                exigir(
+                    obj.get('rotas')
+                    if nome.endswith('arcade-44.json')
+                    else obj,
+                    'dados ausentes',
+                )
             else:
                 exigir(
                     ET.fromstring(dados).findtext('system/name')
-                    == 'fbneo',
+                    == ('fbneo' if nome in ARCADE else 'windows'),
                     'sobreposição incorreta',
                 )
-            alvo = nome if nome in ARCADE else '__main__.py'
             item = zipfile.ZipInfo(alvo)
             item.create_system = 3
             item.external_attr = 0o100644 << 16

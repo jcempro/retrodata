@@ -86,14 +86,18 @@ def marcas(raiz):
         *('scripts/' + n for n in CODIGO),
     ]:
         inventario.append((nome, digest(filho(raiz, nome))))
+    from perfil_tv import EXTRAS
+
     codigo = [
-        digest(filho(raiz, ES + n))
+        digest(filho(raiz, n))
         for n in (
-            'perfil_tv.py',
-            'retrodata_arcade.py',
-            'es_systems_retrodata_arcade.cfg',
+            ES + 'perfil_tv.py',
+            ES + 'retrodata_arcade.py',
+            ES + 'es_systems_retrodata_arcade.cfg',
+            *EXTRAS.values(),
         )
     ]
+    codigo.append(hashlib.sha256(arcade.versoes(raiz)).hexdigest())
     return {
         'acervo': chave(sorted(inventario)),
         'instalador': chave(codigo),
