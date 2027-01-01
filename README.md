@@ -8,6 +8,7 @@ Configuração, catálogos e ferramentas para manter um acervo Batocera em portu
 - [Instalar ou atualizar o diagnóstico do mini PC](GUIA-HOMOLOGACAO.md) usando [Instalar.cmd](scripts/Instalar.cmd).
 - [Obter caixas 3D sem senha](GUIA-SCRAPER.md#caixas-3d-sem-senha) na opção **1** de [Scraper.cmd](scripts/Scraper.cmd). A opção **8** também permite incluir o ScreenScraper.
 - [Consultar todos os scripts e bibliotecas](GUIA-FERRAMENTAS.md) por tarefa, configuração e efeito nos arquivos.
+- [Conferir arquivos e ativar a proteção do Git em um novo clone](GUIA-FERRAMENTAS.md#conferir-o-que-vai-para-o-git).
 
 ## Primeira conferência
 

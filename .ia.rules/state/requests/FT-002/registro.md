@@ -176,3 +176,9 @@ Chat do desenvolvedor · SHA-256 882bbef2dfb72607d9f8a6587984737fec16b23797d9ed9
 1. Conferir inventário físico, índice Git e regras de exclusão. Preservar a suspensão 81459 e separar scripts e listas do conteúdo de jogos, música e vídeo.
 2. Versionar os recursos reutilizáveis, validar formatos e proteger o índice contra omissões e conteúdo indevido. Não incluir relatórios privados, backups nem utilitários de terceiros.
 3. Provar os controles com entradas positivas e negativas, conferir a árvore final e confirmar o hash remoto.
+
+### Execução do adendo 22
+
+F09 e F18 em e3a03cc3a8. [Conferência e ativação por clone](../../../../GUIA-FERRAMENTAS.md#conferir-o-que-vai-para-o-git). A revisão encontrou oito gamelists ativas, dez CSVs, 33 coleções geradas e três manuais já rastreadas. Incluídos sete menus XML existentes, dois scripts avulsos e 22 mapas SHA-256 verificados contra os pares de lançador e executável, sem executar jogos. Permanecem locais os mapas vazios, o mapa suspenso, cópias antigas e o conversor externo. Preservados o encaminhador de 81459 e as imagens já rastreadas. Nenhuma exclusão de Atari.
+
+Originais de dois scripts e do XML de FBNeo reservados antes do ajuste de espaços finais. Igualdade da árvore XML conferida. Parser do PowerShell e bash -n aprovados. Em índice isolado, 14 inclusões indevidas, quatro omissões e duas divergências de hash foram detectadas. Gancho local ativo com core.hooksPath em .githooks. Conferência aprovada no Git para Windows e Ubuntu WSL2. Eliminada a disputa pelo índice da consulta diff de .gitignore e isolada a opção literal de check-ignore. A paridade dos 193 casos por plataforma foi reconfirmada.

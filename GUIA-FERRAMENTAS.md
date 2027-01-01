@@ -87,6 +87,32 @@ Confira `.retrodata-local/scraper-<sistema>.txt`. O JSON correspondente contém 
 
 Os cinco módulos Python do aparelho ficam em `system/configs/emulationstation`. O instalador integra os módulos de diagnóstico ao pacote. As sobreposições `es_systems_retrodata.cfg` e `es_systems_retrodata_arcade.cfg` pertencem à ativação dos jogos.
 
+## Conferir o que vai para o Git
+
+O Git guarda as ferramentas, as configurações portáveis e as listas. Em uma cópia nova, os catálogos apontam para arquivos que você precisa disponibilizar localmente. Os jogos, as BIOS, as músicas, os vídeos e as credenciais ficam fora. As imagens já versionadas permanecem. O scraper guarda novos downloads no acervo local.
+
+Se você só usa o Batocera, pode pular esta seção. Para contribuir pelo Windows, abra o PowerShell na pasta do projeto com Git e Python 3.10 ou superior disponíveis. Execute uma vez em cada clone de confiança.
+
+```powershell
+git config --get core.hooksPath
+python -I -B .githooks/conferir.py
+```
+
+Se o primeiro comando mostrar outra pasta, preserve a configuração existente e integre a conferência ao gancho usado pela equipe. Se a saída estiver vazia e a conferência passar, ative a verificação automática nesta cópia.
+
+```powershell
+git config --local core.hooksPath .githooks
+git hook run pre-commit
+```
+
+Antes de cada commit, o Git executa [a conferência](.githooks/conferir.py). Ela lê o índice, ou seja, a seleção preparada para o commit. Confira a seleção com `git diff --cached --name-status`. Se faltar um arquivo do projeto, revise o caminho e adicione só esse arquivo com `git add -- "caminho"`. Para retirar uma inclusão indevida da seleção sem apagar o original, use `git restore --staged -- "caminho"`. Repita a conferência.
+
+As coleções “Boa história”, “Fliperamas” e “Tem campanha” são manuais. As demais coleções geradas têm seu conteúdo conferido pelo índice `retrodata.json`. Ao atualizar uma lista gerada, prepare também o índice correspondente. No Windows, mantenha juntos o encaminhador `.pc` e seu mapa `.sha256.json`. A conferência compara o hash do encaminhador e a estrutura do mapa sem abrir o jogo. Para conferir o executável local, use o diagnóstico do Windows. Mapas vazios, cópias antigas e o mapa com leitura suspensa ficam de fora.
+
+Em `roms`, só são admitidos os caminhos previstos para arquivos do projeto. Para incorporar uma nova plataforma ou tipo de recurso, ajuste a lista em `.gitignore` e em `.githooks/conferir.py`, confira com `git check-ignore -v --no-index -- "caminho"` e teste uma inclusão válida e uma indevida. A conferência é local. Um clone novo precisa da ativação acima.
+
+Dois utilitários antigos foram preservados para consulta. O [renomeador de Neo Geo](roms/fbneo/rename.neogeo.ps1) pode mudar nomes sem atualizar as referências do catálogo. Use apenas em cópia isolada, inclusive com `-WhatIf`, pois há teste de escrita. O [lançador de Broforce](roms/windows/Broforce%20%28BR%29/launch.sh) é avulso. O fluxo do Batocera continua usando o arquivo `.pc` e `windows.launcher.sh`.
+
 ## Bibliotecas e testes
 
 | Componente | Função e configuração |
