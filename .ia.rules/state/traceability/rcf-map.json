@@ -506,6 +506,21 @@
     },
     {
       "artifacts": [
+        "scripts/diagnostico.py",
+        "system/configs/emulationstation/homologar_44.py",
+        "tests/test_diagnostico.py"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "b4c40fa9dd7fd54ba631fbbd",
+      "line": 53,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "ec9f51aa48087b042b489ad9f35dc3ba5930caceab2a0d3008276c0ee2f3ccca",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "system/batocera.conf"
       ],
       "commit": "",
