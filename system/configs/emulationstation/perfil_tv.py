@@ -57,6 +57,7 @@ ARCADE = [
 ]
 
 
+PACOTE = 'system/retrodata44.pyz'
 SERVICO = 'system/services/Retrodata44'
 WINDOWS = [
     ES + 'retrodata_windows.py',
@@ -322,6 +323,7 @@ def restaurar(dados, boot, identificador):
                 CONF,
                 BOOT,
                 SERVICO,
+                PACOTE,
                 *WINDOWS,
                 *ARCADE,
                 *(destino(t) for t in FILTROS),

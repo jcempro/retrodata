@@ -24,6 +24,12 @@ def ler(p):
         b = f.read((1 << 20) + 1)
     if len(b) > 1 << 20:
         raise ValueError('arquivo muito grande')
+    return b, validar(b)
+
+
+def validar(b):
+    if len(b) > 1 << 20:
+        raise ValueError('arquivo muito grande')
     d = json.loads(b.decode('utf-8'))
     if d.get('esquema') != 1 or d.get('origem') != 'retrodata44':
         raise ValueError('formato desconhecido')
@@ -45,11 +51,15 @@ def ler(p):
                 'PENDENTE',
             ) or not re.fullmatch('[a-z0-9_]{1,64}', i['codigo']):
                 raise ValueError('item inválido')
-    return b, d
+    return d
 
 
 def importar(origem, raiz=ROOT):
-    b, d = ler(origem)
+    return guardar(ler(origem)[0], raiz)
+
+
+def guardar(b, raiz=ROOT):
+    d = validar(b)
     destino = filho(raiz, PASTA + '/diagnostico.json')
     destino.parent.mkdir(parents=True, exist_ok=True)
     anterior = ler(destino)[0] if destino.exists() else None

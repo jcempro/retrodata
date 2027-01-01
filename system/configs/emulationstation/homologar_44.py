@@ -892,7 +892,7 @@ class Auditoria:
             'Preservar o serviço local e revisar pacote.',
         )
 
-    def corrigir(self, args):
+    def exigir_ocioso(self):
         if (
             not self.verificado
             or not self.gravavel
@@ -911,6 +911,9 @@ class Auditoria:
                     raise RuntimeError('em uso')
             except FileNotFoundError:
                 continue
+
+    def corrigir(self, args):
+        self.exigir_ocioso()
         alvos = list(self.mudancas)
         self.reserva = self.tv.aplicar(self.dados, self.mudancas)
         if self.reserva:

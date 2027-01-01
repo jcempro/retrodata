@@ -743,6 +743,7 @@ def distribuir(raiz):
     if antes != bruto:
         salvar(p, bruto, antes)
     print(p, hashlib.sha256(bruto).hexdigest())
+    return bruto
 
 
 def main():
