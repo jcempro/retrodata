@@ -536,6 +536,21 @@
     },
     {
       "artifacts": [
+        "scripts/coleta.py",
+        "scripts/screenscraper.py",
+        "tests/test_screenscraper.py"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "322a06d4ecdfa41dd519c230",
+      "line": 61,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "27bcd291ac19169ef6974be602437ec7a75f49091ba6600345ca94b9517ee2c4",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "system/batocera.conf"
       ],
       "commit": "",

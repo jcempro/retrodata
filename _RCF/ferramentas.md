@@ -55,3 +55,7 @@ A descrição do fluxo identifica o código observado. Os requisitos numerados d
 ## Instalação pelo Windows · FT-002, adendo 19
 
 **F15.** A distribuição pelo Windows DEVE autenticar o destino por SSH, conferir o Batocera 44 antes de instalar, usar SHARE com alternativa por SSH e verificar a integridade antes da execução. DEVE preservar originais, proteger atualizações concorrentes, reverter falha de instalação, confirmar a habilitação do serviço e recolher somente diagnóstico completo novo do pacote verificado. A repetição NÃO DEVE duplicar arquivos idênticos, expor credenciais ou alterar preferências de jogo. [PENDENTE-CODIGO]
+
+## Caixas tridimensionais · FT-002, adendo 20
+
+**F16.** Para papéis vagos de capa, o scraper DEVE preferir caixa 3D do ScreenScraper com identidade, sistema e mercado conferidos. DEVE respeitar os limites da fonte, manter as alternativas gratuitas, preservar referências ocupadas e reutilizar a transação de mídia por conteúdo. Credenciais NÃO DEVEM integrar código, configurações versionadas, argumentos, pacotes ou relatórios. [PENDENTE-CODIGO]
