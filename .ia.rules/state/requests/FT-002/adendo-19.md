@@ -1,0 +1,1 @@
+Automatize também a instalação e atualização do pacote pelo Windows, via SHARE e SSH, incluindo a ativação do serviço, execução da homologação e coleta do log, sem necessidade de intervenção manual no Batocera.

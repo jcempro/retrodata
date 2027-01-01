@@ -131,3 +131,11 @@ Implementação c7b6b857d1. [Guia de uso](../../../../GUIA-HOMOLOGACAO.md). Paco
 Paridade de 157 casos sem omissão. Windows Python 3.14.0 em 38.65 s e Ubuntu WSL2 Python 3.12.3 em 311.17 s. SHA-256 das entradas 29de53a58f7e53bbf037cda717cb26ebbfbf1001fced07380158735d7bac8c07. Relatórios locais testes-windows.json e testes-linux.json. Ruff sem ocorrências nos arquivos Python modificados.
 
 Pendente no mini PC a medição física em ext4, acesso SMB real, confirmação de drivers, áudio, controles, tela e jogos nas duas TVs. Recolher system/logs/retrodata/diagnostico.json pelo SHARE. Nenhum teste local substitui esse aceite. Nenhum original do acervo alterado.
+
+## [Adendo 19](adendo-19.md) · 2027-01-01
+
+Chat do desenvolvedor · SHA-256 3cef9d90a2b25aa1b0c83872f1964b5981ed772efb6b9d5bb4366ef5d7663c3b. FT-002. _RCF/ferramentas.md. Automação autorizada pelo Windows sem intervenção no aparelho.
+
+1. Estender a distribuição e a homologação para integrar SSH autenticado e SHARE, com verificação do destino, da versão e da cópia.
+2. Proteger instalação e atualização com reserva e reversão, ativar o serviço pela ferramenta do Batocera e validar o relatório recém-gerado.
+3. Ensaiar falhas e repetição em isolamento. Documentar o atalho no Windows, autenticação, coleta e limites da comprovação física.
