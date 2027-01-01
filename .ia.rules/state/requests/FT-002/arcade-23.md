@@ -51,3 +51,9 @@ Base de trabalho aa24e43156. A03 acrescentou 368 bytes aos 15.957 bytes do módu
 | Relatório local rotas-44.json | 9020b8f3f0e6e8a1fc4f7a88a168b6bca9a5be12dfcb5d48c309c209e72d8c4c |
 | Pacote retrodata44.pyz | e9b03c5aee272b1f2875e52f20cedf1630e68d133edc8c6aeae85631c815cf32 |
 | CSV local | 291dd7d87839ee9247a5ad52f65f96ce4bf8bf0e1f42da7afb98dacca9aaa145 |
+
+## Conferência independente
+
+O LocalWorker executou `scripts/saldo_arcade.py` em leitura no job `d4d08bad-a1c0-45cc-9434-6562f3b92b56`, sem inferência. Saída 0 e hash do pacote iguais aos da reprodução local. Confirmou as 1.019 chaves, 309 receitas e 1.027 fontes. Entre as 734 entradas anteriores à primeira revisão, confirmou 716 padrão e 18 condicionais. As demais 504 coincidiram com os grupos do CSV. A conferência recebeu Q8S 10/10 após comparação desses resultados, sem avaliar jogabilidade.
+
+Na captura do Worker, dev estava seis commits à frente da referência local origin/dev e havia edições nos três guias. A captura antecedeu o commit de documentação 2a4cc2e195. A sincronização de governança v0.1.31 ocorrida em paralelo foi preservada. A diferença para o remoto af2fa23254 contém apenas o escopo desta solicitação.
