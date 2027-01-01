@@ -659,6 +659,36 @@
     },
     {
       "artifacts": [
+        "system/batocera.conf",
+        "system/configs/emulationstation/perfil_tv.py",
+        "tests/test_perfil_tv.py"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "df6a399c992e31d193c63d68",
+      "line": 115,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "35656d0252e90c36911a8224e71170293dc81a774141ffae59b2f104ea7e77c4",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
+        "scripts/arcade.py",
+        "system/configs/emulationstation/retrodata_arcade.py",
+        "tests/test_rotas.py"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "d840f7f0fa994ca225c789c0",
+      "line": 117,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "a1d044c03bc96f6903094f2f8962340a7192fb016339ea1ab82078bacba520af",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "roms/NormalizaNomesROMs.ps1",
         "system/batocera.conf"
       ],
