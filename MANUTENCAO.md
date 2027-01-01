@@ -105,6 +105,44 @@ O [contrato do Windows](_RCF/sistemas.md) contém o caminho exato, o exemplo de 
 
 `--iniciar-vazios` escreve apenas nos mapas vazios existentes, com backup. São conferidos o encaminhador e o executável de destino. Uma divergência não é sobrescrita. Verificar o mapa não inicia o launcher. A montagem do dispositivo precisa permitir execução do launcher e manter as permissões ou o equivalente no sistema alvo. O teste de encaminhamento utiliza Bash e um Wine artificial. O resultado não habilita nenhum jogo automaticamente.
 
+## TV e arcade no Batocera 44
+
+O perfil do miniPC x86_64 com Intel integrada e 8 GB combina uma saída de até 1920×1080 nas duas TVs com a proporção do núcleo. Um jogo 4:3 usa 1440×1080 centralizados em uma saída Full HD 16:9. As faixas laterais preservam a geometria. O PCSX2 inicia em tela cheia, com escala interna 1×, proporção automática, escala inteira e FXAA desligados e pré-carga parcial de texturas. Menos pixels internos reduzem o custo na GPU. Uma TV UHD amplia o sinal Full HD. Os jogos de PC e Steam recebem o limite de saída do lançador. Resolução interna, tela cheia, qualidade e desempenho desses jogos dependem também de cada motor.
+
+### Instalação e reversão
+
+1. No PC, execute `python -B -X utf8 scripts/arcade.py --pacote`. A saída local `.retrodata-local/retrodata44.pyz` contém somente o instalador, o mapa de hashes, a ponte e a sobreposição de arcade. O pacote não precisa de internet. Copie esse arquivo para `/userdata/retrodata44.pyz` no Batocera 44. Ao usar o compartilhamento SHARE, a raiz já corresponde a `/userdata`.
+2. Feche os jogos e evite alterações simultâneas no menu. Execute a simulação e depois a aplicação no terminal do aparelho. A cópia integral de `batocera.conf` do repositório sobre o arquivo pessoal é desnecessária.
+
+```sh
+/usr/bin/python3 -I -B /userdata/retrodata44.pyz
+/usr/bin/python3 -I -B /userdata/retrodata44.pyz --aplicar
+```
+
+3. Guarde o ID de `reserva`. Reinicie o Batocera e repita a simulação em cada TV. Confira `resolucao`, `hz`, `filtros`, `alertas` e `alteracoes`. Saída 0 indica plano convergido ou aplicado sem alertas. Saída 3 indica alteração simulada ou alerta, inclusive boot protegido. Saída 1 indica falha. A partição de boot só recebe `es.resolution=max-1920x1080` se o arquivo existir e for gravável. Em boot protegido, ajuste a resolução máxima no menu, confirme após reiniciar e mantenha o limite de vídeo dos jogos. O instalador não remonta partições.
+4. Para privilegiar fluidez, use `--aplicar --leve`. O modo leve retira os filtros geridos e mantém o enquadramento. Para desfazer, execute `/usr/bin/python3 -I -B /userdata/retrodata44.pyz --restaurar ID`, substituindo ID pelo identificador retornado. Restaure na ordem inversa das aplicações. Arquivos editados depois da aplicação bloqueiam a reversão. As reservas em `/userdata/system/.retrodata-tv/` contêm configurações pessoais e ficam fora do Git e da sincronização.
+5. Se a árvore já estiver implantada, `/userdata/system/configs/emulationstation/perfil_tv.py` oferece os mesmos comandos para o vídeo. A versão avulsa pressupõe que os três arquivos de arcade já estejam na pasta do frontend. Para desativar somente a ponte, mova `es_systems_retrodata_arcade.cfg` para fora da pasta em uma reserva local e reinicie o menu. Preserve a sobreposição independente do Windows.
+
+A aplicação ajusta as chaves de geometria reconhecidas também por pasta e jogo nos sistemas do perfil. Remove dimensões fixas do RetroArch e os bloqueios globais de driver e shader. Preserva chaves alheias e avisa sobre outras preferências de vídeo. O perfil procura os passes Slang da imagem 44 em `/usr/share/batocera/shaders` ou nos shaders do usuário. Instala as seleções YAML em `/userdata/shaders/configs/`. NES, SNES e Mega Drive usam xBRZ 2×. The Lion King, The Magical Quest, World of Illusion e Tiny Toon Adventures recebem Anime4K pela identidade exata do arquivo. É uma escolha visual experimental para ilustração 2D. PS2, PS1, N64, arcade e jogos de PC ficam sem esses filtros por padrão. Se faltar um passe, o instalador tenta a alternativa disponível, inclusive xBRZ GLSL local. Em nova execução, erro de shader no último log ou hardware sem confirmação seleciona o modo leve. Não há medição automática de FPS do jogo.
+
+### Arcade por conteúdo
+
+A pasta de arcade catalogada nesta base é `roms/fbneo`. Ao selecionar um título, a ponte compara o SHA-256 com `arcade-44.json`, procura um núcleo disponível e prepara o nome curto em pasta privada, primeiro em `/tmp`, depois no armazenamento de usuário em falta de espaço. A seleção prefere composição exata, depois conjunto completo com extras. Em empate de critérios entre núcleos, tenta FBNeo, MAME 2003 Plus e MAME 2000. A pasta inclui o pai verificado quando necessário. Para Neo Geo no MAME, chips de BIOS presentes no acervo, identificados por CRC e SHA-1, recebem os nomes exigidos em um ZIP transitório. O FBNeo encontra `bios/neogeo.zip` diretamente. A sessão conserva os argumentos de controle e usa `batocera-launch`. Ao sair, descarta as cópias. O nome curto e o sistema escolhido afetam a identificação de saves e configurações específicas. Nenhum save anterior é movido. Sem prova de uma rota, o comando original permanece disponível e o erro do núcleo ainda é possível.
+
+Para simular a preparação por jogo sem iniciar o emulador, use no aparelho o comando abaixo. O relatório JSONL vai para a saída padrão. O código 3 indica pelo menos uma entrada sem rota confirmada. O teste faz leitura integral e cópias temporárias, portanto reserve espaço e tempo.
+
+```sh
+/usr/bin/python3 -I -B /userdata/system/configs/emulationstation/retrodata_arcade.py --verificar
+```
+
+Para atualizar a associação após mudança do acervo, execute no PC `python -B -X utf8 scripts/arcade.py --rotas --baixar --publicar`. A rede só fornece DATs públicos com revisões e SHA-256 fixados. Em cache íntegro, omita `--baixar`. A execução testa os arquivos e grava o relatório local `.retrodata-local/rotas-44.json`. O código 3 mantém os casos individuais pendentes. A perda de uma chave publicada bloqueia a troca do mapa. Gere novamente o pacote após revisar o mapa. Nenhuma extensão é trocada para simular uma conversão.
+
+### Aceite no equipamento
+
+- Em cada TV, desligue zoom e overscan, use o modo de jogo, confirme 1080p e verifique a frequência negociada. Em Area 51, confira a imagem inteira, centrada e sem moldura. Repita com um título vertical, um 4:3 e um 16:9.
+- Compare uma cena movimentada de NES, SNES e Mega Drive com e sem filtros. Verifique legibilidade, regularidade, áudio e velocidade nativa, inclusive 50 Hz em jogos PAL. Compare The Lion King com e sem Anime4K.
+- No menu, teste 3Stooges, 005 e 1000 Miglia pelos três núcleos, além de Aof e Gyrussce para BIOS e pai. Confirme imagem, comandos, gravação, saída e retomada. Verifique os mesmos itens em PS2 e nos jogos de PC efetivamente disponíveis. Inspecione `/userdata/system/logs/es_launch_stderr.log` após cada falha.
+
 ## Dados, conjuntos e retorno de lotes
 
 - `python -B -X utf8 scripts/acervo.py --consultar-wikidata` lê os QIDs de `config/fontes.json` sem cache de data, exige dia gregoriano completo, plataforma e país da edição e registra a revisão com `--aplicar`. O campo `artigo` fixa a identidade da página no idioma `wiki`. Sem ID local, exija o caminho exato associado ao título no sistema. A opção é combinável com `--consultar-steam`. Nenhum modelo decide a gravação.

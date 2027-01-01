@@ -38,7 +38,7 @@ Chat do desenvolvedor · SHA-256 8f883084f7f728bb0681f74895b825ec17a5bd3f59236ab
 - 33860078c81c7b026824fe0236aa3269dc8601a27773b61c7bb6142cfc7158e9 · Area 51 em fração inferior esquerda sob moldura PS2 de tela inteira.
 - e1f93b997bfb817101732ec6da0a4b88462dac3bd9d697bb208cbc45386658ac · FBNeo informa “Romset is unknown”.
 
-Plano do item 3 da FT-002, antes do aceite presencial
+[Provas de vídeo e arcade](tv-arcade.md) · Plano do item 3 da FT-002, antes do aceite presencial
 
 1. Confrontar vídeo, filtros e carga com a versão 44 para x86_64 Intel. Preparar perfil persistente, reversível e diagnóstico no alvo.
 2. Conferir firmware local antes de buscar fonte gratuita autorizada. Cruzar componentes com DAT fixado. Integrar carga por nome curto sem mover originais nem duplicar permanentemente o acervo.

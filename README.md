@@ -27,6 +27,10 @@ O resultado depende dos sistemas disponíveis. A presença do XML em um clone n�
 - Em `bios/`, compare o requisito do núcleo com a verificação de BIOS da instalação. Em `music/`, confira o conteúdo destinado ao menu.
 - Em `roms/`, [bindBRs.ps1](roms/bindBRs.ps1) refaz o índice de nomes BR. Use `-VerifyOnly` para conferir. [NormalizaNomesROMs.ps1](roms/NormalizaNomesROMs.ps1) simula por padrão. Reserve `-Fix` para uma cópia de teste com seleção explícita.
 
+## TV e arcade
+
+O [perfil do miniPC para Batocera 44](MANUTENCAO.md#tv-e-arcade-no-batocera-44) limita a saída a Full HD, conserva a proporção e seleciona filtros em jogos 2D. O instalador local inclui a ponte de arcade por conteúdo. Confira a simulação antes de aplicar e guarde o ID de reversão. A [verificação do acervo](.ia.rules/state/requests/FT-002/tv-arcade.md) distingue rotas identificadas dos testes de jogo nas TVs.
+
 ## Windows
 
 O [contrato local de acionamento](_RCF/sistemas.md) segue o caminho do catálogo ao arquivo Bash `.pc`, ao [windows.launcher.sh](roms/windows/windows.launcher.sh) e ao Wine. Os mapas `.sha256.json` são usados pela [conferência de integridade](scripts/windows_pc.py). Há exemplos de chamada, parâmetros, prefixos, controles opcionais e tratamento de falha. O [complemento do EmulationStation](system/configs/emulationstation/es_systems_retrodata.cfg) envia os encaminhadores locais ao emulador `sh` por meio do `batocera-launch`. Consulte a [ativação e o diagnóstico no Batocera 44](MANUTENCAO.md#ativação-no-batocera-44) antes de sincronizar o aparelho.
