@@ -1,0 +1,530 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<menu>
+  <header>
+    <listname>ps2</listname>
+  </header>
+  <game name="Area 51 (USA)">
+    <description>Area 51 (USA)</description>
+    <score>4</score>
+    <year>2005</year>
+    <developer>Midway</developer>
+    <manufacturer>Midway</manufacturer>
+    <genre>Tiro / Tiro Em 1ª Pessoa</genre>
+    <players>1-2</players>
+    <story>Inspirado no jogo de fliperama de 1995 da Atari Games, Area-51 para PlayStation 2 coloca os jogadores dentro da misteriosa base militar como o tenente Nick Cross, um especialista em biohazard enviado para investigar acontecimentos estranhos. Após ser infectado por um vírus alienígena, Cross desenvolve novas habilidades, enquanto explora livremente a instalação sem seguir um caminho pré-determinado.
+Armado com rifles potentes, granadas e outras ferramentas, ele enfrenta alienígenas, soldados e surpresas, enquanto desvenda segredos sobre autópsias alienígenas, encobrimentos de pousos lunares e tecnologias avançadas. As criaturas do jogo foram criadas pelo Stan Winston Studio, responsável por efeitos de filmes como Aliens, Predator e Jurassic Park.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Ben 10 - Alien Force, Vilgax Attacks [22823]">
+    <description>BEN 10 - ALIEN FORCE, VILGAX ATTACKS [22823]</description>
+    <score>3</score>
+    <year>2010</year>
+    <developer>D3 PUBLISHER</developer>
+    <manufacturer>PAPAYA</manufacturer>
+    <genre>AVENTURA</genre>
+    <players>1</players>
+    <story>OS JOGADORES ASSUMEM O PAPEL DE BEN TENNYSON, DA SÉRIE DE TELEVISÃO BEN 10: FORÇA ALIENÍGENA. VILGAX ESTÁ MAIS UMA VEZ TENTANDO INVADIR A TERRA, E BEN É O ÚNICO HERÓI CAPAZ DE IMPEDI-LO DE USAR O RECÉM-DESCOBERTO CANHÃO DO VAZIO NULO.
+OS JOGADORES PODEM SE TRANSFORMAR EM OITO FORMAS ALIENÍGENAS PARA LUTAR CONTRA OS LACAIOS DE VILGAX E RESOLVER DIVERSOS QUEBRA-CABEÇAS PELO CAMINHO. A AÇÃO SE PASSA NOS PLANETAS NATAIS DAS FORMAS ALIENÍGENAS DE BEN, ENQUANTO OS JOGADORES EXPLORAM PLATAFORMAS ATRAVÉS DOS POÇOS DE LAVA DE VULPIN E DESTROEM TEMPLOS EM TERRADINO. O COMBATE UTILIZA UM SISTEMA DE ATAQUE BASEADO EM COMBOS, COM FOCO EM GRANDES ATAQUES ESPECIAIS QUE ELIMINAM VÁRIOS INIMIGOS DE UMA SÓ VEZ. OS INIMIGOS SURGEM EM ONDAS, CRIANDO ENXAMES DE ATACANTES.
+ALÉM DE VILGAX, VÁRIOS OUTROS VILÕES MEMORÁVEIS ​​DA SÉRIE APARECEM AO LONGO DO JOGO EM BATALHAS ÉPICAS CONTRA CHEFES.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Ben 10 - Protector Of Earth [22717]">
+    <description>BEN 10 - PROTECTOR OF EARTH [22717]</description>
+    <score>3</score>
+    <year>2007</year>
+    <developer>D3 PUBLISHER</developer>
+    <manufacturer>HIGH VOLTAGE</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>BEN 10: PROTECTOR OF THE EARTH É UM JOGO DE AÇÃO BASEADO NA SÉRIE DE DESENHOS ANIMADOS BEN 10. A HISTÓRIA SEGUE AS AVENTURAS DE BEN TENNYSON, QUE UM DIA ENCONTRA UM DISPOSITIVO SEMELHANTE A UM RELÓGIO CHAMADO OMINITRIX, QUE LHE DÁ A CAPACIDADE DE SE TRANSFORMAR EM DIFERENTES ALIENÍGENAS, CADA UM COM SUA HABILIDADE ESPECIAL.
+OS ALIENÍGENAS NOS QUAIS BEN PODE SE TRANSFORMAR SÃO: FOURARMS, UM GRANDE BRUTO QUE SE DESTACA NO COMBATE CORPO A CORPO, FIREBLAST, QUE PODE INCENDIAR SEUS INIMIGOS COM BOLAS DE FOGO, XLR8, UM VELOCISTA SUPER RÁPIDO, CANNONBALL, QUE PODE SE TRANSFORMAR EM UMA BOLA DE METAL E POR ÚLTIMO WILDVINE, QUE PODE ESTICAR SEUS MEMBROS PARA ALCANÇAR NOVOS LUGARES.
+O JOGADOR POSSUI TRÊS TIPOS DE ATAQUES: LEVES, PESADOS ​​E MOVIMENTOS ESPECIAIS, ALÉM DE UM GRANDE NÚMERO DE COMBOS. O JOGO APRESENTA MAIS DE 14 NÍVEIS, VISITANDO LOCAIS COMO GRAND CANYON, SÃO FRANCISCO, SEATTLE OU MONTE RUSHMORE.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Ben 10 - Ultimate Alien, Cosmic Destruction [22869]">
+    <description>BEN 10 - ULTIMATE ALIEN, COSMIC DESTRUCTION [22869]</description>
+    <score>4</score>
+    <year>2011</year>
+    <developer>D3 PUBLISHER</developer>
+    <manufacturer>PAPAYA</manufacturer>
+    <genre>AVENTURA</genre>
+    <players>1</players>
+    <story>BEN 10 ULTIMATE ALIEN: COSMIC DESTRUCTION É UM JOGO DE AÇÃO E AVENTURA EM 3D BASEADO NA SÉRIE DE TV BEN 10: ULTIMATE ALIEN. AGORA NÃO É MAIS SEGREDO PARA O MUNDO QUE BEN É UM SUPER-HERÓI E AGORA ESTÁ NO CONTROLE DO SUPEROMNITRIX. A TERRA ESTÁ AMEAÇADA POR UMA ESTRANHA TEMPESTADE GALÁCTICA QUE ABRIGA UM MAL PODEROSO E O PODER DO SUPEROMNITRIX PODE NÃO SER SUFICIENTE. AGORA BEN PRECISA ENCONTRAR VÁRIOS ARTEFATOS GALVAN ESPALHADOS PELO PLANETA PARA AUMENTAR OS PODERES DO SUPEROMNITRIX.
+O JOGADOR ASSUME O CONTROLE DE BEN E PODE SE TRANSFORMAR EM UMA INFINIDADE DE ALIENÍGENAS QUE VARIAM EM TAMANHO E HABILIDADES. A JOGABILIDADE INCLUI DERROTAR INIMIGOS, CHEFES E RESOLVER QUEBRA-CABEÇAS. NO JOGO, VÁRIOS LOCAIS TERRESTRES SÃO VISITADOS, COMO CHINA, PARIS, TÓQUIO E ROMA. AS VERSÕES PS3 E XBOX POSSUEM UM ALIENÍGENA EXCLUSIVO DE PLATAFORMA EXTRA. OS PERSONAGENS DO JOGO SÃO DUBLADOS PELOS DUBLADORES ORIGINAIS DA TV.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Black [22022]">
+    <description>BLACK [22022]</description>
+    <score>4</score>
+    <year>2006</year>
+    <developer>EA GAMES</developer>
+    <manufacturer>CRITERION GAMES</manufacturer>
+    <genre>TIRO / TIRO EM 1ª PESSOA</genre>
+    <players>1</players>
+    <story>BLACK É UM JOGO DE TIRO EM PRIMEIRA PESSOA DA EQUIPE POR TRÁS DA FRANQUIA BURNOUT. OS JOGADORES ASSUMEM O PAPEL DE JACK KELAR, MEMBRO DE UMA EQUIPE TÁTICA DE ELITE ENVIADA À EUROPA ORIENTAL PARA CAPTURAR UM TRAIDOR AMERICANO. EM VEZ DE ATAQUES FURTIVOS, O JOGO APRESENTA UM ASSALTO COMPLETO EM NOVE NÍVEIS DE AÇÃO EXPLOSIVA.
+SÃO 13 ARMAS DE ÚLTIMA GERAÇÃO DISPONÍVEIS, E O DESTAQUE É O MOTOR FÍSICO QUE PERMITE AMBIENTES TOTALMENTE DESTRUÍVEIS. JOGADORES PODEM MIRAR EM VEÍCULOS, BARRIS, JANELAS E VARANDAS PARA CAUSAR EXPLOSÕES E DESTRUIÇÃO. ENQUANTO KELAR AVANÇA POR CIDADES SITIADA E REGIÕES COBERTAS DE NEVE, CASCAS DE PROJÉTEIS, VIDRO, POEIRA, FUMAÇA E INCÊNDIOS PREENCHEM A TELA, CRIANDO CENÁRIOS DE GUERRA INTENSOS.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Burnout Dominator (BR) [22384]">
+    <description>BURNOUT DOMINATOR (BR)</description>
+    <score>4</score>
+    <year>2007</year>
+    <developer>ELECTRONIC ARTS</developer>
+    <manufacturer>CRITERION GAMES</manufacturer>
+    <genre>CORRIDA</genre>
+    <players>1-4</players>
+    <story>Burnout dominator é UM JOGO DE corrida desenvolvido E publicado PELA electronic ARTS PARA playstation 2 E playstation portable. Burnout dominator é O segundo JOGO spin-off DA série burnout E O sexto NO geral. ELE mantém A jogabilidade central DA série, enquanto OS jogadores correm EM ALTA velocidade através DE dezenas DE eventos DO world TOUR testando técnicas DE direção "imprudentes baseadas EM habilidades". AS versões DE CADA plataforma não interagem entre si. ESTE é O único JOGO burnout QUE não FOI desenvolvido PELA criterion games, E O primeiro JOGO burnout DA série desde burnout 2: point OF impact A não apresentar O "modo crash". NA época EM QUE dominator estava sendo desenvolvido, A criterion estava ocupada trabalhando EM burnout paradise E esperando PARA reintroduzir O MODO EM UMA NOVA forma PARA O último título. NO entanto, A criterion games está listada COMO "os criadores deste jogo" NO manual DO JOGO E creditada COMO desenvolvedora NO SITE oficial DA electronic arts.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Contra - Shattered Soldier (BR) [22596]">
+    <description>CONTRA - SHATTERED SOLDIER (BR) [22596]</description>
+    <score>3</score>
+    <year>2003</year>
+    <developer>KONAMI</developer>
+    <manufacturer>KONAMI</manufacturer>
+    <genre>PLATAFORMA / TIRO COM ROLAGEM</genre>
+    <players>2</players>
+    <story>FAZENDO SUA ESTREIA NOS FLIPERAMAS EM 1987 E, DE FORMA MAIS DIFUNDIDA, NO NES EM 1988, A LONGA SÉRIE CONTRA CONTINUA COM CONTRA: SHATTERED SOLDIER PARA PLAYSTATION 2. O JOGO MANTÉM SUAS RAÍZES DE PLATAFORMA 2D DA VELHA ESCOLA, MAS É APRIMORADO COM MODELOS POLIGONAIS 3D E FINAIS E NÍVEIS DESBLOQUEÁVEIS ​​COM BASE NO DESEMPENHO DO JOGADOR (COMO PORCENTAGEM DE INIMIGOS MORTOS).</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Crash Of The Titans [22310]">
+    <description>CRASH OF THE TITANS [22310]</description>
+    <score>3</score>
+    <year>2007</year>
+    <developer>SIERRA</developer>
+    <manufacturer>RADICAL ENTERTAINMENT</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1-2</players>
+    <story>ESTE EPISÓDIO DE CRASH BANDICOOT APRESENTA UMA ENORME MUDANÇA NA ESTÉTICA E NA JOGABILIDADE. OS PERSONAGENS PASSARAM POR SUA MAIOR TRANSFORMAÇÃO ATÉ O MOMENTO. A JOGABILIDADE, EMBORA AINDA CENTRADA NA PLATAFORMA, APRESENTA MAIS COMBATE, PERMITINDO QUE CRASH DÊ SOCOS E CHUTES NOS INIMIGOS, ... A JOGABILIDADE TAMBÉM SE CONCENTRA NO CONTROLE DE TITÃS, MUTANTES GIGANTES MUITO MAIS PODEROSOS DO QUE O PRÓPRIO CRASH. ELES PODEM SER CONTROLADOS POR CRASH MONTANDO-OS.
+A HISTÓRIA DO JOGO FOCA NA DESCOBERTA DE UMA SUBSTÂNCIA CHAMADA MOJO, QUE O DOUTOR NEO CORTEX PRETENDE USAR PARA TRANSFORMAR OS HABITANTES DA ILHA WUMPA EM UM EXÉRCITO DE MUTANTES LEAIS, CONHECIDOS COMO "TITÃS". CRASH DEVE IMPEDIR CORTEX DE USAR A TÉCNICA DE “SOBREPOSIÇÃO” PARA ASSUMIR O CONTROLE DOS MUTANTES E DESTRUIR OS TITÃS DE CORTEX ENQUANTO COLETA O MOJO.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Crash Twinsanity [22065]">
+    <description>CRASH TWINSANITY [22065]</description>
+    <score>4</score>
+    <year>2004</year>
+    <developer>SIERRA</developer>
+    <manufacturer>TRAVELLER'S TALES</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>OS EVENTOS DE CRASH TWINSANITY SE PASSAM TRÊS ANOS DEPOIS DOS OCORRIDOS DO JOGO CRASH BANDICOOT: THE WRATH OF CORTEX. NESTE JOGO CRASH E SEU INIMIGO DE LONGA DATA, DR. CORTEX, FAZEM UMA TRÉGUA TEMPORÁRIA PARA DERROTAR DOIS PAPAGAIOS MALVADOS DA 10ª DIMENSÃO CHAMADOS VICTOR E MORITZ. PORÉM NÃO SERÁ FÁCIL, JÁ QUE A MAIORIA DOS ALIADOS DE CRASH E DR CORTEX (QUE NÃO SABEM O QUE ESTÁ ACONTECENDO) SE VOLTARÃO CONTRA ELES, E ACABARÃO SENDO OBSTÁCULOS.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Disney Pixar Ratatouille [22255]">
+    <description>DISNEY PIXAR RATATOUILLE [22255]</description>
+    <score>3</score>
+    <year>2007</year>
+    <developer>THQ</developer>
+    <manufacturer>ASOBO</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1-4</players>
+    <story>NA AVENTURA ANIMADA DA DISNEY/PIXAR, UM RATO CHAMADO REMY SONHA EM SE TORNAR UM GRANDE CHEF FRANCÊS, APESAR DOS DESEJOS DE SUA FAMÍLIA E DO PROBLEMA ÓBVIO DE SER UM RATO EM UMA PROFISSÃO DECIDIDAMENTE COM FOBIA DE ROEDORES. QUANDO O DESTINO COLOCA REMY NOS ESGOTOS DE PARIS, ELE SE ENCONTRA IDEALMENTE SITUADO SOB UM RESTAURANTE QUE FICOU FAMOSO POR SEU HERÓI CULINÁRIO, AUGUSTE GUSTEAU.
+NO JOGO, OS JOGADORES ASSUMIRÃO O PAPEL DE REMY E REVIVERÃO ALGUNS DOS MOMENTOS MAIS EMOCIONANTES DO FILME. OS JOGADORES RECONHECERÃO INSTANTANEAMENTE O ENREDO, OS PERSONAGENS E OS PRINCIPAIS LOCAIS DE RATATOUILLE, À MEDIDA QUE SE ENVOLVEM EM UMA SÉRIE DE MINIJOGOS EXCLUSIVOS, DESAFIOS CULINÁRIOS E MULTIJOGADOR FRENTE A FRENTE. RATATOUILLE PERMITIRÁ AOS JOGADORES CRIAR OBRAS-PRIMAS CULINÁRIAS, EVITAR A DETECÇÃO DE INIMIGOS PERIGOSOS E MUITAS VEZES FAMINTOS E ENFRENTAR OS PERIGOS DA CORRERIA DO JANTAR NESTA JORNADA AVASSALADORA PARA REALIZAR O SONHO DE REMY DE SE TORNAR UM GRANDE CHEF.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="God Of War II [128570]">
+    <description>GOD OF WAR II [128570]</description>
+    <score>4</score>
+    <year>2007</year>
+    <developer>SONY COMPUTER ENTERTAINMENT</developer>
+    <manufacturer>SCE SANTA MONICA</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1</players>
+    <story>GOD OF WAR II É UM JOGO ELETRÔNICO DE AÇÃO-AVENTURA HACK AND SLASH DESENVOLVIDO PELA SANTA MONICA STUDIO E PUBLICADO PELA SONY COMPUTER ENTERTAINMENT (SCE). LANÇADO PELA PRIMEIRA VEZ PARA O PLAYSTATION 2 EM 13 DE MARÇO DE 2007, É O SEGUNDO JOGO DA FRANQUIA GOD OF WAR E O SEXTO EM ORDEM CRONOLÓGICA, SENDO A CONTINUAÇÃO DE GOD OF WAR (2005). O JOGO É VAGAMENTE BASEADO NA MITOLOGIA GREGA E SITUADO NA GRÉCIA ANTIGA, COM A VINGANÇA SENDO O MOTIVO CENTRAL. O PERSONAGEM DO JOGADOR É O PROTAGONISTA KRATOS, O NOVO DEUS DA GUERRA QUE TOMOU O LUGAR DE ARES DEPOIS DE TER O MATADO. KRATOS É TRAÍDO POR ZEUS, O REI DOS DEUSES DO OLIMPO, QUE TIRA DELE SUA DIVINDADE E O MATA. LENTAMENTE ARRASTADO PARA O SUBMUNDO, ELE É SALVO PELA TITÃ GAIA, QUE O INSTRUI A ENCONTRAR AS IRMÃS DO DESTINO, POIS ELAS PODEM PERMITIR QUE ELE VIAJE DE VOLTA NO TEMPO, EVITE SUA TRAIÇÃO E SE VINGUE DE ZEUS.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="God Of War [21899]">
+    <description>GOD OF WAR [21899]</description>
+    <score>4</score>
+    <year>2005</year>
+    <developer>SONY COMPUTER ENTERTAINMENT</developer>
+    <manufacturer>SCE SANTA MONICA</manufacturer>
+    <genre>AVENTURA</genre>
+    <players>1</players>
+    <story>GOD OF WAR É UM JOGO DE AÇÃO MITOLÓGICO PARA PS2. JOGUE COMO KRATOS, UM ANTI-HERÓI BANIDO E ODIADO PELOS DEUSES DA GRÉCIA ANTIGA. PARA SALVAR SUA ALMA, OBEDEÇA ÀS ORDENS DIVINAS E VÁ LUTAR CONTRA CRIATURAS E MONSTROS LENDÁRIOS EM BATALHAS DE INCRÍVEL VIOLÊNCIA, MAS SEMPRE LINDAMENTE ORQUESTRADAS.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Gradius V (BR) [22764]">
+    <description>GRADIUS V (BR)</description>
+    <score>4</score>
+    <year>2004</year>
+    <developer>KONAMI</developer>
+    <manufacturer>TREASURE</manufacturer>
+    <genre>SHOOT'EM UP</genre>
+    <players>1-2</players>
+    <story>Gradius V é UM videogame shoot 'em UP desenvolvido NO japão E publicado PELA konami PARA O console DE videogame SONY playstation 2 EM 2004. Gradius V FOI amplamente desenvolvido SOB contrato PELA treasure, QUE já havia trabalhado EM radiant silvergun E ikaruga. O JOGO SE passa predominantemente NO espaço sideral, ONDE OS jogadores controlam UMA espaçonave fictícia chamada VIC viper através DE UM fundo DE rolagem contínua representando OS territórios DE bacterian - UM império DO MAL QUE serve COMO inimigo DO jogador. A trilha sonora FOI composta PELO compositor DO basiscape hitoshi sakimoto, CUJO trabalho anterior EM videogame inclui A trilha sonora DO RPG tático final fantasy tactics, DO shoot'em UP radiant silvergun E DO híbrido DE ação/rpg vagrant story.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Ico [21945]">
+    <description>ICO [21945]</description>
+    <score>4</score>
+    <year>2002</year>
+    <developer>SONY COMPUTER ENTERTAINMENT</developer>
+    <manufacturer>SCE JAPAN</manufacturer>
+    <genre>AVENTURA</genre>
+    <players>1-2</players>
+    <story>UM JOVEM GAROTO EM UM MUNDO MÁGICO NASCEU COM UMA ESTRANHA DEFORMIDADE: GRANDES CHIFRES QUE SE PROJETAM DE AMBOS OS LADOS DE SUA CABEÇA. O POVO DE SUA ALDEIA, TEMEROSO DA RETRIBUIÇÃO VINDA DE CIMA, SENTE QUE NÃO TEM ESCOLHA A NÃO SER SACRIFICAR ESSA CRIANÇA MUTANTE PARA APAZIGUAR SEUS DEUSES. PARA ISSO, ELES LEVARAM ESSE GAROTO, CHAMADO ICO, PARA UM ENORME CASTELO SUPOSTAMENTE DESERTO E O DEIXARAM EM UMA URNA GIGANTE. MAS QUANDO A URNA SE QUEBRA, DERRAMANDO ICO NAS ENTRANHAS DA FORTALEZA, ELE LOGO DESCOBRIRÁ QUE SUA AVENTURA ESTÁ APENAS COMEÇANDO. AO LONGO DO CAMINHO, ELE ENCONTRARÁ UMA PRINCESA MISTERIOSA QUE FOI MANTIDA EM CATIVEIRO NO CASTELO POR ANOS INCONTÁVEIS.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Jackie Chan Adventures [22383]">
+    <description>JACKIE CHAN ADVENTURES [22383]</description>
+    <score>3</score>
+    <year>2004</year>
+    <developer>SONY COMPUTER ENTERTAINMENT</developer>
+    <manufacturer>ATOMIC PLANET ENTERTAINMENT</manufacturer>
+    <genre>AVENTURA</genre>
+    <players>1</players>
+    <story>BASEADO NA SÉRIE ANIMADA DO ASTRO DOS FILMES DE LUTA DE HONG KONG, ESTE JOGO DE AÇÃO EM TERCEIRA PESSOA ACOMPANHA JACKIE CHAN EM UMA JORNADA AO REDOR DO MUNDO — E ATÉ MESMO ATÉ A LUA — EM BUSCA DOS 12 TALISMÃS MÁGICOS, TENTANDO MANTÊ-LOS LONGE DE SHENDU, DA MÃO NEGRA (DARK HAND) E DE QUALQUER OUTRO VILÃO QUE DESEJE USÁ-LOS PARA O MAL.
+ASSIM COMO NA SÉRIE DE TV, JACKIE CONTA COM A AJUDA DO TIO (UNCLE), DE SUA SOBRINHA JADE, DO EX-VILÃO TOHRU, ALÉM DE OUTROS ALIADOS INTERNACIONAIS.
+O CLÃ MALIGNO MÃO NEGRA, LIDERADO POR VALMONT — UM HOMEM POSSUÍDO POR UM DEMÔNIO CHINÊS CHAMADO SHENDU —, TEM UM PLANO SINISTRO: LIBERTAR DEMÔNIOS ANTIGOS QUE ESTÃO APRISIONADOS, UTILIZANDO UMA CAIXA DE QUEBRA-CABEÇA PAN KU. QUANDO ESSA CAIXA É RESOLVIDA EM LOCAIS ESPECÍFICOS DO PLANETA, UM DEMÔNIO É LIBERADO E VOLTA A CAUSAR DESTRUIÇÃO. CABE A JACKIE CHAN VIAJAR PELO MUNDO E IMPEDIR VALMONT ANTES QUE ELE COMPLETE SUA MISSÃO.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Justice League Heroes (BR) [128451]">
+    <description>JUSTICE LEAGUE HEROES (BR)</description>
+    <score>3</score>
+    <year>2006</year>
+    <developer>WARNER BROS. GAMES</developer>
+    <manufacturer>SNOWBLIND</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>Robôs militares causam estragos EM UM centro DE pesquisa DE ALTA tecnologia EM metrópolis. NA finlândia, criaturas geneticamente modificadas assumem O controle DO ultrassecreto DEEP space communications array. UMA equipe DE criminosos superpoderosos, QUE nunca haviam trabalhado juntos antes, TOMA UMA BASE DE mísseis EM nevada. E NAS profundezas DA superfície DE marte, dezenas DE guerreiros alienígenas são libertados DA SUA longa prisão. Esses eventos aparentemente não relacionados provam SER peças DE UM plano sinistro, E serão necessários OS maiores super-heróis DA terra PARA detê-lo: A LIGA DA justiça! Desde A fundação DA LIGA DA justiça NO final DOS ANOS 50, muitos SE juntaram às fileiras destes benfeitores globais PARA combater O MAL EM todas AS formas. Agora, esses heróis DA LIGA DA justiça devem salvar O DIA novamente, mobilizando personalidades COMO mulher maravilha, batman, aquaman, lanterna verde, superman E muito MAIS contra inimigos, incluindo guerrilheiros gigantes, marcianos E robôs DE assalto. Assuma O controle DE CADA personagem E SUAS habilidades especiais EM ação cooperativa SOLO OU multijogador QUE depende fortemente DO trabalho EM equipe.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Klonoa 2 - Lunatea's Veil [22356]">
+    <description>KLONOA 2 - LUNATEA'S VEIL [22356]</description>
+    <score>4</score>
+    <year>2001</year>
+    <developer>NAMCO</developer>
+    <manufacturer>NAMCO</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>OS FÃS DO KLONOA ORIGINAL PARA PS PODEM EMBARCAR EM UMA NOVA AVENTURA EM UM NOVO SISTEMA COM ESTE LANÇAMENTO DE KLONOA 2: LUNATEA'S VEIL. O CATIVANTE HERÓI FELINO ORELHUDO E O ESTILO DE JOGO INTRODUZIDO EM SUA PRIMEIRA AVENTURA FORAM ATUALIZADOS PARA FAZER USO DO PODER DE PROCESSAMENTO APRIMORADO E DOS RECURSOS GRÁFICOS DO CONSOLE PLAYSTATION 2 DE 128 BITS DA SONY. ANUNCIADO COMO UM JOGO DE "AÇÃO DRAMÁTICA EM 3D", ESTE SEGUNDO LANÇAMENTO SEGUE O EXEMPLO DO ORIGINAL, OFERECENDO UMA JOGABILIDADE ORIENTADA PARA A AÇÃO ACENTUADA COM CUTSCENES E INTERLÚDIOS QUE ADICIONAM ATMOSFERA E AVANÇAM O ENREDO.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Lego Batman [22024]">
+    <description>LEGO BATMAN [22024]</description>
+    <score>4</score>
+    <year>2008</year>
+    <developer>WARNER BROS. GAMES</developer>
+    <manufacturer>TRAVELLER'S TALES</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>DANDO CONTINUIDADE À TRADIÇÃO DE ADAPTAR FRANQUIAS CONHECIDAS COMO *STAR WARS* E *INDIANA JONES* COM VISUAIS BASEADOS EM LEGO, ESTE JOGO MERGULHA NO UNIVERSO DO BATMAN. O CONCEITO BÁSICO PERMANECE O MESMO: PERSONAGENS E OBJETOS SÃO CONSTRUÍDOS COM BLOCOS DE LEGO, MAS AGORA AMBIENTADOS EM CENÁRIOS DESENHADOS DE FORMA MAIS TRADICIONAL. A MAIORIA DOS AMBIENTES APRESENTA PROGRESSÃO LATERAL COM CÂMERA FIXA, PORÉM EM 3D E COM BOA PROFUNDIDADE.
+A DUPLA DINÂMICA ENTRA EM AÇÃO EM *LEGO BATMAN: THE VIDEOGAME*. NA CAMPANHA PRINCIPAL, OS JOGADORES ASSUMEM O CONTROLE DE BATMAN E ROBIN EM UMA AVENTURA REPLETA DE AÇÃO E QUEBRA-CABEÇAS POR MAIS DE UMA DÚZIA DE FASES AMBIENTADAS EM GOTHAM CITY — TODAS RECRIADAS INTEIRAMENTE COM BLOCOS DE MONTAR DA MARCA LEGO.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Maximo Vs Army Of Zin [22328]">
+    <description>MAXIMO VS ARMY OF ZIN [22328]</description>
+    <score>4</score>
+    <year>2004</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>A SEQUÊNCIA DE MAXIMO: FROM GHOSTS TO GLORY, QUE FOI VAGAMENTE BASEADA NA CLÁSSICA SÉRIE GHOSTS 'N GOBLINS, MAXIMO VS ARMY OF ZIN COLOCA OS JOGADORES NO PAPEL DE MAXIMO, UM MESTRE ESPADACHIM COM UMA PROPENSÃO PARA LUTAR CONTRA CRIATURAS MORTAS-VIVAS. A AÇÃO CONTINUA DE ONDE GHOSTS TO GLORY PAROU, JÁ QUE O HERÓI DO TÍTULO DEVE ABANDONAR SEU REINO PARA PROCURAR SUA NAMORADA DESAPARECIDA. OS DESENVOLVEDORES DA CAPCOM PROMETEM UMA HISTÓRIA MAIS ENVOLVENTE DESTA VEZ E REMOVERAM A TELA CENTRAL, O QUE SIGNIFICA QUE CADA NÍVEL FLUI PARA O PRÓXIMO. SÃO 26 FASES AO TODO, ESPALHADAS POR SEIS AMBIENTES DIFERENTES.
+ COMO NOS JOGOS ANTERIORES DA SÉRIE, MAXIMO USA CUECA BOXER POR BAIXO DA ARMADURA. NO ENTANTO, A ROUPA ÍNTIMA NESTE JOGO NA VERDADE SERVE A UM PROPÓSITO FUNCIONAL QUE VAI ALÉM DO ALÍVIO CÔMICO.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Mega Man X8 [22378]">
+    <description>MEGA MAN X8 [22378]</description>
+    <score>3</score>
+    <year>2005</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>VALUEWAVE</manufacturer>
+    <genre>PLATAFORMA / TIRO COM ROLAGEM</genre>
+    <players>1</players>
+    <story>TAL COMO O SEU ANTECESSOR IMEDIATO, MEGAMAN X8 APRESENTA A SUA ACÇÃO DE TIRO EM PLATAFORMA AO ESTILO 2D NUM MUNDO DE JOGO 3D. MEGA MAN X É ACOMPANHADO NESTA AVENTURA POR DOIS ASSOCIADOS PRÓXIMOS, ZERO E AXLE, E CADA PERSONAGEM TEM DIFERENTES PONTOS FORTES E HABILIDADES. OS JOGADORES PODEM ALTERNAR ENTRE DOIS PERSONAGENS NO CALOR DA BATALHA, PARA RESOLVER UM QUEBRA-CABEÇA DE PLATAFORMA OU DEFENDER UM TIPO ESPECÍFICO DE INIMIGO, E OS DOIS PERSONAGENS NÃO CONTROLADOS PELO JOGADOR TENTARÃO AJUDAR NO COMBATE SE O PERSONAGEM PRINCIPAL FICAR SOBRECARREGADO.
+ PERSONAGENS NÃO CONTROLADOS PELO JOGADOR SE RECUPERAM MAIS RAPIDAMENTE QUANDO O HERÓI NA TELA TEM UM BOM DESEMPENHO. COMO NA MAIORIA DOS JOGOS DA LONGA SÉRIE MEGA MAN, DERROTAR UM CHEFE GANHA A HABILIDADE DE USAR SUA ARMA ESPECIAL. OUTROS INIMIGOS DERROTADOS PODEM DEIXAR PEDAÇOS DE METAL, QUE PODEM SER COLETADOS E USADOS ​​PARA CRIAR POWER-UPS PERSONALIZADOS. ALÉM DOS NÍVEIS DE PLATAFORMA DE ROLAGEM LATERAL, ALGUMAS LUTAS CONTRA CHEFES E OUTROS EVENTOS SÃO JOGADOS A PARTIR DE PERSPECTIVAS ALTERNATIVAS.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Metal Slug Anthology [22507]">
+    <description>METAL SLUG ANTHOLOGY [22507]</description>
+    <score>3</score>
+    <year>2007</year>
+    <developer>SNK</developer>
+    <manufacturer>TERMINAL REALITY</manufacturer>
+    <genre>TIRO / RUN AND GUN</genre>
+    <players>1-2</players>
+    <story>A ANTOLOGIA METAL SLUG TRAZ SETE JOGOS LANÇADOS ANTERIORMENTE EM UM ÚNICO PACOTE. O CONJUNTO INCLUI METAL SLUG, METAL SLUG 2, METAL SLUG X, METAL SLUG 3, METAL SLUG 4, METAL SLUG 5 E METAL SLUG 6.
+AÇÃO COOPERATIVA PARA DOIS JOGADORES ESTÁ DISPONÍVEL, E O JOGO TAMBÉM OFERECE DIVERSOS CONTEÚDOS DESBLOQUEÁVEIS E UMA GALERIA BÔNUS COM PÔSTERES E ARTES CLÁSSICAS DOS PERSONAGENS.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Mortal Kombat - Shaolin Monks [22119]">
+    <description>MORTAL KOMBAT - SHAOLIN MONKS [22119]</description>
+    <score>4</score>
+    <year>2005</year>
+    <developer>MIDWAY</developer>
+    <manufacturer>MIDWAY</manufacturer>
+    <genre>LUTA</genre>
+    <players>1-2</players>
+    <story>MORTAL KOMBAT: SHAOLIN MONKS É UM JOGO DE AÇÃO E AVENTURA BASEADO NOS EVENTOS DE MORTAL KOMBAT II, COMEÇANDO COM AS CONSEQUÊNCIAS DO PRIMEIRO MORTAL KOMBAT. É O DÉCIMO QUINTO JOGO, MAS É A TERCEIRA PARCELA DO GÊNERO AVENTURA DA SAGA, FOI LANÇADO EM 16 DE SETEMBRO DE 2005 PARA OS CONSOLES PLAYSTATION 2 E XBOX.
+O JOGO GIRA EM TORNO DE DOIS MEMBROS DO TEMPLO SHAOLIN: LIU KANG E KUNG LAO, ENQUANTO VIAJAM PELOS REINOS NA TENTATIVA DE IMPEDIR OS PLANOS DE SHANG TSUNG DE DOMINAR O REINO DA TERRA.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Need For Speed - Underground 2 [21908]">
+    <description>NEED FOR SPEED - UNDERGROUND 2 [21908]</description>
+    <score>4</score>
+    <year>2004</year>
+    <developer>EA GAMES</developer>
+    <manufacturer>ELECTRONIC ARTS</manufacturer>
+    <genre>CORRIDA</genre>
+    <players />
+    <story>O POPULAR JOGO NEED FOR SPEED UNDERGROUND FOI ADAPTADO PARA DIFERENTES SISTEMAS COM DISTINTAS CAPACIDADES. NELE, VOCÊ DIRIGE EM UMA CIDADE DIVIDIDA EM 5 ÁREAS DISTINTAS. COMO NAS OUTRAS VERSÕES, O OBJETIVO É DIRIGIR BEM O SUFICIENTE PARA AUMENTAR A SUA REPUTAÇÃO. NESTA VERSÃO, O TRAJETO É PRÉ-DEFINIDO, SEM A EXPLORAÇÃO LIVRE DE OUTRAS VERSÕES. OS CARROS DISPONÍVEIS INCLUEM MÁQUINAS DA VOLKSWAGEN, MITSUBISHI E TOYOTA. HÁ MENOS OPÇÕES DE UPGRADES NESTA VERSÃO, EMBORA A APARÊNCIA E A DIRIGIBILIDADE DO SEU CARRO AINDA POSSAM SER ALTERADAS. A HISTÓRIA NESTA VERSÃO SEGUE UM CAMINHO PREDETERMINADO.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Neo Contra [23060]">
+    <description>NEO CONTRA [23060]</description>
+    <score>3</score>
+    <year>2005</year>
+    <developer>KONAMI</developer>
+    <manufacturer>KONAMI</manufacturer>
+    <genre>PLATAFORMA / TIRO COM ROLAGEM</genre>
+    <players>1-2</players>
+    <story>NEO CONTRA É O DÉCIMO VIDEOGAME DA SÉRIE CONTRA DA KONAMI. FOI DESENVOLVIDO PELA TEAM NEO KIJIRUSHI, UM GRUPO DE MEMBROS DA EQUIPE DA KONAMI COMPUTER ENTERTAINMENT TOKYO, E LANÇADO PARA O PLAYSTATION 2 EM 2004. O JOGO É UMA CONTINUAÇÃO DIRETA DE CONTRA: SHATTERED SOLDIER E É UM DESVIO DA FÓRMULA TRADICIONAL DE SCROLLING SHOOTER DOS JOGOS ANTERIORES.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Nicktoons - Attack Of The Toybots (USA) [22988]">
+    <description>NICKTOONS - ATTACK OF THE TOYBOTS (USA)</description>
+    <score>3</score>
+    <developer>THQ</developer>
+    <manufacturer>BLUE TONGUE ENTERTAINMENT</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>2</players>
+    <story>Nicktoons: attack OF THE toybots é UM JOGO DE plataforma DE rolagem lateral. Envolve personagens populares DE várias franquias nicktoons, COMO BOB esponja calça quadrada, timmy turner, jimmy neutron, gir, REN E tak. O professor calamitous alimenta SEU exército alimentando AS fadas COM hambúrgueres DE caranguejo. ISSO FAZ COM QUE ELES emitam UM gás que, quando misturado à energia fantasma, PODE alimentar robôs. Quando patrick STAR E BOB esponja calça quadrada entregam UMA grande quantidade DE hambúrgueres DE caranguejo EM UMA casa, todos são sugados E acidentalmente patrick é levado junto. Depois DE selecionar UM personagem, OS jogadores atravessam O interior DA fábrica DE brinquedos DO professor calamitous PARA lutar contra cópias malignas DE robôs DE SI mesmos.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Nicktoons - Battle For Volcano Island (USA) [22897]">
+    <description>NICKTOONS - BATTLE FOR VOLCANO ISLAND (USA)</description>
+    <score>4</score>
+    <year>2006</year>
+    <developer>THQ</developer>
+    <manufacturer>BLUE TONGUE ENTERTAINMENT</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>2</players>
+    <story>Encontre O herói MAIS envolvente EM UMA NOVA aventura COM BOB esponja E SEUS amigos: ataque NA ILHA DO vulcão NO ps2. Mawgu, UM ex-demônio, ameaça assumir O controle DA ILHA DO vulcão. Nossos heróis favoritos devem evitar ISSO A TODO custo! Junte-se A BOB esponja, danny phantom, patrick, A estrela DO mar, E todos OS SEUS personagens favoritos DA nickelodeon PARA repelir mawgu E salvar A ilha. O título PODE SER jogado POR 2 pessoas EM cooperação!</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Onimusha - Warlords [22049]">
+    <description>ONIMUSHA - WARLORDS [22049]</description>
+    <score>4</score>
+    <year>2001</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>AVENTURA</genre>
+    <players>1</players>
+    <story>EM UM MUNDO REPLETO DE TREVAS E MAGIA, SENHORES DA GUERRA SEDENTOS POR PODER LUTAM PELA SUPREMACIA NO JAPÃO FEUDAL. EM MEIO AO CAOS, A NOBRE PRINCESA YUKIHIME É SEQUESTRADA. UM GUERREIRO SOLITÁRIO, O VALENTE SAMANOSUKE, SE OFERECE PARA RESGATAR E VINGAR A PRINCESA. MAS NESSES TEMPOS SOMBRIOS E MISTERIOSOS, NEM MESMO SAMANOSUKE PERCEBE O QUÃO DESESPERADORA É SUA MISSÃO. UMA LEGIÃO DE GUERREIROS DEMONÍACOS SE COLOCA ENTRE ELE, A PRINCESA E A VITÓRIA FINAL.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Sega Ages 2500 Series Vol. 26 - Dynamite Deka [135258]">
+    <description>SEGA AGES 2500 SERIES VOL. 26 - DYNAMITE DEKA [135258]</description>
+    <score>4</score>
+    <developer>SEGA</developer>
+    <manufacturer>AM1</manufacturer>
+    <genre />
+    <players>1-2</players>
+    <story>VERSÕES EMULADAS DAS VERSÕES ARCADE E SATURN DO JOGO DE LUTA 3D DIE HARD ARCADE, NO QUAL ATÉ 2 JOGADORES ASSUMEM O PAPEL DE POLICIAIS DE OPERAÇÕES ESPECIAIS ENCARREGADOS DE LIMPAR UM ARRANHA-CÉU DE TERRORISTAS E RESGATAR A FILHA DO PRESIDENTE QUE ESTÁ DETIDA LÁ.
+OS MODOS DE JOGO DISPONÍVEIS INCLUEM ARCADE (COM GRÁFICOS APRIMORADOS) E SATURNO, BEM COMO UM MODO FÁCIL QUE PODE SER CONCLUÍDO EM POUCOS MINUTOS. MODOS DE JOGO E TRAJES ADICIONAIS PODEM SER DESBLOQUEADOS E, COMO BÔNUS COMPLETAMENTE NÃO RELACIONADO, VOCÊ RECEBE UMA VERSÃO EMULADA DO PRIMEIRO JOGO DA SEGA: PERISCOPE, BEM COMO UMA GALERIA DE IMAGENS COMPLETA COM DESIGNS CONCEITUAIS E ARTE PROMOCIONAL.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Shadow Of The Colossus [21887]">
+    <description>SHADOW OF THE COLOSSUS [21887]</description>
+    <score>4</score>
+    <year>2006</year>
+    <developer>SONY COMPUTER ENTERTAINMENT</developer>
+    <manufacturer>SONY COMPUTER ENTERTAINMENT</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1</players>
+    <story>CHEFES SÃO COMUNS EM JOGOS DE VÍDEO, MAS OS CHEFES SÃO OS PRÓPRIOS NÍVEIS NESTA AVENTURA INCOMUM. DESENVOLVIDO PELO ESTÚDIO QUE CRIOU O ACLAMADO ICO PARA PS2, SHADOW OF THE COLOSSUS É OUTRA AVENTURA DE QUEBRA-CABEÇA TEMÁTICA DE FANTASIA QUE VALORIZA AMBIENTES EXPRESSIVOS E DIÁLOGOS MÍNIMOS. OS JOGADORES ASSUMEM O PAPEL DE UM JOVEM CAVALEIRO QUE PARTE PARA RESGATAR SUA PRINCESA ADORMECIDA DE UM ESTADO DE ANIMAÇÃO SUSPENSA INDUZIDO POR MAGIA. PARA ISSO, ELE PRECISARÁ DERROTAR OS 16 COLOSSOS DO TAMANHO DE PAISAGENS TÃO ENORMES QUE SÓ PODEM SER CONQUISTADOS AO EXPLORÁ-LOS NO ESTILO DE JOGO DE PLATAFORMA, DESCOBRINDO SUAS FRAQUEZAS. CONTRA ALGUNS COLOSSOS, O HERÓI PODE CAVALGAR AO LADO DO MONSTRO EM SEU CAVALO, GALOPANDO A TODA VELOCIDADE APENAS PARA ACOMPANHAR SUAS PASSADAS DE QUILÔMETROS DE EXTENSÃO. OUTROS COLOSSOS EXIGEM QUE O JOGADOR REALMENTE SUBA, RASTEJE, CORRA E SALTE ATRAVÉS DE SEUS CORPOS MACIÇOS PARA ENCONTRAR A VULNERABILIDADE OCULTA QUE PODE SER USADA PARA DERRUBÁ-LOS.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Sly 3 - Honour Among Thieves (BR) [127608]">
+    <description>SLY 3 - HONOUR AMONG THIEVES (BR)</description>
+    <score>4</score>
+    <year>2005</year>
+    <developer>SONY COMPUTER ENTERTAINMENT</developer>
+    <manufacturer>SUCKER PUNCH PRODUCTIONS</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1-2</players>
+    <story>SLY E SUA turma estão DE volta nesta terceira edição DA série SLY raccoon. Desta vez, A história LEVA OS meninos (sly, bentley E murray) à fortaleza QUE abriga OS tesouros DA família DE sly. Embora ainda estejam cansados ​​das aventuras DO JOGO anterior, ELES precisam SE levantar E enfrentar A NOVA ameaça QUE PODE significar O FIM DO negócio DE SLY E A perda DE SUA herança familiar. O JOGO EM SI é muito parecido COM OS jogos anteriores: SLY foge, PULA E balança pelas fases, coletando vários itens, derrotando bandidos e, finalmente, enfrentando O chefe. OS outros membros DA gangue entram EM ação DE VEZ EM quando, MAS AS seções centradas EM SLY são O FOCO principal DO jogo.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Sonic Riders Zero Gravity (BR) [22573]">
+    <description>SONIC RIDERS ZERO GRAVITY (BR)</description>
+    <score>3</score>
+    <year>2008</year>
+    <developer>SEGA</developer>
+    <manufacturer>SONIC TEAM</manufacturer>
+    <genre>CORRIDA</genre>
+    <players>2-4</players>
+    <story>Sonic riders: ZERO gravity é UM JOGO DE corridas DE pranchas anti-gravidade NO universo sonic E é A sequela DE sonic riders. Quando quatro misteriosos meteoritos CAEM NO planeta, ELES acidentalmente ativam OS robôs DA meteortech EM TODO O mundo QUE ESTA EM UM tumulto. CABE AO equipe sonic descobrir O mistério POR trás DA meteortech E POR QUE OS robôs estão INDO atrás DOS meteoritos. EM comparação COM O JOGO anterior, ESTA edição apresenta algumas novas habilidades. AO realizar manobras E completar desafios, OS pontos DE gravidade podem SER ganhos. ISSO permite QUE O gravity DIVE ABRA UM buraco negro, sugando O jogador e, assim, proporcionando maior velocidade E gravity control. AO alterar A gravidade, caminhos alternativos podem SER usados ??através DE paredes E outras superfícies. UM terceiro é chamado gravity drift. Assim COMO O movimento GRIP NO JOGO anterior, OS personagens podem usá-lo PARA fazer curvas fechadas NOS cantos. Existem vários itens, obstáculos NO percurso E diferentes veículos, COMO pranchas; tapetes; nuvens, motos; patins E outros veículos. Todos podem SER aprimorados, mesmo durante AS corridas. OS três novos modos DE JOGO são O survival MODE (esmagar adversários EM certas partes DE UMA pista), survival relay (campos DE revezamento COM vários jogadores) E survival BALL (jogo DE futebol). Há dezesseis percursos COM DUAS pistas cada, sessenta veículos diferentes E dezoito personagens jogáveis, DOS quais A maioria precisa SER desbloqueada. ELES são divididos EM três categorias (speed, FLY E power) E possuem equipamentos personalizados QUE permitem A utilização DE atalhos específicos.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Speed Racer (BR) [22901]">
+    <description>SPEED RACER (BR)</description>
+    <score>3</score>
+    <year>2008</year>
+    <developer>WARNER BROS. GAMES</developer>
+    <manufacturer>SIDHE INTERACTIVE</manufacturer>
+    <genre>CORRIDA</genre>
+    <players>2</players>
+    <story>Speed ​​racer é baseado NO filme DE mesmo NOME DOS irmãos wachowski, QUE POR SUA VEZ é baseado EM UMA série DE anime japonesa DA década DE 1960. O enredo principal é baseado NA vitória DA COPA DA LIGA mundial DE corrida. ESTA adaptação DE videogame concentra-se NO aspecto DE corrida DO filme E é O primeiro JOGO DE terceiros PARA WII A oferecer suporte AO WII wheel. MAIS DE 15 personagens DO filme são representados COMO pilotos jogáveis ​​no JOGO E OS veículos DO filme podem SER selecionados NO MENU DO jogo. AS velocidades máximas durante AS corridas podem exceder 350 mph. AS pistas DE corrida apresentam loops, saltos, saca-rolhas E muitas voltas E MAIS voltas. Todos ELES têm UM visual DE ALTA tecnologia COM cores brilhantes. O JOGO oferece multijogador EM TELA dividida, além DE corridas PARA UM jogador. OS motoristas podem entrar EM combate durante AS corridas empregando manobras "car-fu", COMO "arremesso DE cauda", "boost bash", "smack down", "round house" E "torpedo", entre outras.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Spider-Man - Friend Or Foe [22411]">
+    <description>SPIDER-MAN - FRIEND OR FOE [22411]</description>
+    <score>3</score>
+    <year>2007</year>
+    <developer>ACTIVISION</developer>
+    <manufacturer>NEXT LEVEL GAMES</manufacturer>
+    <genre>PLATAFORMA / COMBATE COM ROLAGEM</genre>
+    <players>2</players>
+    <story>O HOMEM-ARANHA SE VÊ ASSOLADO PELOS VILÕES DO FILME. ELE GANHA A AJUDA DO NOVO DUENDE ENQUANTO COMBATE O DUENDE VERDE, O DOUTOR OCTOPUS, O HOMEM-AREIA E O VENOM. TODOS OS SEIS PERSONAGENS DE REPENTE SÃO ALVO DE UMA FORÇA INIMIGA E, UM POR UM, OS VILÕES COMEÇAM A DESAPARECER. ENQUANTO ISSO, O HOMEM-ARANHA É RESGATADO POR NICK FURY DA S.H.I.E.L.D., QUE O INFORMA QUE O METEORO QUE TROUXE O SIMBIONTE VENOM PARA A TERRA SE QUEBROU NA ATMOSFERA TERRESTRE E MAIS CINCO PEDAÇOS POUSARAM EM VÁRIOS LOCAIS DO GLOBO. FURY ENVIA O HOMEM-ARANHA PARA RECUPERAR OS FRAGMENTOS DE METEOROS. O HOMEM-ARANHA RAPIDAMENTE DESCOBRE QUE OS VILÕES QUE O ATACARAM E VÁRIOS OUTROS INIMIGOS, INCLUINDO RHINO E SCORPION, FORAM COLOCADOS SOB O CONTROLE MENTAL DE UM VILÃO MISTERIOSO. O VILÃO TAMBÉM CRIA E CONTROLA SOLDADOS DE INFANTARIA COMBINADOS HOLOGRÁFICOS/SIMBIONTES CHAMADOS P.H.A.N.T.O.M.S (ABREVIAÇÃO DE PERPETUAL HOLOGRAPHIC AVATAR NANO-TECH OFFENSIVE MONSTERS). ENQUANTO O HOMEM-ARANHA LUTA CONTRA SEUS INIMIGOS UM POR UM E OS RESGATA DO CONTROLE MENTAL, ELES PROMETEM AJUDÁ-LO A ENCONTRAR O VILÃO RESPONSÁVEL. CONFORME O HOMEM-ARANHA AVANÇA, ELE OBTÉM MAIS ALIADOS, COMO GATO PRETO, PUNHO DE FERRO, LAGARTO (NÃO RETRATADO COMO VILÃO) E BLADE. ELE DESCOBRE QUE O GÊNIO DO MAL É MYSTERIO, QUE PRETENDE USAR SEU EXÉRCITO PARA DOMINAR O MUNDO, UTILIZANDO CADA FRAGMENTO DO METEORO PARA TORNÁ-LOS MAIS FORTES. O HOMEM-ARANHA DECIDE VESTIR TEMPORARIAMENTE O TRAJE PRETO PARA A BATALHA FINAL.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Spider-Man 2 [22100]">
+    <description>SPIDER-MAN 2 [22100]</description>
+    <score>4</score>
+    <year>2004</year>
+    <developer>ACTIVISION</developer>
+    <manufacturer>TREYARCH</manufacturer>
+    <genre>AÇÃO / AVENTURA</genre>
+    <players>1</players>
+    <story>JÁ SE PASSARAM DOIS ANOS APÓS OS EVENTOS DO PRIMEIRO JOGO. O HOMEM-ARANHA ESTÁ TENTANDO EQUILIBRAR SUA VIDA CIVIL E DE SUPER-HERÓI, FREQUENTEMENTE ATRASADO OU AUSENTE DA ESCOLA, DO TRABALHO E DO LAZER COM SEUS AMIGOS. APÓS O JANTAR COM MARY JANE WATSON, PETER FRUSTRA UM SAQUE ARMADO A UM MUSEU DE ARTE E RASTREIA UM LADRÃO FUGITIVO, O GATO PRETO. LOGO DEPOIS DISSO, ELE FRUSTRA UM ATAQUE DO THE RHINO NAS RUAS DE MANHATTAN. ENQUANTO ISSO, O DOUTOR OTTO OCTAVIUS ​​TENTA RECRIAR A FUSÃO NUCLEAR VISTA NO SOL PARA FORNECER UMA FONTE DE ENERGIA PARA MANHATTAN. PARA CONTROLAR ESTA FUSÃO, ELE CRIA QUATRO BRAÇOS DE METAL QUE PODE CONTROLAR MENTALMENTE. SUA FUSÃO CRIA UM FORTE CAMPO MAGNÉTICO, DESTRUINDO O LABORATÓRIO, MATANDO SUA ESPOSA ROSIE E ENXERTANDO SEUS BRAÇOS DE METAL EM SUA COLUNA E DANDO A SEUS BRAÇOS O CONTROLE SOBRE ELE. ELE CULPA O HOMEM-ARANHA PELO INCIDENTE, APESAR DO FATO DE O HOMEM-ARANHA NÃO ESTAR NO LABORATÓRIO ATÉ O MEIO DO INCIDENTE.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Spongebob Squarepants - Battle For Bikini Bottom (BR) [22951]">
+    <description>SPONGEBOB SQUAREPANTS - BATTLE FOR BIKINI BOTTOM (BR)</description>
+    <score>3</score>
+    <year>2003</year>
+    <developer>THQ</developer>
+    <manufacturer>HEAVY IRON</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>O MAIS recente esquema diabólico DE plankton PARA roubar A fórmula DO krabby patty depende DA criação DE UM exército DE robôs malvados, QUE cumprirão SUAS ordens. MAS COMO plankton SE esqueceu DE acionar O botão "obedeça plankton", O exército DE robôs enlouqueceu E está aterrorizando A fenda DO biquíni. Ajude BOB esponja, patrick E sandy A salvar A fenda DO biquíni! BOB esponja calça quadrada retorna AO PS2 neste JOGO DE plataforma 3D estrelado pelos personagens DO programa infantil DE maior audiência DA nickelodeon. PARA SUA segunda aventura, BOB esponja DEVE MAIS UMA VEZ salvar O mundo subaquático DA fenda DO biquíni – desta VEZ DO poder DO plâncton conspirador. NO entanto, BOB esponja não ficará desanimado EM SUA busca. Juntando-se à causa estão OS amigos íntimos patrick starfish E sandy cheeks, CADA UM DOS quais é jogável E oferece movimentos E habilidades distintas. À medida QUE OS jogadores perseguem plankton, ELES serão capazes DE realizar ATOS heróicos COMO deslizar A língua montanha abaixo, fazer bungee jumping DE penhascos OU cavalgar pelas profundezas DA água dentro DE UMA bolha DE cruzeiro.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Teenage Mutant Ninja Turtles (USA) [127237]">
+    <description>TEENAGE MUTANT NINJA TURTLES (USA)</description>
+    <score>3</score>
+    <year>2004</year>
+    <developer>KONAMI</developer>
+    <manufacturer>KCE</manufacturer>
+    <genre>LUTA / 3D</genre>
+    <players>1-2</players>
+    <story>SEJA SUA tartaruga ninja adolescente mutante favorita E domine SUAS habilidades ninja EM SEU mundo cheio DE ação. Percorra AS RUAS DE NOVA york, vasculhe esgotos subterrâneos E ABRA caminho pelos telhados EM ROTA DE colisão COM O destruidor E SEU VIL bando DE ninjas A pé. Encontre pergaminhos PARA desbloquear movimentos E efeitos DE ataque especiais. Interaja COM personagens DA série animada DE televisão, COMO splinter E casey jones. Não SE esconda EM SUA concha – SEJA UM herói.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Tekken 5 [21964]">
+    <description>TEKKEN 5 [21964]</description>
+    <score>4</score>
+    <year>2005</year>
+    <developer>NAMCO</developer>
+    <manufacturer>NAMCO</manufacturer>
+    <genre>LUTA / VERSUS</genre>
+    <players>1-2</players>
+    <story>EM TEKKEN 5, JIN KAZAMA LIDERA UM TORNEIO PARA DETERMINAR O FUTURO DA MISHIMA ZAIBATSU. DOMINE UM SISTEMA DE COMBATE REFINADO COM SEIS BOTÕES, EXECUTE COMBOS DEVASTADORES E LUTE CONTRA MAIS DE 30 PERSONAGENS ICÔNICOS COMO XIAOYU, STEVE FOX E NOVOS LUTADORES COMO LILI E FENG WEI. EXPLORE DIVERSOS MODOS DE JOGO, PERSONALIZE SEU PERSONAGEM E VIVA BATALHAS ÉPICAS EM ALTA DEFINIÇÃO. TEKKEN 5 OFERECE JOGABILIDADE VICIANTE, GRÁFICOS IMPRESSIONANTES E UMA EXPERIÊNCIA DE LUTA INESQUECÍVEL!</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="The Incredibles Rise Of The Underminer (BR) [22769]">
+    <description>THE INCREDIBLES RISE OF THE UNDERMINER (BR)</description>
+    <score>3</score>
+    <year>2005</year>
+    <developer>THQ</developer>
+    <manufacturer>HEAVY IRON</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1-2</players>
+    <story>Após A derrota DE síndrome pelos incríveis NA apresentação DA WALT disney pictures DO filme DA pixar animation studios, UMA NOVA ameaça emerge SOB O SOLO COM UMA trama diabólica PARA poluir AS principais cidades DO mundo E governar A humanidade DE baixo PARA cima. OS fãs poderão continuar DE ONDE O filme parou E reviver OS DIAS DE glória COMO mr. Incredible E frozone, melhores amigos super-heróis QUE SE UNEM PARA enfrentar UM NOVO vilão, O escavador</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="The Red Star [23326]">
+    <description>THE RED STAR [23326]</description>
+    <score>3</score>
+    <year>2007</year>
+    <developer>TAKE 2 INTERACTIVE</developer>
+    <manufacturer>XS GAMES</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>2</players>
+    <story>ESTE JOGO É UMA MISTURA DE DIFERENTES TIPOS DE JOGOS. FOI DESCRITO COMO UM JOGO DE LUTA, AÇÃO E TIRO REUNIDOS EM UM SÓ. OS ELEMENTOS DE RPG TAMBÉM SÃO APARENTES, POIS OS JOGADORES TÊM A OPÇÃO DE ATUALIZAR CERTOS ATRIBUTOS DE UM PERSONAGEM, DEPENDENDO DE QUÃO BEM OS NÍVEIS SÃO CONCLUÍDOS.
+ESTA HISTÓRIA É BASEADA NA HISTÓRIA EM QUADRINHOS THE RED STAR, AMBIENTADA EM UMA UNIÃO SOVIÉTICA FUTURÍSTICA QUE USA MAGIA, QUE USA SKYFURNACES FLUTUANTES (NAVIOS MÁGICOS GIGANTESCOS, QUE LEMBRAM DIRIGÍVEIS TOTALMENTE METÁLICOS) E WARKASTERS (FEITICEIROS) PARA CONQUISTAR SEUS INIMIGOS.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="The Simpsons Hit &amp; Run (BR) [22052]">
+    <description>THE SIMPSONS HIT &amp; RUN (BR)</description>
+    <score>4</score>
+    <year>2003</year>
+    <developer>SIERRA</developer>
+    <manufacturer>RADICAL ENTERTAINMENT</manufacturer>
+    <genre>CORRIDA</genre>
+    <players>1-4</players>
+    <story>Explore springfield COMO SEUS personagens favoritos DOS simpsons enquanto desvenda A trama QUE ameaça A própria existência DA cidade. Jogue COMO homer, bart, marge, LISA E APU EM MAIS DE 56 missões DE direção E A pé EM SETE níveis desafiadores. Dirija EM 40 DOS melhores veículos DE springfield, incluindo O sr. Plough E O canyonero. Desbloqueie O MODO multijogador PARA jogar contra outros três jogadores. O mundo DOS simpsons TEM muitas piadas E surpresas reservadas PARA você.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="The Warriors [22047]">
+    <description>THE WARRIORS [22047]</description>
+    <score>4</score>
+    <year>2005</year>
+    <developer>TAKE 2 INTERACTIVE</developer>
+    <manufacturer>ROCKSTAR GAMES</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>THE WARRIORS É UM JOGO DE AÇÃO NO PLAYSTATION 2. VOCÊ JOGA COMO VÁRIOS MEMBROS DA GANGUE WARRIORS INJUSTAMENTE ACUSADOS ​​DE MATAR UM MEMBRO DO GENG RIVAL.  CABE A VOCÊ FAZER CUMPRIR SUA LEI, A DAS ARMAS E DA FORÇA.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Timesplitters - Future Perfect [22041]">
+    <description>TIMESPLITTERS - FUTURE PERFECT [22041]</description>
+    <score>4</score>
+    <year>2005</year>
+    <developer>EA GAMES</developer>
+    <manufacturer>FREE RADICAL DESIGN</manufacturer>
+    <genre>TIRO / TIRO EM 1ª PESSOA</genre>
+    <players />
+    <story>EM TIMESPLITTERS: FUTURE PERFECT, A HUMANIDADE ESTÁ À BEIRA DA DESTRUIÇÃO PELOS MALVADOS TIMESPLITTERS. COM A AJUDA DE ALGUNS ROSTOS FAMILIARES, CORTEZ – O HERÓI DURÃO DOS EPISÓDIOS ANTERIORES – DEVE PERSEGUIR UM INIMIGO MISTERIOSO EM DIFERENTES PERÍODOS DE TEMPO PARA RASTREAR AS ORIGENS DOS TIMESPLITTERS.NNNNCOMO CORTEZ, VOCÊ TERÁ ACESSO A ARMAS, DISPOSITIVOS, PERSONAGENS E AMBIENTES QUE SÃO ÚNICOS PARA CADA PERÍODO DE TEMPO. VOCÊ TAMBÉM PODE CORRIGIR OS ERROS COMETIDOS NO PASSADO OU FORMAR EQUIPES COM VERSÕES PASSADAS E FUTURAS DE VOCÊ MESMO EM BATALHAS.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="True Crime - New York City [22030]">
+    <description>TRUE CRIME - NEW YORK CITY [22030]</description>
+    <score>4</score>
+    <year>2005</year>
+    <developer>ACTIVISION</developer>
+    <manufacturer>LUXOFLUX</manufacturer>
+    <genre>CORRIDA</genre>
+    <players>1</players>
+    <story>SEJA UM POLICIAL BOM OU UM POLICIAL MAU NO JOGO DE AÇÃO DE RUA TRUE CRIME: NEW YORK CITY. VOCÊ PODE EXPLORAR AS RUAS AUTENTICAMENTE MODELADAS DA CIDADE DE NOVA YORK COMO UM POLICIAL RASTREANDO CRIMINOSOS E ADMINISTRANDO JUSTIÇA. O JOGO APRESENTA UM CONJUNTO DIVERSIFICADO DE ARMAS, BEM COMO UMA OFERTA MISTA DE ESTILOS DE LUTA QUE VOCÊ PODE USAR PARA ELIMINAR AQUELES QUE ESTÃO EM SEU CAMINHO. ALÉM DO COMBATE A PÉ, O JOGO TRAZ SEQUÊNCIAS DE CONDUÇÃO E TIROTEIOS. LAURENCE FISHBURNE, CHRISTOPHER WALKEN E MICKEY ROURKE TAMBÉM CONTRIBUEM COM SEU TALENTO VOCAL PARA O JOGO.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Urban Reign [22586]">
+    <description>URBAN REIGN [22586]</description>
+    <score>4</score>
+    <year>2005</year>
+    <developer>NAMCO</developer>
+    <manufacturer>NAMCO</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-4</players>
+    <story>URBAN REIGN É UM JOGO DE LUTA EM 3D PRODUZIDO PELA NAMCO, FEITO NO ESTILO DE DOUBLE DRAGON E FINAL FIGHT. A HISTÓRIA ACOMPANHA BRAD HAWK, UM CAPANGA CONTRATADO QUE TENTA ENCONTRAR UM MEMBRO DE GANGUE CAPTURADO POR UM GRUPO RIVAL.
+EM CADA FASE, VOCÊ ENFRENTA VÁRIOS BRUTAMONTES DAS MUITAS GANGUES DE GREEN HARBOR EM BUSCA DE PISTAS. É POSSÍVEL CONTAR COM DIFERENTES ALIADOS, QUE PODEM RECEBER COMANDOS E POSSUEM HABILIDADES EM DIVERSAS TÉCNICAS DE LUTA, AJUDANDO A CUMPRIR SEUS OBJETIVOS ENQUANTO VOCÊ AVANÇA POR 100 FASES.
+HÁ VÁRIOS TIPOS DE COMBOS E GOLPES ESPECIAIS, ALÉM DE OBJETOS QUE PODEM SER USADOS COMO ARMAS, E TAMBÉM É POSSÍVEL DESVIAR DOS ATAQUES INIMIGOS COM MOVIMENTOS DE ESQUIVA.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Viewtiful Joe (USA)">
+    <description>Viewtiful Joe (USA)</description>
+    <score>4</score>
+    <year>2004</year>
+    <developer>Capcom</developer>
+    <manufacturer>Clover</manufacturer>
+    <genre>Briga de rua</genre>
+    <players>1</players>
+    <story>Joe não é um homem comum e Viewtiful Joe não é um jogo comum. O novo jogo de ação de super-heróis da Capcom mistura visuais descolados em estilo cartoon com jogabilidade clássica de rolagem lateral e apresenta o herói de ação de um milhão de dólares mais peculiar do mundo. Mais do que qualquer cara comum, Joe deve se transformar no super-herói definitivo. Cabe a você ativar o modo de visualização correto, como "lento" ou "aumentar o zoom", para derrotar seus inimigos com um estilo bonito. Você também pode acelerar ou desacelerar seus efeitos visuais para movimentos ainda mais “vistivos”. Viewtiful Joe mistura um ponto de vista inovador com um incrível universo de filmes de ação cheio de acrobacias.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="X-Men Legends (USA) [22598]">
+    <description>X-MEN LEGENDS (USA)</description>
+    <score>4</score>
+    <year>2004</year>
+    <developer>ACTIVISION</developer>
+    <manufacturer>RAVEN SOFTWARE</manufacturer>
+    <genre>JOGOS DE RPG</genre>
+    <players />
+    <story>X-men entra NO reino DOS jogos DE RPG COM UMA história intensa, ação DE super-heróis E modos multijogador. A história DE x-men legends começa quando OS x-men descobrem QUE magneto elaborou UM plano PARA DAR AOS mutantes O poder DE reinar supremo sobre OS humanos. PARA salvar A raça humana DA prisão, você forma UMA equipe DE quatro pessoas DE UMA lista DE personagens DOS x-men, incluindo storm, gambit E wolverine. Complete CADA missão PARA fortalecer SUA equipe E desbloquear MAIS personagens, fantasias E tesouros.</story>
+    <enabled>true</enabled>
+  </game>
+</menu>

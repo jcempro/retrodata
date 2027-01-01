@@ -52,55 +52,103 @@ __pycache__/
 
 
 # ============================================================================
-# Diretórios auxiliares ignorados integralmente
-# ============================================================================
+# Batocera. Jogos e instalações ficam locais, independentemente da extensão.
+/roms/**
+!/roms/*/
+!/roms/*/.gitkeep
+!/roms/*/gamelist.xml
+!/roms/*/metadata.txt
+!/roms/*/*_gamestick.csv
+!/roms/*/*_export.csv
+!/roms/fbneo/fbneo.xml
+!/roms/megadrive/megadrive.xml
+!/roms/n64/n64.xml
+!/roms/nes/nes.xml
+!/roms/ps2/ps2.xml
+!/roms/psx/psx.xml
+!/roms/snes/snes.xml
+!/roms/windows/windows.xml
 
-roms/bezels_project/**
-roms/decorations/**
-roms/overlays_priority/**
+# Ferramentas do acervo e encaminhadores. Não abrir o conteúdo do jogo.
+!/roms/NormalizaNomesROMs.ps1
+!/roms/bindBRs.ps1
+!/roms/brs.json
+!/roms/fbneo/rename.neogeo.ps1
+!/roms/windows/windows.launcher.sh
+!/roms/windows/*/
+!/roms/windows/*/*.pc
+!/roms/windows/Broforce (BR)/launch.sh
+!/roms/windows/*/*.sha256.json
+# Sem entrada no catálogo, mapa vazio ou leitura suspensa.
+/roms/windows/media/
+/roms/windows/Blur (BR)/*.sha256.json
+/roms/windows/Scott Pilgrim EX (BR)/*.sha256.json
+/roms/windows/Shovel Knight Treasure Trove v4.2 (BR)/*.sha256.json
+/roms/windows/Phantom Breaker Battle Grounds Ultimate (BR)/*.sha256.json
 
-
-# ============================================================================
-# Ignorar conteúdo de ROMs por padrão
-# ============================================================================
-
-roms/**
-
-
-# ============================================================================
-# Reabrir SOMENTE o primeiro nível necessário
-# ============================================================================
-
-!roms/*/
-
-
-# ============================================================================
-# Exceções obrigatórias
-# ============================================================================
-
-!roms/*/.gitkeep
-!roms/*/gamelist.xml
-!roms/*/metadata.txt
-!roms/*/*.csv
-
-
-# ============================================================================
-# Media
-# ============================================================================
-
+# Cópias locais e dados gerados na instalação.
+/system/logs/
+/system/.retrodata-arcade.json
+/system/retrodata44.pyz
+/system/.retrodata-*.tmp
+/system/services/Retrodata44
+/system/.ssh/
+/system/winecache/
+/saves/
+/screenshots/
+/recordings/
+/music/
+/videos/
 **/media/**
+!/.gitkeep
+!/.gitignore
+*.cue
+*.zip
+*.rom
+*.img
+*.cso
+*.nes
+*.sfc
+*.z64
+*.n64
+*.gba
+*.smc
+*.gdi
+*.rvz
+*.wbfs
+*.pbp
+*.rar
+*.mdf
+*.bak
+*.old
 
-!roms/*/media/**/*.png
-!roms/*/media/**/*.jpg
-!roms/*/media/**/*.mp4
-
-
-# ============================================================================
-# Git
-# ============================================================================
-
-!.gitkeep
-!.gitignore
+# Mídia de som e vídeo fora das pastas de jogo.
+*.mkv
+*.webm
+*.avi
+*.mov
+*.wmv
+*.mpg
+*.mpeg
+*.m4v
+*.flv
+*.m2ts
+*.ogg
+*.ogv
+*.flac
+*.wav
+*.opus
+*.wma
+*.m4a
+*.aac
+*.mid
+*.midi
+*.mod
+*.xm
+*.it
+*.s3m
+*.aiff
+*.aif
 
 # BEGIN agents-governance managed
 # Permite versionar somente paths gerenciados recebidos por update:agents.

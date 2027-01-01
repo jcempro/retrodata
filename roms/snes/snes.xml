@@ -1,0 +1,602 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<menu>
+  <header>
+    <listname>snes</listname>
+  </header>
+  <game name="Ardy Lightfoot [2279]">
+    <description>ARDY LIGHTFOOT</description>
+    <score>3</score>
+    <year>1994</year>
+    <developer>TITUS</developer>
+    <manufacturer>ASCII</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>ARDY lightfoot coloca você NA PELE DE UM jovem aventureiro antropomórfico acompanhado POR SEU FIEL amigo peek, UMA criatura capaz DE SE transformar EM ferramentas E armas. A trama GIRA EM torno DA busca pelas SETE peças DE UMA GEMA sagrada QUE PODE conceder desejos, antes QUE O maligno visconde REGE AS utilize PARA dominar O mundo. A jogabilidade é UM plataforma DE ação clássico, ONDE ARDY utiliza SUA cauda PARA saltar MAIS ALTO E arremessa PEEK PARA derrotar inimigos OU interagir COM O cenário. O título destaca-se pelos SEUS gráficos detalhados, chefes criativos E fases QUE variam DE minas perigosas A florestas densas, exigindo precisão NOS saltos E USO estratégico DAS habilidades DE transformação.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Axelay.Sfc.Sfc (USA) [2152].sfc">
+    <description>AXELAY.SFC (USA).SFC</description>
+    <score>3</score>
+    <year>1993</year>
+    <developer>KONAMI</developer>
+    <manufacturer>KONAMI</manufacturer>
+    <genre>SHOOT'EM UP</genre>
+    <players>1</players>
+    <story>ESTE planeta UM DIA FOI quieto, pacífico PARA viver, até que... ELES chegaram... UMA desconhecida raça alienígena chegou E prontamente começou A devastação. AS forças defensivas remanescentes foram enviadas PARA tentar derrotá-la. UM sortudo ficou encarregado DE pilotar A última NAVE já produzida: A ax-77 axelay. Entretanto, ESTA espaçonave está EM estágio inicial DE desenvolvimento E apenas UMA DO SEU TIPO existe. Então, SAIA EM busca DO planeta natal DOS alienígenas. COM alguma sorte, você conseguirá arrancar O MAL PELA raiz.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Bonkers.Sfc.Sfc (BR) [2662].sfc">
+    <description>BONKERS.SFC (BR).SFC</description>
+    <score>2</score>
+    <year>1994</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>Bonkers é UMA espécie DE ajudante DE policial ELE é BEM brincalhão E atrapalhado E adora ?trollar? SEU parceiro ?lucky? QUE é UM humano. Certo DIA UM ladrão MEIO fantasma roubou OS maiores tesouros DE hollywood, QUE é A cidade ONDE TUDO SE passa nesse jogo. O ladrão surrupiou O chapéu DE feiticeiro, A VOZ DA sereia E A lâmpada mágica DE aladdin. Após O roubo destas relíquias bonkers E SEU parceiro lucky ficam sabendo DA noticia lendo UM jornal dentro DO carro DE polícia quando faziam UMA ronda, MAS acabam sofrendo UM acidente DE carro ONDE lucky SE machuca E acaba deixando O CASO PARA bonkers, QUE decide recuperar AS relíquias sozinho.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Contra III - The Alien Wars.Sfc [19017].sfc">
+    <description>CONTRA III - THE ALIEN WARS [19017].SFC</description>
+    <score>4</score>
+    <year>1992</year>
+    <developer>KONAMI</developer>
+    <manufacturer>KONAMI</manufacturer>
+    <genre>PLATAFORMA / TIRO COM ROLAGEM</genre>
+    <players>1-2</players>
+    <story>NO ANO DE 2636, A feroz guerra extraterrestre corre solta E apenas DOIS soldados, jimbo E sully, podem acabar COM A invasão. Desfrute DE SEIS níveis DE TIRO E ação SEM parar NA versão americana DO clássico DO super nes, ONDE você PODE desfrutar DE jogos PARA UM jogador OU jogar COM UM amigo. Colete atualizações COMO bombas, lança-chamas, feixes DE dispersão, lasers E lançadores DE mísseis. Assuma O controle DE jimbo E sully EM UMA viagem POR cidades devastadas E USE veículos aéreos E até mísseis PARA finalmente chegar à BASE alienígena, ONDE você DEVE derrubar O chefe final DE UMA VEZ POR todas.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Donkey Kong Country 2 - Diddy's Kong Quest.Sfc [2169].sfc">
+    <description>DONKEY KONG COUNTRY 2 - DIDDY'S KONG QUEST [2169].SFC</description>
+    <score>4</score>
+    <year>1995</year>
+    <developer>NINTENDO</developer>
+    <manufacturer>RAREWARE</manufacturer>
+    <genre>PLATAFORMA / CORRE E PULA</genre>
+    <players>1-2</players>
+    <story>Após derrotar O REI k. Rool, OS kongs voltam PARA AS ilhas DK COM A reserva DE bananas DE donkey kong. LOGO depois DK estava relaxando, quando UMA aeronave chamada flying krock SE aproxima DA ilha. O capitão k. ROOL envia OS kremlings PARA A ILHA E sequestra donkey kong. ELE só irá libertá-lo SE A família KONG entregar A reserva DE bananas DE donkey KONG PARA ele. Então, diddy E SUA namorada dixie, encontram UMA NOTA afirmando O sequestro DE donkey KONG POR capitão k. ROOL NO convés DE UM navio pirata, OS DOIS partem juntos PARA A crocodile ISLE PARA resgatá-lo, MAS PARA ISSO diddy E dixie precisam atravessar UMA série DE lugares DA ilha. Durante A jornada, diddy E dixie são ajudados POR UMA variedade DE animais PARA salvar donkey KONG E derrotar k. Rool.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Donkey Kong Country 3.Sfc.Sfc (BR) [2181].sfc">
+    <description>DONKEY KONG COUNTRY 3.SFC (BR).SFC</description>
+    <score>4</score>
+    <year>1996</year>
+    <developer>NINTENDO</developer>
+    <manufacturer>RAREWARE</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1-2</players>
+    <story>PARA comemorar A derrota DE k. ROOL NO JOGO anterior, donkey E diddy SAEM NUMA viagem PARA conseguir bananas EM novas terras, COMO northern kremisfer POR exemplo, MAS demoram muito A voltar. LOGO então, OS kongs descobrem QUE UMA figura misteriosa DE NOME "kaos" sequestrou OS dois. Então dixie VAI RUMO AO kremisfério norte PARA resgatá-los.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Donkey Kong Country.Smc [2149].smc">
+    <description>DONKEY KONG COUNTRY [2149].SMC</description>
+    <score>4</score>
+    <year>1994</year>
+    <developer>NINTENDO</developer>
+    <manufacturer>RAREWARE</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1-2</players>
+    <story>Donkey kong, AO LADO DE SEU sobrinho E companheiro inseparável diddy kong, devem recuperar AS bananas roubadas POR KING k. ROOL E SEUS capangas, OS kremlings. Após verificar O vazio esconderijo DE bananas, localizado LOGO abaixo DE SUA casa, donkey KONG embarca EM UMA aventura EM SUA terra nativa, A ILHA donkey kong. Enquanto coleta AS bananas NAS diferentes regiões DA ilha, donkey KONG DEVE derrotar vários inimigos, incluindo OS repteis kremlings, além DE outras perigosas criaturas nativas DA ilha.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Earthworm Jim 2.Sfc [2269].sfc">
+    <description>EARTHWORM JIM 2 [2269].SFC</description>
+    <score>3</score>
+    <year>1996</year>
+    <developer>VIRGIN INTERACTIVE</developer>
+    <manufacturer>SHINY ENTERTAINMENT</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>UMA ordinária minhoca chamada JIM LEVA SUA VIDA normalmente, passeando POR aí, desviando DE corvos, E fazendo coisas DE minhoca. JIM subitamente é atingido POR UM traje-espacial-tecnológico-cibernético-super-indestrutível. POR muita sorte JIM descansa EM segurança NO pescoço DO traje. DE repente, partículas espaciais DO traje começam A interagir COM jim. Ocorre UMA evolução radical NA velocidade DA LUZ E JIM rapidamente percebe QUE está EM controle DO traje. A jogabilidade é similar AO primeiro jogo, COM JIM correndo E pulando através DAS fases E existem 5 armas A MAIS QUE O JOGO original PARA coletar.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Final Fight 2.Smc [2386].smc">
+    <description>FINAL FIGHT 2 [2386].SMC</description>
+    <score>3</score>
+    <year>1993</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>Algum tempo depois DOS eventos QUE ocorreram NO primeiro final fight, UMA NOVA missão PARA haggar está PARA surgir. O brigão está novamento cumprindo SEUS deveres COMO prefeito DE metro city, enquanto SUA filha jessica está EM UMA viagem DE férias COM cody, E O destemido GUY está cumprindo UMA NOVA missão PARA aperfeiçoar SEU treinamento EM UM local desconhecido. MAS TUDO QUE é BOM DURA pouco. A aparente PAZ seria rompida COM O aparecimento DE UM NOVO vilão DO crime chamado retu, QUE trouxe MAD GEAR DE volta DAS cinzas E A transformou EM UMA facção criminosa ainda MAIS perigosa DO QUE ERA originalmente! OS remanescentes DA velha MAD GEAR desejam vingança, E UM NOVO sequestro ocorre: desta VEZ A BELA RENA E O sábio genryusai, respectivamente noiva E mestre DE guy, são AS vítimas!dois DIAS após O sequestro, haggar então recebe UMA ligação DE maki, A irmão DE rena, QUE O informa sobre O ocorrido E PEDE SUA ajuda. COM GUY E CODY ausentes, haggar então contará COM A ajuda DE carlos miyamoto, UM exímio espadachim, PARA SE UNIR A MAKI nessa NOVA LUTA contra A famigerada MAD gear!</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Final Fight 3.Smc [2284].smc">
+    <description>FINAL FIGHT 3 [2284].SMC</description>
+    <score>3</score>
+    <year>1996</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>A história DE final fight 3 SE passa UM tempo após OS acontecimentos DE final fight 2, ONDE A MAD GEAR FOI finalmente aniquilada. PARA infelicidade DO prefeitão haggar, COM A queda DA MAD GEAR UMA outra GANG criminosa resolveu dominar AS RUAS DE metro city: A famigerada ?skull cross gang?. Coincidentemente BEM NO DIA EM QUE GUY retorna A metro city, após UM longo período DE treinamento, haggar vê DA janela DE SEU escritório QUE A PAZ DE SUA cidade está MAIS UMA VEZ ameaçada: UMA grande explosão ocorre NO centro DE metro city, E criminosos DAS piores espécies estão fazendo UM verdadeiro CAOS EM vários pontos DA cidade! Haggar parte então juntamente COM guy, A detetive lucia E O lutador DE RUA DEAN PARA OS locais ONDE OS membros DA ?skull cross gang? Estão agindo, AFIM DE trazer MAIS UMA VEZ A PAZ EM metro city.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Flashback.Smc [2229].smc">
+    <description>FLASHBACK [2229].SMC</description>
+    <score>4</score>
+    <year>1993</year>
+    <developer>U.S. GOLD</developer>
+    <manufacturer>DELPHINE SOFTWARE INTERNATIONAL</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>Estamos NO ANO DE 2140, NO longínquo planeta titan. EM fuga, O agente conrad b. HART é abatido POR mutantes E CAI EM UMA densa floresta tropical. POR pouco não sofre UM acidente fatal. Acorda SEM memória, perdido NUM ambiente hostil, ONDE encontra UM CUBO holográfico que, PARA SUA surpresa, possuía UMA mensagem gravada POR ELE mesmo. Talvez UM prenúncio DO QUE estivesse POR vir? Mistérios, ação, reviravoltas, assim começa flashback, JOGO DE ficção muito aclamado POR retrogamers EM TODO O mundo.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Ganbare Goemon 2.Sfc.Sfc (BR) [29433].sfc">
+    <description>GANBARE GOEMON 2.SFC (BR).SFC</description>
+    <score>2</score>
+    <year>2010</year>
+    <developer>IMMERSIVE GAMES</developer>
+    <manufacturer>IMMERSIVE GAMES</manufacturer>
+    <genre>ESTRATÉGIA</genre>
+    <players>1</players>
+    <story>FORT commander é UMA reviravolta NO gênero clássico DE defesa DE torre ambientado NO período DE conquista mogul. Você desempenha O papel DO comandante DO exército mogul. Você DEVE derrotar DOIS reinos opostos - malwa E bengal - EM UM total DE 14 missões, incluindo DUAS DE assalto E DUAS DE sobrevivência. A jogabilidade é construída EM torno DA estratégia DE expansão E controle DO império mogul. NO MODO campanha, você defende SUA torre até QUE A população inimiga SEJA esgotada E então você conquista A torre deles. NO MODO assalto, você ataca A torre inimiga até esgotar A população deles.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Ganbare Goemon Yukihime Kyūshutsu Emaki.Smc.Smc (BR) [29431].smc">
+    <description>GANBARE GOEMON YUKIHIME KYŪSHUTSU EMAKI.SMC (BR).SMC</description>
+    <score>2</score>
+    <year>2010</year>
+    <developer>SKYL-COM</developer>
+    <manufacturer>SKYL-COM</manufacturer>
+    <genre>QUEBRA-CABEÇAS</genre>
+    <players>1</players>
+    <story>Jogue O clássico JOGO DE caça-minas COMO você nunca jogou antes! O HIVE sweeper oferece UM número ilimitado DE jogos clássicos ambientados NA atmosfera única DE UMA colmeia. TOME cuidado! Gráficos malucos, música arrepiante, ampla variedade DE níveis DE dificuldade E recorde DE tempo constantemente quebrável LOGO farão DE você UM viciado número UM EM HIVE sweeper. Teste SEU poder cerebral, inteligência E paciência NOS 3 tipos DE estilo DE JOGO (com diferentes formatos DE células), CADA UM COM 15 níveis DE dificuldade. Você é UM iniciante absoluto? OU já é UM especialista? O varredor DE colméia é O varredor DE minas PARA você!</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Goof Troop.Smc [2210].smc">
+    <description>GOOF TROOP [2210].SMC</description>
+    <score>3</score>
+    <year>1993</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>QUEBRA-CABEÇAS</genre>
+    <players>1-2</players>
+    <story>É UM ótimo DIA PARA pescar MAS pateta só pescou UM monte DE problemas. PETE E PJ foram sequestrados POR piratas agora pateta E MAX devem viajar até spoonerville island E SE aventurar PELA floresta PARA resgatar SEUS amigos. SUBA abordo COM pateta E MAX E LUTE contra UM exército DE fanfarrões MAL humorados, esquive DE balas DE canhão. Procure POR tesouros enterrados E solucione puzzles PARA TER AS chaves QUE levam até O esconderijo DOS piratas E então você enfrentará keelhaul pete, O terror DOS trópicos!</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Gradius Iii.Smc [2361].smc">
+    <description>GRADIUS III [2361].SMC</description>
+    <score>3</score>
+    <year>1991</year>
+    <developer>KONAMI</developer>
+    <manufacturer>KONAMI</manufacturer>
+    <genre>SHOOT'EM UP / HORIZONTAL</genre>
+    <players>1-2</players>
+    <story>Gradius III é O terceiro JOGO DA série DE shooters DA konami, QUE inclui LIFE force E nemesis. COMO é NA maioria DOS jogos gradius, você controla UMA avançada NAVE VIC viper contra UMA horda DE inimigos. AS armas podem SER selecionadas DE UMA lista predefinida OU você PODE criar A SUA própria lista. O JOGO PODE SER jogado sozinho OU COM DOIS jogadores EM turnos alternados. O JOGO oferece três níveis DE dificuldade.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Great Battle 2 - Last Fighter Twin, The.Smc [38818].smc">
+    <description>GREAT BATTLE 2 - LAST FIGHTER TWIN, THE [38818].SMC</description>
+    <score>3</score>
+    <developer>BANPRESTO</developer>
+    <manufacturer>BANPRESTO</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>O segundo JOGO DA série great battle PARA super famicom QUE começou COM SD great battle EM 1990. Também FAZ parte DA compati HERO series, QUE re-imagina OS personagens gundam, ultraman E kamen rider COMO versões super deformadas (sd) DE parentes. Tamanhos. ISSO FOI PARA QUE OS personagens imensamente altos DE gundam E ultraman pudessem lutar AO LADO DE personagens kamen rider DE tamanho humano. LAST fighter TWIN SE afasta DA jogabilidade DE ação DE CIMA PARA baixo DE SD great battle COM UM formato DE LUTA DE rolagem lateral.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Killer Instinct.Sfc [2155].sfc">
+    <description>KILLER INSTINCT [2155].SFC</description>
+    <score>3</score>
+    <year>1995</year>
+    <developer>NINTENDO</developer>
+    <manufacturer>RAREWARE</manufacturer>
+    <genre>LUTA</genre>
+    <players>1-2</players>
+    <story>A história DE killer instinct começa NUM passado distante, ONDE ocorre NO mundo UMA guerra DE proporções titânicas. DOIS lordes DA guerra travavam UMA batalha terrível entre si, ONDE muitas pessoas ERAM mortas, exércitos ERAM destroçados E O mundo ERA colocado A prêmio. Decididos A acabar COM isso, UM grupo DE heróis enfrenta bravamente OS DOIS lordes inimigos, E criam UM feitiço QUE SELA OS DOIS titãs NO limbo. Temporariamente, A PAZ voltou A reinar. DO passado, passamos A UM futuro caótico E não tão distante DA nossa era. A poluição tomou conta DO MEIO ambiente, OS governos caíram; agora O mundo é controlado POR mega-corporações QUE SE enfrentam E SE destróem pelas riquezas DO planeta. Nesse contexto, sobressai-se UMA mega-corporação: ultratech. AO invés DE entrar EM conflitos diretos COM outras corporações, A ultratech SE mantém vendendo armas avançadas PARA AS corporações SE destruírem. MAS A ultratech não domina O mundo apenas através DA venda DE armas, MAS também através DA mídia: SUA divisão DE entretenimento produz O maior fenômeno televisivo DO planeta: O torneio killer instinct, QUE ainda serve COMO campo DE testes PARA AS armas DA ultratech. Nesse torneio, promete-se AOS vencedores TUDO O QUE ELES quiserem, MAS NEM sempre garante QUE A promessa será cumprida. Enquanto OS perdedores sofrem UM destino cruel NAS mãos DA empresa.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="King Of Dragons.Sfc [2415].sfc">
+    <description>KING OF DRAGONS [2415].SFC</description>
+    <score>3</score>
+    <year>1994</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>O reino DE malus sofre COM A fúria DO dragão vermelho DE cauda DE ferro gildiss QUE POR MAIS DE 100 ANOS espalha O CAOS NO povoado DE malus, PARA piorar A situação gildiss conta COM ajuda DE terríveis bestas QUE atormentam E assombram AS pessoas DOS vilarejos. OS soldados DO reino DE malus são enviados PARA enfrentar O grande dragão vermelho, MAS TODO O homem QUE ousou chegar perto DE gildiss FOI morto impiedosamente. O REI DE malus procura UM grande MAGO chamado guindon E parece finalmente achar A solução, POIS O MAGO DIZ QUE PODE lançar UM feitiço E colocar O temido dragão PARA dormir POR 1 ano, entretanto quando O feitiço acabar gildiss VAI acordar ainda MAIS poderoso E faminto POR vingança. DE mãos atadas diante DA situação O REI ordena QUE O feitiço SEJA lançado, POIS assim ELE ganha tempo PARA armar UMA estratégia PARA vencer O dragão E consegue DAR UM pouco DE PAZ PARA OS moradores DA VILA DE malus. COM gildiss EM SONO profundo O REI achou QUE seria MAIS fácil derrotar O dragão, porém milhares DE cavaleiros foram AO encontro DE gildiss E nenhum deles voltou vivo. Agora O efeito DO feitiço está acabando E gildiss está prestes A acordar, OS monstros já estão sedentos POR sangue prontos PARA atacar O reino DE malus, MAS O REI conta COM SUA ultima cartada QUE são OS 5 guerreiros DE malus QUE aperfeiçoaram SEUS poderes PARA A batalha final contra gildiss.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Kishin Douji Zenki - Battle Raiden.Sfc [19109].sfc">
+    <description>KISHIN DOUJI ZENKI - BATTLE RAIDEN [19109].SFC</description>
+    <score>3</score>
+    <developer>HUDSON SOFT</developer>
+    <manufacturer>CAPRODUCTION</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1-2</players>
+    <story>Kishin douji zenki: batoru raiden é UM JOGO DE plataforma/ação visto DE perfil. Você carrega zenki COMO UM garotinho OU COMO UM verdadeiro superdemônio. O primeiro só PODE pular E socar, enquanto O último TEM UMA variedade DE movimentos especiais, COMO bolas DE fogo, ganchos PARA disparar UM tornado OU UM SOCO DE fogo. OS níveis são MAIS OU menos orientados PARA plataforma/exploração OU PURA ação dependendo DO personagem QUE você joga. Alguns níveis terminam COM O chefe habitual.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Knights Of The Round [2346]">
+    <description>KNIGHTS OF THE ROUND [2346]</description>
+    <score>3</score>
+    <year>1994</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>EM KNIGHTS OF THE ROUND, VOCÊ JOGA COMO UM DOS TRÊS CAVALEIROS DA LENDAS ARTURIANAS. OS TRÊS CAVALEIROS SÃO SIR LANCELOT, SIR PERCIVAL, E CLARO, REI ARTHUR. A HISTÓRIA FALA DE UM HOMEM QUE REMOVEU A LENDÁRIA ESPADA EXCALIBUR DE UMA ROCHA QUE NINGUÉM MAIS PODERIA. ESTE FEITO SIGNIFICAVA QUE ELE SE TORNARIA O REI DOS BRITÕES E OS LIDERARIA RUMO A PAZ. O PROBLEMA É QUE EXISTE UM GRANDE CAOS NO PAÍS E A ÚNICA MANEIRA DE ACABAR COM ISSO É ENCONTRANDO O SANTO GRAAL QUE ESTÁ ESCONDIDO HÁ MAIS DE MIL ANOS. ARTHUR TEM A AJUDA DE PERCIVAL E LANCELOT EM SUA JORNADA PARA ENCONTRAR O SANTO GRAAL.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Legend Of Zelda, The - A Link To The Past.Smc (BR) [2138].smc">
+    <description>LEGEND OF ZELDA, THE - A LINK TO THE PAST (BR).SMC</description>
+    <score>4</score>
+    <year>1992</year>
+    <developer>NINTENDO</developer>
+    <manufacturer>NINTENDO</manufacturer>
+    <genre>JOGOS DE RPG</genre>
+    <players>1</players>
+    <story>THE legend OF zelda : A LINK TO THE PAST é UM JOGO DE aventura PARA super nintendo EM QUE você JOGA COM link, UM garoto DE hyrule. SUA missão é resgatar A princesa zelda DAS garras DO MAGO agahnim antes QUE ELE libere O SELO DOS SETE sábios QUE separam O mundo DA LUZ E DA escuridão. PARA isso, você DEVE atravessar muitas masmorras cheias DE monstros E encontrar EM CADA UM deles objetos QUE LHE permitem progredir EM SUA missão.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Magical Pop'n [19125]">
+    <description>MAGICAL POP'N [19125]</description>
+    <score>4</score>
+    <developer>PACK IN VIDEO</developer>
+    <manufacturer>POLESTAR</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1-5</players>
+    <story>O REINO DE TOARU É UM LUGAR PRÓSPERO, PACÍFICO E FAMOSO POR SUA MAGIA. DENTRO DO CASTELO TOARU RESIDE A JOIA MÁGICA E REZA A LENDA QUE ELA CONCEDE A PESSOA QUE A SEGURAR UM GRANDE PODER MÁGICO. POR CONTA DISSO, ELA É SELADA DENTRO DO CASTELO PARA PREVENIR QUE CAIA NAS MÃOS ERRADAS. UMA NOITE, UMA FIGURA SOMBRIA E SEU EXÉRCITO DE MONSTROS INVADEM O CASTELO E ROUBAM A JOIA. ARMADO COM UMA ESPADA E PODERES MÁGICOS, A PRINCESA TOARU PARTE EM UMA JORNADA PARA RECUPERAR A JOIA E SALVAR O MUNDO.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Mega Man X.Sfc [2159].sfc">
+    <description>MEGA MAN X [2159].SFC</description>
+    <score>4</score>
+    <year>1994</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>PLATAFORMA / TIRO COM ROLAGEM</genre>
+    <players>1</players>
+    <story>MEGA MAN X é UM robô projetado PELO dr. Light PARA escolher SEU próprio caminho NA vida. ANOS depois DE ELE SER criado, O dr. CAIN encontra X E imita SEU design PARA criar UMA raça DE robôs chamados reploids. Quando O vírus sigma infecta esses reploids, levando-os A cometer ATOS DE maldade, CABE A MEGA MAN X E SEU parceiro ZERO (que é bastante poderoso, AO contrário DO QUE SEU NOME sugere) PARA pará-lo.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Mega Man X2.Smc [2209].smc">
+    <description>MEGA MAN X2 [2209].SMC</description>
+    <score>4</score>
+    <year>1995</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>PLATAFORMA / TIRO COM ROLAGEM</genre>
+    <players>1</players>
+    <story>Sigma, O líder DO exército maverick, FOI destruído quando ELE subestimou SEU oponente: UM guerreiro solitário, despertado EM UM tempo QUE ELE nunca soube ... X. 6 meses SE passaram E X subiu PARA O posto DE líder DOS maverick hunters. SUA primeira tarefa FOI eliminar O último DOS mavericks. MAS quando ELE começou SUA missão, UM misterioso grupo DE reploids chamado x-hunters apareceu COM UMA mensagem PARA x: OS restos mortais DE SEU companheiro caído, zero, estavam NAS mãos DOS x-hunters, E ELES planejavam ressuscitar ZERO PARA lutar AO LADO deles E POR SEU líder caído, sigma. X DEVE agora parar OS x-hunters E resgatar ZERO e, MAIS UMA vez, impedir QUE A sigma volte à SUA potência máxima.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Mega Man X3.Smc [2191].smc">
+    <description>MEGA MAN X3 [2191].SMC</description>
+    <score>4</score>
+    <year>1996</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>PLATAFORMA / TIRO COM ROLAGEM</genre>
+    <players>1</players>
+    <story>UM cientista reploid chamado dr. Doppler começa A criação DE UMA NOVA cidade PARA OS reploids, QUE trará UMA NOVA ERA DE PAZ PARA OS reploids E OS humanos. MAS ALGO dá muito errado, E agora OS mavericks começaram A aparecer EM TODO lugar! CABE A X E ZERO descobrir QUEM está POR trás dessa revolta maverick E derrubá-la PARA sempre!</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Mortal Kombat.Sfc [2178].sfc">
+    <description>MORTAL KOMBAT [2178].SFC</description>
+    <score>3</score>
+    <year>1993</year>
+    <developer>ACCLAIM ENTERTAINMENT</developer>
+    <manufacturer>MIDWAY</manufacturer>
+    <genre>LUTA</genre>
+    <players>1-2</players>
+    <story>Quinhentos ANOS atrás, UM antigo E respeitado torneio DE LUTA shaolin, realizado A CADA 50 anos, FOI corrompido POR UM velho E malvado feiticeiro chamado shang tsung. Shang FOI acompanhado PELO príncipe goro, UM guerreiro DA raça shokan (um meio-humano / MEIO dragão DE quatro braços). Sabendo QUE SE DEZ torneios seguidos fossem vencidos PELO campeão DO outworld, O earth realm seria conquistado PELO MAL E cairia NA escuridão, shang entrou COM GORO NO torneio E FEZ COM QUE ELE derrotasse O grande KUNG lao. GORO TEM reinado COMO O invicto campeão DE LUTA POR quinhentos ANOS agora. Conforme O último torneio SE aproxima, raiden, DEUS DO trovão E protetor DO earth realm, promete UM plano PARA pesar A balança EM favor DOS humanos. SETE lutadores entram NA arena NA misteriosa ILHA DE shang tsung: O guerreiro shaolin LIU kang, A agente DAS forças especiais sonya blade, O bandido mercenário kano, O ATOR johnny cage, O guerreiro LIN KUEI sub-zero E SEU adversário morto-vivo scorpion, E O próprio raiden. Mortal kombat é UM JOGO DE LUTA side-scrolling. A LUTA é definida COMO UM kombat UM contra um, permitindo QUE CADA jogador realize UMA variedade DE socos, chutes E movimentos especiais PARA derrotar SEU oponente. Quando O adversário encara SUA derrota NA segunda rodada, O vencedor PODE executar UM movimento DE finalização chamado "fatality" NO perdedor. O fatality é UM movimento único PARA CADA lutador QUE MATA graficamente O perdedor EM UM final encharcado DE sangue. Mortal kombat começou SUA VIDA COMO UM título DE arcade DE 2 jogadores. É notável POR SEU USO DE atores digitalizados PARA representar OS lutadores DO jogo, BEM COMO O USO DE quantidades abundantes DE sangue durante O jogo.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Papuwa-Kun [59600]">
+    <description>PAPUWA-KUN</description>
+    <score>3</score>
+    <developer>ENIX</developer>
+    <manufacturer>DAFT</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>O JOGO é UMA mistura DE brigas E plataformas baseado NO mangá DE mesmo título sobre UM menino E SEUS amigos incomuns EM UMA ILHA tropical. O personagem DO jogador é shintaro, UM membro DO exército genma, enquanto ELE corre PELA ILHA PARA descobrir DE ONDE VEIO UM monte DE monstros invasores. Shintaro TEM UM movimento DE SOCO rápido E UM ataque DE RAIO carregado, E LUTA contra vários sub-chefes enquanto avança pelos níveis. Ocasionalmente, ELE também encontrará personagens DO mangá, incluindo tanno E itou, QUE são UM peixe travesti E UM caracol ROSA afeminado, respectivamente.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Prince Of Persia.Smc [2231].smc">
+    <description>PRINCE OF PERSIA [2231].SMC</description>
+    <score>3</score>
+    <year>1993</year>
+    <developer>KONAMI</developer>
+    <manufacturer>ARSYS SOFTWARE</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>O grão-vizir jaffar jogou você EM UMA masmorra escura E planeja SE casar COM A garota DOS SEUS sonhos EM UMA hora. Você não VAI deixar ISSO acontecer, vai? Tente escapar DA masmorra, derrote OS guardas DE jaffar, encontre O caminho PELO palácio DO sultão E derrote O próprio jaffar. Agora vá, você TEM 60 minutos! Prince OF persia é UM JOGO DE plataformas 2D COM jogabilidade DE correr E pular. SEU herói DEVE evitar armadilhas mortais, resolver alguns quebra-cabeças simples E SE envolver EM lutas DE espadas COM OS guardas. O jogador TEM UMA quantidade infinita DE vidas, MAS TEM QUE reiniciar NO início DE UM nível CADA VEZ QUE morre, E DEVE completar O JOGO EM UMA hora. UM aspecto especialmente notável DO JOGO é A animação muito fluente DE SEU personagem. AS versões GAME BOY color E SNES DO JOGO apresentam níveis adicionais E novos inimigos. A versão DO genesis TEM UMA NOVA introdução E UM conjunto alterado DE gráficos, MAS O layout DOS níveis permanece quase idêntico AO DO original.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Shin Kidou Senki Gundam W - Endless Duel.Smc [64980].smc">
+    <description>SHIN KIDOU SENKI GUNDAM W - ENDLESS DUEL [64980].SMC</description>
+    <score>4</score>
+    <developer>BANDAI</developer>
+    <manufacturer>NATSUME</manufacturer>
+    <genre>LUTA / 2D</genre>
+    <players>1-2</players>
+    <story>O ANO é 195 depois DA colonização, A guerra entre AS colônias espaciais E A terra começou. PARA DAR vantagem AOS colonos, ELES enviam 5 jovens soldados, treinados à perfeição, PARA A terra NOS gundams MAIS poderosos. COM SUA chegada, A maré DA guerra MUDA A medida QUE ELES batalham contra AS forças DA terra.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Skyblazer.Sfc [2242].sfc">
+    <description>SKYBLAZER [2242].SFC</description>
+    <score>3</score>
+    <year>1994</year>
+    <developer>SONY IMAGESOFT</developer>
+    <manufacturer>UKIYOTEI</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>Arianna, UMA jovem feiticeira, FOI raptada PELA ashura. SKY prometeu SUA VIDA PARA resgatá-la. O SKY DEVE SE aventurar POR vários estágios coloridos E belos efeitos DE fundo. Skyblazer é UMA mistura DE LUTA DE rolagem lateral COM habilidades mágicas. Localizar poções PARA recuperar energia E ganhar pontos mágicos PARA derrotar OS inimigos SE torna UMA parte importante DO jogo. O céu também PODE grudar E escalar paredes verticalmente.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Sonic Blast Man Ii.Smc [2504].smc">
+    <description>SONIC BLAST MAN II [2504].SMC</description>
+    <score>4</score>
+    <year>1994</year>
+    <developer>TAITO</developer>
+    <manufacturer>ITL</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>Heavy blast MAN está MAIS UMA VEZ tentando dominar A terra. Pessoas estão sendo transformadas EM monstros horríveis E sendo feitas PARA servi-lo. Sonic blast MAN retorna COM alguns novos amigos, sonia E O capitão choyear. Juntos, ELES lutam contra heavy blast MAN E SEUS asseclas PARA salvar A terra DA destruição. Você controla UM DOS três personagens neste controle lateral, enquanto LUTA PARA passar POR vários níveis cheios DE inimigos E chefes. Vença-os COM OS socos E chutes básicos OU USE SEUS super movimentos PARA SAIR DE situações difíceis.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Sonic Blast Man.Smc [88761].smc">
+    <description>SONIC BLAST MAN [88761].SMC</description>
+    <score>3</score>
+    <year>1993</year>
+    <developer>TAITO</developer>
+    <manufacturer>DISCO</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1</players>
+    <story>Sonic blast MAN é altamente treinado EM qualquer forma DE combate corpo A corpo. COM SEUS socos explosivos, chutes, golpes DE judô E outras técnicas DE luta, ELE USA SEU corpo PARA varrer OS inimigos PARA FORA DA tela. AO viajar PELA terra até A estação espacial, você será atacado POR centenas DE inimigos humanos, robôs E alienígenas. Blast MAN enfrenta aventuras QUE O levarão AO limite DE SUAS possibilidades... E além!</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Sparkster.Sfc [2418].sfc">
+    <description>SPARKSTER [2418].SFC</description>
+    <score>4</score>
+    <year>1994</year>
+    <developer>KONAMI</developer>
+    <manufacturer>KONAMI</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>ELE é UM opossum opumped-up! Sparkster está entrando EM ação COMO O cavaleiro foguete MAIS resistente QUE já brandiu UMA espada. Pegue OS controles E passe POR NOVE fases selvagens EM SUA busca PARA livrar O mundo DO desagradável coronel wolfheim E SEUS aliados - UMA matilha DE lobos QUE não está AQUI PARA dançar! Ah, sim, E antes QUE você SE sinta confortável demais - AXEL GEAR está aqui. ESTE cavaleiro foguete QUE está MAL TEM contas A acertar COM sparkster. Nosso herói precisará DE SEU NOVO foguete rewed-up E novos movimentos DE ataque poderosos PARA chutar O RABO DE AXEL DE volta PARA O LADO negro DO planeta.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Starwing.Smc [19196].smc">
+    <description>STARWING [19196].SMC</description>
+    <score>4</score>
+    <year>1993</year>
+    <developer>NINTENDO</developer>
+    <manufacturer>NINTENDO</manufacturer>
+    <genre>SHOOT'EM UP</genre>
+    <players>1</players>
+    <story>ESTE é O primeiro título SNES usando O CHIP super fx; você é O ás DA aviação FOX mccloud, QUE COM SEUS ALAS DE confiança E SEU poderoso caça estelar arwing, DEVE livrar O sistema lylat DO MAL QUE O cerca. ONDA após ONDA DE inimigos voará EM SUA direção e, COM O conselho DE SEUS alas, você DEVE guiar SEU caminho EM CADA nível E derrubar O máximo QUE puder.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Street Fighter Alpha 2.Sfc [2215].sfc">
+    <description>STREET FIGHTER ALPHA 2 [2215].SFC</description>
+    <score>4</score>
+    <year>1996</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>LUTA</genre>
+    <players>1-2</players>
+    <story>Outra sequência DE street fighter (desta VEZ PARA O street fighter alpha) adiciona ainda MAIS PARA A série clássica DE combates. Novos personagens nesta versão incluem GEN (um sábio mestre DE kung-fu), rolento (que você PODE SE lembrar DE outro clássico DA capcom, final fight) E sakura, UMA jovem colegial QUE segue SEU herói RYU DE perto, ELA TEM O mesmo TIPO DE movimentos. Dhalsim E zangief também retornam à LUTA COM algumas novidades. A outra grande diferença é A perda DE combos E O ganho DE UM sistema DE combinação personalizado. UMA VEZ QUE você alcance O nível requerido (que é 1 NO mínimo) você PODE executar UM combo personalizado combinando qualquer UM DOS botões (que são 6 NO total) OU qualquer UM DOS ataques especiais (bolas DE fogo, etc.)</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Street Fighter II Turbo.Sfc [2176].sfc">
+    <description>STREET FIGHTER II TURBO [2176].SFC</description>
+    <score>4</score>
+    <year>1993</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>LUTA</genre>
+    <players>1-2</players>
+    <story>Escolha entre DOZE lutadores DE RUA DE TODO O mundo, habilidosos EM UMA variedade DE artes marciais - POR exemplo, UM personagem chamado e.honda é UM lutador DE sumô DO japão, enquanto KEN é UM mestre DE TAE KWON DO DOS estados unidos. Viage PARA diferentes países PARA derrotar outros lutadores, eventualmente levando A UMA batalha COM O vilão m.bison. Além DOS socos E chutes padrão, CADA personagem também PODE executar movimentos especiais, COMO projéteis DE energia OU chutes rápidos, PARA MAIS danos OU PARA criar combos DE sucesso. ESTA versão caseira é UM relançamento DO JOGO original DE street fighter 2 COM várias melhorias importantes: OS personagens 'chefe' (vega, balrog, sagat E m. Bison) são automaticamente desbloqueados PARA você jogar, CADA personagem recebe alguns movimentos novos OU movimentos atualizados E vestes DE cores diferentes, E você PODE selecionar UM nível DE velocidade turbo QUE permite QUE você jogue EM UMA velocidade MAIS rápida. ELE é baseado NO relançamento arcade COM O mesmo NOME QUE também continha O subtítulo "hyper fighting".</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Sunset Riders.Sfc [2292].sfc">
+    <description>SUNSET RIDERS [2292].SFC</description>
+    <score>3</score>
+    <year>1993</year>
+    <developer>KONAMI</developer>
+    <manufacturer>KONAMI</manufacturer>
+    <genre>TIRO / RUN AND GUN</genre>
+    <players>1-2</players>
+    <story>O velho oeste ... Cheio DE elementos criminosos. SIR richard rose, O rosto MAIS desprezível NO LOTE DO crime, TEM poder suficiente PARA controlar AS instalações DE mineração, fazendas DE GADO E comunidades comerciais E transformar TUDO A SEU favor. COM tanto poder, ELE poderia literalmente comprar O velho oeste E controlar tudo! O POVO precisa DE ajuda, desesperadamente. E quando AS coisas estavam parecendo terríveis, QUEM deveria cavalgar até A cidade senão 4 homens QUE fizeram UM pacto: derrubar SIR richard ROSE E fazer DO velho oeste UM lugar livre E pacífico PARA SE viver.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Super Adventure Island Ii.Sfc [2528].sfc">
+    <description>SUPER ADVENTURE ISLAND II [2528].SFC</description>
+    <score>3</score>
+    <year>1995</year>
+    <developer>HUDSON SOFT</developer>
+    <manufacturer>HUDSON SOFT</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>Mestre higgins finalmente SE CASA COM SUA adorável namorada tina. MAS DO nada, UM poderoso ciclone tropical destruiu O clima idílico DE SUA LUA DE mel. E não só isso: separou novamente OS amantes ardentes. Depois QUE OS ventos pararam DE soprar, TINA SE VIU EM algum lugar DE UMA costa tropical. Quanto AO mestre higgins, ELE FOI até O REI DE waku-waku e, junto COM SUA missão principal PARA salvar SUA NOVA esposa, recebeu A missão DE salvar também UMA princesa, COM QUEM O REI estava prestes A SE casar. Existe UMA conexão entre esses DOIS eventos? ..</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Super Adventure Island.Sfc [2336].sfc">
+    <description>SUPER ADVENTURE ISLAND [2336].SFC</description>
+    <score>3</score>
+    <year>1992</year>
+    <developer>HUDSON SOFT</developer>
+    <manufacturer>HUDSON SOFT</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>Mestre higgins está DE volta EM SUA maior E MAIS selvagem aventura DE todas! SUA namorada, jeannie jungle, FOI transformada EM pedra PELO malvado DARK cloak. Agora ELE DEVE entrar EM ação PARA derrotar AS dezenas DE animais guardiões E monstros QUE protegem O feiticeiro perverso. Junte-se AO mestre higgins enquanto ELE atinge novos patamares DE aventura EM SEU skate voador. Acelere POR cavernas subterrâneas EM UM passeio DE carro louco! Vá DAS costas tropicais AO ventre DE UMA baleia - TUDO EM busca DE SUA batalha final COM O mágico louco, DARK cloak!</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Super Aleste.Sfc [2241].sfc">
+    <description>SUPER ALESTE [2241].SFC</description>
+    <score>4</score>
+    <year>1992</year>
+    <developer>TOHO</developer>
+    <manufacturer>COMPILE</manufacturer>
+    <genre>SHOOT'EM UP / VERTICAL</genre>
+    <players>1</players>
+    <story>A série aleste DA compile chega AO SNES COM O apropriadamente chamado super aleste. Assumindo O papel DE UM piloto DE caça estelar solitário, você TEM A tarefa DE destruir UMA armada alienígena DO MAL NO estilo DE atirador 2D padrão. E enquanto você PODE estar sozinho, você certamente não terá falta DE potência, COM OITO tipos diferentes DE armas, CADA UM COM SEIS níveis DE power-up PARA UM total DE 48 modos DE disparo (sem contar OS power-ups DE bomba). Super aleste possui UM DOS OS maiores arsenais DA história DO atirador 2d.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Super Bomberman 2.Smc [2322].smc">
+    <description>SUPER BOMBERMAN 2 [2322].SMC</description>
+    <score>4</score>
+    <year>1995</year>
+    <developer>HUDSON SOFT</developer>
+    <manufacturer>HUDSON SOFT</manufacturer>
+    <genre>AÇÃO / LABIRINTO</genre>
+    <players>1-4</players>
+    <story>A história DE super bomberman 2 SE passa depois DE super bomberman, quando OS dastardly bombers, resolvem atacar O planeta bomber, inclusive A cidade DA paz, cidade EM QUE VIVE OS protagonistas white bomberman E black bomberman, PARA realizar TAL feito, ELES capturam white bomberman E O aprisionam EM UM calabouço NA NAVE DE magnet bomber E white bomber não TEM SEU amigo PARA ajuda-lo. Entretanto, white bomberman escapa DO calabouço E agora, NA NAVE DE magnet bomber, ELE DEVE passar POR UMA frota DE inimigos PARA derrotar magnet bomber E OS outros dastardly bombers.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Super Castlevania Iv.Smc [2173].smc">
+    <description>SUPER CASTLEVANIA IV [2173].SMC</description>
+    <score>4</score>
+    <year>1992</year>
+    <developer>KONAMI</developer>
+    <manufacturer>KONAMI</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>A CADA 100 anos, AS forças DO BEM misteriosamente enfraquecem. Durante ESTE período, O poder DE dracula começa A ressurgir, tornando-se MAIS E MAIS forte. Dracula reviveu muitas vezes; NO entanto, SUAS ações sinistras foram constantemente interrompidas PELA família belmont. FAZ 100 ANOS desde O último confronto, E agora, A tranquilidade DA transilvânia é novamente ameaçada pelas forças DAS trevas. É O ANO DE 1691. EM UMA noite escura, dracula ressuscitou dentre OS mortos, mergulhando A terra DA europa EM UM estado DE escuridão total. AS legiões DO conde cresceram COMO UMA praga, infestando A terra COMO UMA doença ONDE QUER QUE fossem. Simon belmont, O bisneto DE christopher belmont, FOI aquele QUE ouviu OS gritos DO povo. Armado COM O lendário chicote vampire killer, ELE iniciará UMA jornada PARA castlevania, A CASA ancestral DO príncipe DAS trevas. SUA missão é BEM clara. Envie O conde DE volta A SUA sepultura escura, PARA salvar O mundo DE SEU tormento eterno.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Super Ninja-Kun [65133]">
+    <description>SUPER NINJA-KUN [65133]</description>
+    <score>3</score>
+    <developer>JALECO</developer>
+    <manufacturer>JALECO</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1-2</players>
+    <story>SUPER NINJA KUN É UM JOGO DE AÇÃO/PLATAFORMA QUE PODE SER JOGADO POR 2 JOGADORES SIMULTANEAMENTE. É DE FATO UM REMAKE DO JOGO DE ARCADE DE 1984 NINJA KUN, MAS COM UMA DIREÇÃO DIGNA DO NINTENDO 16 BITS. VOCÊ CONTROLA UM (OU DOIS) PEQUENO NINJA DO LADO QUE DEVE CHEGAR AO FINAL DE CADA NÍVEL E LUTAR CONTRA UM CHEFE. SUA PROGRESSÃO É DIFICULTADA POR INÚMEROS INIMIGOS QUE ATACAM DE TODOS OS LADOS, MAS ELE PODE SE DEFENDER LANÇANDO SHURIKEN E SALTANDO SOBRE OS INIMIGOS PARA ATORDOÁ-LOS. TAMBÉM É POSSÍVEL CORRER PRESSIONANDO DUAS VEZES RAPIDAMENTE EM UMA DIREÇÃO. CADA INIMIGO ELIMINADO PROVOCA O APARECIMENTO DE UMA ALMA. COLETÁ-LOS PREENCHE UM CALIBRE ESPECIAL QUE LHE PERMITE INVOCAR UM PODER QUANDO ELE ESTÁ CHEIO. APÓS CADA NÍVEL, VOCÊ RECEBE UMA NOVA ARMA QUE PODE SER SUBSTITUÍDA PELO SHURIKEN A QUALQUER MOMENTO.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Super R-Type.Smc [2157].smc">
+    <description>SUPER R-TYPE [2157].SMC</description>
+    <score>3</score>
+    <year>1992</year>
+    <developer>NINTENDO</developer>
+    <manufacturer>IREM</manufacturer>
+    <genre>SHOOT'EM UP / HORIZONTAL</genre>
+    <players>1</players>
+    <story>UMA batalha galáctica começa! O império BYDO DE extraterrestres mutantes está DE volta COM más intenções E UM poder incrível. Você sentirá O calor DO ataque COMO nunca antes COM OS gráficos extremamente poderosos E O realismo inacreditável DO super nes. Agora, O malvado império está prestes A lançar UM NOVO ataque à terra. Apenas O revolucionário r-9 está entre esses monstros E A desgraça. ELES são invencíveis? Você VAI precisar DE reflexos relâmpagos, movimentos intuitivos E UMA grande DOSE DE sorte cósmica PARA SE controlar! "r" você está pronto? OS mutantes "r" prontos PARA você!</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="The Combatribes.Sfc [2876].sfc">
+    <description>THE COMBATRIBES [2876].SFC</description>
+    <score>3</score>
+    <year>1993</year>
+    <developer>TECHNOS JAPAN</developer>
+    <manufacturer>TECHNOS JAPAN</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>O JOGO GIRA EM torno DE três vigilantes QUE devem lutar contra várias gangues DE RUA NA futurística cidade DE NOVA york. A versão super NES DE THE combatribes FAZ algumas mudanças NO jogo. O JOGO agora apresenta sequências DE história antes E depois DAS batalhas contra chefes, BEM COMO UMA introdução explicando O enredo E UM final diferente.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="The Death And Return Of Superman.Sfc [2409].sfc">
+    <description>THE DEATH AND RETURN OF SUPERMAN [2409].SFC</description>
+    <score>3</score>
+    <year>1994</year>
+    <developer>SUNSOFT</developer>
+    <manufacturer>BLIZZARD ENTERTAINMENT</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1</players>
+    <story>THE death AND return OF superman FOI UM DOS primeiros jogos DA blizzard entertainment EM SUA ascensão NO mundo DOS games. ESSE JOGO FOI lançado PARA console super nintendo, conhecido COMO super nes, E PARA O MEGA drive, contendo UMA tecnologia gráfica DE 16 bits.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="The Great Battle 3.Smc [38819].smc">
+    <description>THE GREAT BATTLE 3 [38819].SMC</description>
+    <score>3</score>
+    <developer>BANPRESTO</developer>
+    <manufacturer>SUN L</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>THE great battle III é UM JOGO DE LUTA COM rolagem apresentando F91 gundam, kamen rider, ultraman E O personagem original DA série great battle, fighter roar. O JOGO SE passa EM UM mundo DE fantasia E todos OS personagens USAM armas medievais NA batalha. O JOGO é O terceiro DA série DE jogos DE LUTA / TIRO great battle E O sétimo JOGO compati HERO series PARA O super famicom (de dezessete).</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="The Great Battle 4.Smc [38820].smc">
+    <description>THE GREAT BATTLE 4 [38820].SMC</description>
+    <score>4</score>
+    <developer>BANPRESTO</developer>
+    <manufacturer>SUN L</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>THE great battle IV é O quarto JOGO THE great battle DA grande compati HERO series, QUE VISA combinar OS heróis E vilões DE ultraman, gundam E kamen rider EM formato SD ONDE estão todos EM tamanho uniforme. THE great battle são OS jogos "principais" DA série HERO compati, apresentando jogabilidade DE ação 2D DE rolagem lateral padrão COM elementos DE TIRO E plataforma. OS jogadores podem alternar SEU personagem jogável entre OS três protagonistas DAS respectivas franquias DA série A qualquer momento. TEM SEUS próprios pontos fortes E fracos. A série recebeu MAIS UMA sequência DO super famicom EM 1995: THE great battle v. OS jogos futuros apareceriam EM sistemas separados.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="The Great Battle 5.Smc [38822].smc">
+    <description>THE GREAT BATTLE 5 [38822].SMC</description>
+    <score>3</score>
+    <developer>BANPRESTO</developer>
+    <manufacturer>SUN L</manufacturer>
+    <genre>BRIGA DE RUA</genre>
+    <players>1-2</players>
+    <story>THE great battle V é UM JOGO DE ação PARA O super famicom E O quinto JOGO DA subsérie THE great battle, QUE POR SUA VEZ FAZ parte DA maior série compati HERO QUE combina OS universos DE ultraman, kamen rider E SD gundam. ESTE JOGO mostra OS quatro personagens principais - ultraman, kamen rider, SD knight gundam E fighter ROAR - lutando contra SEUS inimigos habituais EM UM planeta DO velho oeste. OS níveis são divididos entre estágios DE ação/plataforma DE rolagem lateral 2D E estágios DE TIRO EM terceira pessoa QUE SE assemelham AOS DO popular WILD GUNS DE natsume.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="The Lion King.Smc [2189].smc">
+    <description>THE LION KING [2189].SMC</description>
+    <score>3</score>
+    <year>1994</year>
+    <developer>VIRGIN</developer>
+    <manufacturer>WESTWOOD  STUDIOS</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1</players>
+    <story>Trata-se DE UM JOGO DE plataforma DOS ANOS 90, ELE não tenta exatamente contar UMA história, MAS QUEM já assistiu AO clássico DA disney QUE dá NOME AO JOGO PODE ficar impressionado AO perceber COMO ESSE JOGO conseguiu SER FIEL AO filme, coisa QUE jogos MAIS recentes não conseguem fazer. AS fases EM SI NOS fazem lembrar DO filme EM muitos momentos.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="The Magical Quest Starring Mickey Mouse.Smc [2237].smc">
+    <description>THE MAGICAL QUEST STARRING MICKEY MOUSE [2237].SMC</description>
+    <score>4</score>
+    <year>1993</year>
+    <developer>CAPCOM</developer>
+    <manufacturer>CAPCOM</manufacturer>
+    <genre>PLATAFORMA</genre>
+    <players>1-2</players>
+    <story>A história DO JOGO começa COM mickey E OS SEUS amigos donald, pateta E pluto brincando. O pateta lança A BOLA PARA O camundongo pegar, porém BATE NA cabeça DE mickey E VAI PARA longe. Pluto SE encarrega DE buscá-la, todavia não volta mais. O pateta estranha E VAI verificar O QUE aconteceu COM O cão. Mickey FICA preocupado, POIS nenhum DOS DOIS volta MAIS E VAI procurá-los. FOI nesta busca QUE acaba caindo EM UM precipício, iniciando A aventura DO jogo.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Ultimate Mortal Kombat 3.Sfc [2196].sfc">
+    <description>ULTIMATE MORTAL KOMBAT 3 [2196].SFC</description>
+    <score>3</score>
+    <year>1996</year>
+    <developer>MIDWAY</developer>
+    <manufacturer>MIDWAY</manufacturer>
+    <genre>LUTA / VERSUS</genre>
+    <players>1-2</players>
+    <story>Ultimate mortal kombat 3 combina O melhor DE todos OS mortal kombats EM UM único cartucho. 23 personagens jogáveis ​​estão imediatamente disponíveis, COMO reptile, cyrax, scorpion, sub-zero, jax, kitana, sonya E muito mais. Existem DOIS chefes QUE são desbloqueáveis, assim COMO personagens adicionais. Há UMA variedade DE novos níveis, alguns DOS quais são interativos. Personagens podem executar UM uppercut EM alguém, fazendo COM QUE ELE BATA NO TETO sólido E colida COM O PISO inferior, OU ELES podem derrubar alguém DE UMA ponte, pousando EM UM poço DE espinhos. OS jogadores podem IR contra O computador NO mano-a-mano, DOIS contra DOIS OU participar DE UM torneio COM 8-lutadores.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Wild Guns.Sfc [2252].sfc">
+    <description>WILD GUNS [2252].SFC</description>
+    <score>4</score>
+    <year>1996</year>
+    <developer>TITUS</developer>
+    <manufacturer>NATSUME</manufacturer>
+    <genre>TIRO / TIRO EM 3ª PESSOA</genre>
+    <players>1-2</players>
+    <story>Kaboom! Annie &amp; clint, DOIS pistoleiros, chegam A carson CITY E são pegos EM UM tiroteio. Está chovendo balas E há explosões POR TODA parte. Após UMA intensa batalha, ELES entram NO salão, ONDE descartam todos OS caubóis à vista enquanto redecoram O interior. Nossos heróis fogem DA CENA subindo NO telhado, MAS QUE SOM é esse? ... É UM robô enorme! WILD GUNS é UM JOGO DE TIRO COM TEMA ocidental E SCI fi. A jogabilidade é UM pouco semelhante AOS jogos TIME crisis E house OF THE dead, COM A exceção DE QUE O JOGO não é jogado DA perspectiva DE primeira pessoa, MAS DA perspectiva DE terceira pessoa. Você controla SEU personagem NA tela, BEM COMO A MIRA (ao mesmo tempo). Selecione clint (sim, inspirado POR eastwood) OU annie, E atire EM vários inimigos enquanto desvia DE balas E PULA EM foguetes QUE chegam.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Worms.Smc [2318].smc">
+    <description>WORMS [2318].SMC</description>
+    <score>3</score>
+    <year>1996</year>
+    <developer>OCEAN</developer>
+    <manufacturer>EAST POINT SOFTWARE</manufacturer>
+    <genre>ESTRATÉGIA</genre>
+    <players>1-8</players>
+    <story>Worms é UM JOGO DE estratégia baseado EM turnos. Possui até 4 equipes DE 4 vermes, COM O objetivo DE destruir OS outros EM UM terreno gerado. CADA verme TEM 100 pontos DE VIDA E morre quando SEUS pontos DE VIDA CAEM PARA 0. Após A morte, UM verme explode, causando danos A todos AO redor. A jogabilidade é baseada EM turnos. CADA vez, O jogador PODE controlar UM verme específico DE SUA equipe. O verme PODE rastejar PARA A esquerda E PARA A direita OU pular. NO entanto, existe UM limite DE tempo PARA fazer UMA jogada; também, SE O verme CAIR DE UMA grande altura, ELE perde saúde E O turno termina imediatamente; E SE UM verme CAIR NA água OU FORA DA tela, ELE morre. A CADA jogada, UM verme também PODE fazer UM único ataque: O jogador PODE mirar PARA CIMA E PARA baixo, escolher UMA ARMA E disparar. Depois DE atacar, O turno termina.</story>
+    <enabled>true</enabled>
+  </game>
+  <game name="Zombies.Sfc [19248].sfc">
+    <description>ZOMBIES [19248].SFC</description>
+    <score>3</score>
+    <year>1994</year>
+    <developer>KONAMI</developer>
+    <manufacturer>LUCASARTS</manufacturer>
+    <genre>TIRO</genre>
+    <players>1-2</players>
+    <story>NO JOGO você escolhe ZEKE OU julia, lutando contra vampiros, múmias, zumbis, etc. EM MAIS DE 50 níveis (sem incluir OS segredos) E salvando todas AS pessoas QUE você encontra. Há UM número definido DE vizinhos QUE você salva EM todos OS níveis. Quando ELES estão livres, EM seguida, A porta "exit" ABRE E você PULA NO próximo nível.os níveis diferem DE UM shopping, UMA mercearia, praias E campos DE futebol. Usando armas diferentes, COMO bazuca OU pistola DE água, você TEM QUE matar OS chefes, COMO enormes bebês, dragões OU formigas NO final DOS níveis. Você PODE jogar O JOGO COM DOIS jogadores DE forma cooperativa.</story>
+    <enabled>true</enabled>
+  </game>
+</menu>
