@@ -1,0 +1,1 @@
+Prossiga com a regularização dos 255 jogos de arcade pendentes. Utilize scripts determinísticos e LocalWorker, esgote as alternativas de conversão e compatibilidade, preserve os originais e evite duplicidades. Ao concluir, faça commit e push.
