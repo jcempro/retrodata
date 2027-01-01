@@ -830,6 +830,22 @@
     },
     {
       "artifacts": [
+        "scripts/recompor.py",
+        "scripts/saldo_arcade.py",
+        "system/configs/emulationstation/retrodata_arcade.py",
+        "tests/test_conversao.py"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "86f55341ddf6ec472ca23bc0",
+      "line": 121,
+      "rcf": "_RCF/sistemas.md",
+      "sentenceSha256": "f2edabcecff3610e332632c48b4efe4a6521c786e180a071e403e16a432c1f70",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "roms/NormalizaNomesROMs.ps1",
         "system/batocera.conf"
       ],
