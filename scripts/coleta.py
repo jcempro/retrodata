@@ -23,6 +23,7 @@ from scrapy.crawler import CrawlerProcess
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import arcade  # noqa: E402
 import entrada  # noqa: E402
+import screenscraper  # noqa: E402
 from automatizar import trava  # noqa: E402
 from catalogo import (  # noqa: E402
     Catalogo,
@@ -60,11 +61,16 @@ MAX = 8 << 20
 
 def configurar(raiz):
     cfg = json.loads(filho(raiz, 'config/scraper.json').read_bytes())
+    cfg.setdefault('screenscraper', True)
+    exigir(
+        type(cfg['screenscraper']) is bool, 'screenscraper inválido'
+    )
     exigir(
         cfg['versao'] == 1
         and set(cfg)
         == {
             'versao',
+            'screenscraper',
             'sistemas',
             'mercados',
             'limite',
@@ -343,15 +349,95 @@ def validar(b, e):
         == e['sha'],
         'blob divergente',
     )
-    with Image.open(io.BytesIO(b), formats=['PNG']) as im:
+    verificar_imagem(b, ['PNG'])
+    return hashlib.sha256(b).hexdigest()
+
+
+def verificar_imagem(b, formatos):
+    exigir(0 < len(b) <= MAX, 'tamanho inválido')
+    with Image.open(io.BytesIO(b), formats=formatos) as im:
         exigir(
             im.width * im.height <= 16000000 and not im.is_animated,
             'dimensões ou animação',
         )
         im.verify()
-    with Image.open(io.BytesIO(b), formats=['PNG']) as im:
+    with Image.open(io.BytesIO(b), formats=formatos) as im:
         im.load()
-    return hashlib.sha256(b).hexdigest()
+        return 'png' if im.format == 'PNG' else 'jpg'
+
+
+def gravar_midia(area, conteudos, campo, b, ext):
+    h = hashlib.sha256(b).hexdigest()
+    if h not in conteudos:
+        sub = 'image' if campo == 'boxart' else PAPEIS[campo][1]
+        nome = f'./media/{sub}/{h}.{ext}'
+        p = filho(area, nome)
+        p.parent.mkdir(parents=True, exist_ok=True)
+        with p.open('xb') as f:
+            f.write(b)
+        conteudos[h] = nome
+    return conteudos[h], h
+
+
+def preferir_caixas(estado, cliente):
+    cfg = estado['cfg']
+    if not cfg['screenscraper'] or 'thumbnail' not in cfg['campos']:
+        return 'desativado'
+    consultas = 0
+    for j in estado['jogos']:
+        if not cliente.acesso or consultas >= cfg['limite']:
+            break
+        if 'thumbnail' in j and 'boxart' in j:
+            continue
+        ident = j.get('@id', '')
+        alias = estado['aliases'].get(j['path'])
+        mercados = [cod for cod, _ in escolhas(j, cfg, alias)]
+        if not mercados and j.get('region'):
+            continue
+        if 'wor' in cfg['mercados'] and 'wor' not in mercados:
+            mercados.append('wor')
+        if not mercados or not re.fullmatch(
+            '[1-9][0-9]{0,11}', ident
+        ):
+            continue
+        consultas += 1
+        for tipo, cod, b in cliente.capas(
+            estado['sistema'], ident, mercados
+        ):
+            campos = [
+                k
+                for k in ('thumbnail', 'boxart')
+                if k not in j
+                and (tipo == 'box-3D' or k == 'thumbnail')
+            ]
+            if not campos:
+                break
+            try:
+                ext = verificar_imagem(b, ['PNG', 'JPEG'])
+            except (
+                OSError,
+                ValueError,
+                SyntaxError,
+                Image.DecompressionBombError,
+            ):
+                continue
+            nome, h = gravar_midia(
+                estado['area'], estado['conteudos'], campos[0], b, ext
+            )
+            for campo in campos:
+                estado['itens'].append(
+                    dict(
+                        jogo=j['path'],
+                        campo=campo,
+                        mercado=cod,
+                        entrada=nome,
+                        sha256=h,
+                        fonte='ScreenScraper',
+                        tipo=tipo,
+                    )
+                )
+            break
+    return cliente.estado
 
 
 class Receber:
@@ -366,17 +452,11 @@ class Receber:
     def process_item(self, item):
         spider = self.crawler.spider
         dados = item.pop('dados')
-        h = validar(dados, item['objeto'])
-        if h not in spider.conteudos:
-            sub = PAPEIS[item['campo']][1]
-            nome = f'./media/{sub}/{h}.png'
-            p = filho(spider.area, nome)
-            p.parent.mkdir(parents=True, exist_ok=True)
-            with p.open('xb') as f:
-                f.write(dados)
-            spider.conteudos[h] = nome
-        item['entrada'] = spider.conteudos[h]
-        item['sha256'] = h
+        validar(dados, item['objeto'])
+        item['entrada'], item['sha256'] = gravar_midia(
+            spider.area, spider.conteudos, item['campo'], dados, 'png'
+        )
+        item['fonte'] = 'Libretro'
         spider.itens.append(item)
         return item
 
@@ -386,6 +466,15 @@ class Capas(scrapy.Spider):
     custom_settings = {'ITEM_PIPELINES': {Receber: 100}}
 
     async def start(self):
+        self.esperados = len(self.itens)
+        self.cobertos = {(i['jogo'], i['campo']) for i in self.itens}
+        self.disponiveis = self.cfg['limite'] - len(self.conteudos)
+        if self.disponiveis <= 0 or not any(
+            c not in j and (j['path'], c) not in self.cobertos
+            for j in self.jogos
+            for c in self.cfg['campos']
+        ):
+            return
         repo = REPOS[self.sistema]
         self.repo = 'libretro-thumbnails/' + repo
         p = self.cache
@@ -428,7 +517,7 @@ class Capas(scrapy.Spider):
         pedidos = {}
         for j in self.jogos:
             for campo in self.cfg['campos']:
-                if campo in j:
+                if campo in j or (j['path'], campo) in self.cobertos:
                     continue
                 for cod, titulo in escolhas(
                     j, self.cfg, self.aliases.get(j['path'])
@@ -459,7 +548,7 @@ class Capas(scrapy.Spider):
                 else:
                     self.ausentes.append([j['path'], campo])
         for nome, grupo in sorted(pedidos.items())[
-            : self.cfg['limite']
+            : self.disponiveis
         ]:
             self.esperados += len(grupo)
             caminho = quote(nome, safe='/')
@@ -537,6 +626,7 @@ def relatorio(local, rel):
     linhas = [
         f'{tit} | {s.upper()}',
         f'Operações em arquivos — {rel["alteracoes"]}',
+        'ScreenScraper — ' + rel.get('screenscraper', 'sem consulta'),
         '',
     ]
     for a in rel['ajustes']:
@@ -548,7 +638,10 @@ def relatorio(local, rel):
     detalhes = {(i['jogo'], i['campo']): i for i in rel['coletados']}
     for a in rel['plano']:
         i = detalhes[a['jogo'], a['campo']]
-        papel = 'capa' if a['campo'] == 'thumbnail' else 'captura'
+        papel = i.get('tipo') or (
+            'capa' if a['campo'] == 'thumbnail' else 'captura'
+        )
+        papel += ' ' + i.get('fonte', '')
         linhas.append(f'{a["jogo"]}  |  {papel}  |  {i["mercado"]}')
         linhas.append('  ' + a['caminho'])
     linhas.extend(['', 'Sem correspondência segura'])
@@ -584,6 +677,7 @@ def executar(raiz, cfg, sistemas, aplicar, atualizar):
             'LOGSTATS_INTERVAL': 0,
         }
     )
+    cliente = screenscraper.Cliente()
     pendentes = []
     with ExitStack() as pilha:
         for s in sistemas:
@@ -617,6 +711,7 @@ def executar(raiz, cfg, sistemas, aplicar, atualizar):
                 ausentes=[],
                 esperados=0,
             )
+            estado['estado_ss'] = preferir_caixas(estado, cliente)
             processo.crawl(crawler, **estado)
             pendentes.append((s, original, crawler, estado))
         processo.start(install_signal_handlers=False)
@@ -651,6 +746,7 @@ def executar(raiz, cfg, sistemas, aplicar, atualizar):
                     aplicar=aplicar,
                     alteracoes=total,
                     coletados=itens,
+                    screenscraper=info['estado_ss'],
                     ajustes=[
                         a
                         for a in info['cfg']['ajustes']

@@ -277,8 +277,19 @@ def menu(raiz):
     print('5  Validar instalação')
     print('6  Simular coleções de todos os sistemas')
     print('7  Aplicar coleções de todos os sistemas com backup')
+    print('8  Informar acesso ScreenScraper para esta sessão')
     print('0  Sair')
     escolha = input('Opção [1] ').strip() or '1'
+    if escolha == '8':
+        import screenscraper
+
+        screenscraper.informar()
+        print('Escolha agora a operação de coleta.')
+        escolha = (
+            input('1 simular, 2 aplicar, 3 observar [1] ').strip()
+            or '1'
+        )
+        exigir(escolha in ('1', '2', '3'), 'opção inválida')
     if escolha == '0':
         return None
     if escolha in ('6', '7'):

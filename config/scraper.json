@@ -1,5 +1,6 @@
 {
   "versao": 1,
+  "screenscraper": true,
   "sistemas": [
     "n64",
     "nes",

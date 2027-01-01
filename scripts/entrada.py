@@ -82,7 +82,7 @@ def importar(raiz, sistema, itens, aplicar=False, *, area=None, preparar=None,
     conteudos = {i['sha256']:i['destino'] for i in itens if i['acao']=='reutilizar'}
     for v in sorted(manifesto['itens'], key=lambda i:(i['jogo'],i['campo'],i['entrada'])):
         jogo, campo = indice[v['jogo']], v['campo']
-        exigir(campo in {'image','thumbnail','marquee','fanart','mix','extra1'}, campo)
+        exigir(campo in {'image','thumbnail','boxart','marquee','fanart','mix','extra1'}, campo)
         exigir((jogo['path'], campo) not in usados, 'papel repetido')
         usados.add((jogo['path'], campo))
         exigir(filho(pasta,jogo['path']).is_file(), jogo['path'])
