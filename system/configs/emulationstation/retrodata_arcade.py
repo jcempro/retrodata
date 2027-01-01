@@ -3,6 +3,7 @@
 """Associação por conteúdo com nome curto no Batocera 44."""
 
 import hashlib
+import io
 import json
 import re
 import shutil
@@ -10,10 +11,11 @@ import subprocess
 import sys
 import tempfile
 import zipfile
+import zlib
 from contextlib import ExitStack, contextmanager
 from pathlib import Path
 
-CORES = {'fbneo', 'mame078plus', 'imame4all'}
+CORES = {'fbneo', 'mame078plus', 'imame4all', 'mame', 'fbalpha'}
 ES = 'userdata/system/configs/emulationstation'
 
 
@@ -40,6 +42,155 @@ LEGADO = {
         None,
     ),
 }
+
+
+def planos(b):
+    """Converte pixels de 4 bits nos quatro planos Neo Geo."""
+    if not b or len(b) % 128:
+        raise ValueError('bloco gráfico inválido')
+    # O cache alterna as duas metades de cada linha 16×16.
+    # Cada byte guarda dois pixels, com quatro bits por pixel.
+    out = bytearray(len(b))
+    for bit, lane in enumerate((0, 2, 1, 3)):
+        tabela = bytes(
+            ((v >> bit) & 1) | (((v >> (bit + 4)) & 1) << 1)
+            for v in range(256)
+        )
+        for half in (0, 1):
+            a = 0
+            for i in range(4):
+                col = b[half * 4 + i :: 8].translate(tabela)
+                a |= int.from_bytes(col, 'little') << (2 * i)
+            linear = a.to_bytes(len(b) // 8, 'little')
+            for y in range(16):
+                out[(1 - half) * 64 + y * 4 + lane :: 128] = linear[
+                    y::16
+                ]
+    return out
+
+
+def crc(b):
+    """Chave de inventário de cada componente."""
+    return len(b), f'{zlib.crc32(b):08x}'
+
+
+def limites(tamanho, limite):
+    """Recusa alocações imprevistas antes de ler o conteúdo."""
+    if not 0 < tamanho <= limite:
+        raise ValueError('tamanho inválido')
+
+
+def ler_exato(f, n):
+    """Arquivo truncado nunca produz um chip parcial."""
+    b = f.read(n)
+    if len(b) != n:
+        raise ValueError('fim prematuro')
+    return b
+
+
+def segmentos(f, tag):
+    """Seções MVS com nome fixo e tamanho little-endian."""
+    regioes = {}
+    for _ in range(8):
+        cab = ler_exato(f, 260)
+        nome = cab[:256].split(b'\0')[0]
+        n = int.from_bytes(cab[256:], 'little')
+        limites(n, 96 << 20)
+        if nome in regioes:
+            raise ValueError('seção repetida')
+        if nome in (b'spr_usage', b'fix_usage'):
+            f.seek(n, 1)
+            continue
+        if nome not in (b'crom', b'vrom', b'srom', b'rominfo'):
+            raise ValueError('seção desconhecida')
+        if nome == b'rominfo':
+            limites(n, 2 << 20)
+            texto = ler_exato(f, n).decode('ascii', 'replace')
+            partes = re.split(r'(?m)^FILENAME\(\s*', texto)
+            return regioes, next(
+                (
+                    p.split('END')[0]
+                    for p in partes
+                    if p.split(',')[0].strip() == tag
+                ),
+                '',
+            )
+        if sum(map(len, regioes.values())) + n > 144 << 20:
+            raise ValueError('regiões excessivas')
+        regioes[nome] = ler_exato(f, n)
+    raise ValueError('sem rominfo')
+
+
+def blocos_mvs(f, tag):
+    """Converte só gráficos e amostras descritos no arquivo local.
+    O catálogo externo decide quais componentes serão aceitos.
+    """
+    regioes, info = segmentos(f, tag)
+    if not info or info.count('ROM') > 128:
+        raise ValueError('rominfo ausente ou excessivo')
+    if b'srom' in regioes:
+        yield regioes[b'srom']
+    gfx = planos(regioes.pop(b'crom'))
+    som = regioes.get(b'vrom', b'')
+    offset = 0
+    orcamento = 192 << 20
+    for secao in info.split('REGION(')[1:]:
+        tipo = secao.split(')', 1)[0].split(',')[1].strip()
+        if tipo not in ('GFX3', 'SOUND1', 'SOUND2'):
+            continue
+        src, passo = (gfx, 2) if tipo == 'GFX3' else (som, 1)
+        partes = []
+        fim = 0
+        for linha in re.findall(r'\bROMX?\(([^)\n]+)\)', secao):
+            campos = [int(v.strip(), 0) for v in linha.split(',')]
+            cont, inicio, n, _ = campos[:4]
+            if not cont:
+                if partes:
+                    yield b''.join(partes)
+                partes = []
+            limites(n, 32 << 20)
+            orcamento -= n
+            if orcamento < 0:
+                raise ValueError('blocos excessivos')
+            if passo == 1:
+                inicio += offset
+                fim = max(fim, inicio + n)
+            if inicio < 0 or inicio + (n - 1) * passo >= len(src):
+                partes = []
+                continue
+            partes.append(src[inicio : inicio + n * passo : passo])
+        if partes:
+            yield b''.join(partes)
+        offset = max(offset, fim)
+
+
+def abrir_fonte(p):
+    """Lê membros em memória, sem materializar caminhos do ZIP."""
+    limites(p.stat().st_size, 256 << 20)
+    with p.open('rb') as f:
+        cab = f.read(264)
+        tipo = cab[:4]
+        if tipo in (b'MVS\0', b'CP2\0'):
+            tamanho = int.from_bytes(cab[260:], 'little')
+            limites(tamanho, 128 << 20)
+            origem = io.BytesIO(ler_exato(f, tamanho))
+        elif tipo == b'PK\x03\x04':
+            origem = p
+        else:
+            raise ValueError('formato sem decodificador')
+        with zipfile.ZipFile(origem) as z:
+            itens = z.infolist()
+            limites(len(itens), 4096)
+            limites(sum(m.file_size for m in itens), 256 << 20)
+            for m in itens:
+                if m.is_dir():
+                    continue
+                if m.flag_bits & 1 or m.file_size > 64 << 20:
+                    raise ValueError('membro incompatível')
+                yield z.read(m)
+        if tipo == b'MVS\0':
+            tag = cab[4:260].split(b'\0')[0].decode('ascii')
+            yield from blocos_mvs(f, tag)
 
 
 def componentes(p):
@@ -92,6 +243,12 @@ def suporte(raiz, core, dep, mapa, tmp):
         pai, arquivo, esperado = dep
         if not re.fullmatch(r'[a-z0-9_+-]{1,64}', pai):
             raise ValueError('pai inválido')
+        if (
+            core == 'mame'
+            and pai == 'qsound_hle'
+            and arquivo == 'qsound.zip'
+        ):
+            pasta = raiz / 'userdata/bios'
         fonte = auxiliar(pasta, arquivo, esperado)
         destino = tmp / (pai + '.zip')
         shutil.copyfile(fonte, destino)
@@ -131,9 +288,10 @@ def candidatos(raiz, rom, mapa):
             )
         ):
             raise ValueError('rota inválida')
-        if not (
-            raiz / f'usr/lib/libretro/{core}_libretro.so'
-        ).is_file():
+        biblioteca = raiz / f'usr/lib/libretro/{core}_libretro.so'
+        info = raiz / f'usr/share/libretro/info/{core}_libretro.info'
+        if not biblioteca.is_file() or not info.is_file():
+            print(f'Arcade: {core} sem .so ou .info', file=sys.stderr)
             continue
         yield core, curto + '.' + tipo, chave, dep
 
@@ -152,9 +310,70 @@ def argumentos(rom, args, core=None):
         raise ValueError('sistema incorreto')
     cmd = ['batocera-launch', '-rom', str(rom), *args]
     if core:
-        cmd[i + 3] = 'fbneo' if core == 'fbneo' else 'mame'
+        cmd[i + 3] = (
+            'fbneo' if core in ('fbneo', 'fbalpha') else 'mame'
+        )
         cmd.extend(['-emulator', 'libretro', '-core', core])
     return cmd
+
+
+def montar(pasta, rom, receita, destino):
+    """Recria só os membros do DAT em ZIP privado da sessão.
+    Confere SHA-256 da origem, CRC e tamanho por chip, mais SHA-1
+    quando a tabela de referência disponibiliza esse campo.
+    """
+    fontes, itens = receita
+    if not 1 <= len(fontes) <= 5 or not 1 <= len(itens) <= 512:
+        raise ValueError('limite de composição')
+    total = sum(r[1] for r in itens)
+    limites(total, 256 << 20)
+    if shutil.disk_usage(destino.parent).free < total + (64 << 20):
+        raise OSError('espaço para composição insuficiente')
+    if len({r[0].casefold() for r in itens}) != len(itens):
+        raise ValueError('colisão de nomes no DAT')
+    pendentes = {}
+    for nome, n, h, sha1 in itens:
+        if (
+            not nome
+            or len(nome) > 160
+            or nome in {'.', '..'}
+            or any(x in nome for x in ('/', '\\', ':', '\0'))
+        ):
+            raise ValueError('nome inválido no DAT')
+        pendentes.setdefault((n, h), []).append((nome, sha1))
+    # Nunca carrega um segundo pacote completo em memória.
+    with zipfile.ZipFile(destino, 'x') as z:
+        for fonte, esperado in fontes:
+            p = auxiliar(pasta, fonte or rom.name, esperado)
+            for bloco in abrir_fonte(p):
+                k = crc(bloco)
+                if k not in pendentes:
+                    continue
+                grupo = pendentes.pop(k)
+                # CRC isolado não comprova que dois chips são iguais.
+                # Reúso só com SHA-1 explícito e idêntico no DAT.
+                if len(grupo) > 1 and (
+                    not grupo[0][1] or len({r for _, r in grupo}) > 1
+                ):
+                    pendentes[k] = grupo[1:]
+                    grupo = grupo[:1]
+                for nome, ref in grupo:
+                    if (
+                        ref
+                        and hashlib.sha1(
+                            bloco, usedforsecurity=False
+                        ).hexdigest()
+                        != ref
+                    ):
+                        raise ValueError('SHA-1 divergente: ' + nome)
+                    z.writestr(zipfile.ZipInfo(nome), bloco)
+            if sha(p) != esperado:
+                raise ValueError('fonte alterada durante a montagem')
+    if pendentes:
+        raise ValueError('composição incompleta')
+    with zipfile.ZipFile(destino) as z:
+        if z.testzip() is not None:
+            raise ValueError('falha no ZIP de sessão')
 
 
 def preparar(raiz, rom, args, tmp):
@@ -174,7 +393,16 @@ def preparar(raiz, rom, args, tmp):
             pasta_jogo.mkdir()
             suporte(raiz, core, dep, mapa, pasta_jogo)
             curto = pasta_jogo / nome
-            if nome == rom.name and not dep:
+            receita = mapa.get('receitas', {}).get(esperado)
+            if (
+                receita
+                and receita[0] == core
+                and receita[1] + '.zip' == nome
+            ):
+                montar(rom.parent, rom, receita[2:], curto)
+            elif rom.suffix.lower() != curto.suffix.lower():
+                raise ValueError('conversão sem receita')
+            elif nome == rom.name and not dep:
                 curto = rom
             else:
                 shutil.copyfile(rom, curto)
@@ -186,6 +414,8 @@ def preparar(raiz, rom, args, tmp):
             KeyError,
             TypeError,
             zipfile.BadZipFile,
+            zlib.error,
+            IndexError,
         ) as erro:
             print('Arcade:', erro, file=sys.stderr)
     raise ValueError('sem correspondência, núcleo ou BIOS')

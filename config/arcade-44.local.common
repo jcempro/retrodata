@@ -1,0 +1,6 @@
+# JeanCarloEM · https://github.com/jcempro/retrodata · RCF.md
+# MPL-2.0 https://www.mozilla.org/MPL/2.0/ · Sem garantia.
+# Somente para compilação de teste da imagem Batocera 44 x86_64.
+# Mesclar em configs/batocera-board.local.common da árvore de build.
+BR2_PACKAGE_LIBRETRO_FBALPHA=y
+BR2_PACKAGE_LIBRETRO_IMAME=y

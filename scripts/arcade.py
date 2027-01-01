@@ -407,7 +407,10 @@ def publicar(p, dados):
     """Poupa escrita de relatório e mapa na segunda aplicação."""
     bruto = (
         json.dumps(
-            dados, ensure_ascii=False, sort_keys=True, indent=1
+            dados,
+            ensure_ascii=False,
+            sort_keys=True,
+            indent=1,
         )
         + '\n'
     ).encode()
@@ -436,7 +439,7 @@ def completar(pendentes, splits, fontes, mapa, relatorio):
                 break
 
 
-def rotas(raiz, baixar=False, gravar=False):
+def rotas(raiz, baixar=False, gravar=False, recompor=False):
     """Gera índice por conteúdo sem incorporar binários."""
     from midias import digest
 
@@ -561,22 +564,39 @@ def rotas(raiz, baixar=False, gravar=False):
             relatorio[nome] = ops[0]
             pendentes.pop(nome, None)
     completar(pendentes, splits, fontes, mapa, relatorio)
-    if gravar:
-        publicar(
-            filho(raiz, '.retrodata-local/rotas-44.json'), relatorio
+    receitas = {}
+    destino = filho(
+        raiz, 'system/configs/emulationstation/arcade-44.json'
+    )
+    anterior = (
+        json.loads(destino.read_bytes())
+        if gravar and destino.exists()
+        else {}
+    )
+    if recompor or anterior.get('receitas'):
+        from recompor import recuperar, referencias
+
+        refs = referencias(raiz, baixar, salvar)
+        receitas = recuperar(
+            raiz,
+            relatorio,
+            mapa,
+            neo,
+            doador,
+            refs,
+            obter_dat,
+            listar7,
         )
+    if gravar:
         exigir(
             len(indices) == len(DATS) and mapa,
             'publicação sem DAT ou rotas',
         )
-        destino = filho(
-            raiz, 'system/configs/emulationstation/arcade-44.json'
-        )
-        if destino.exists():
-            antigos = json.loads(destino.read_bytes())['rotas']
+        if anterior:
+            antigos = anterior['rotas']
             exigir(
                 not (antigos.keys() - mapa.keys()),
-                'perda de rotas, conferir relatório',
+                'perda de rotas, publicação cancelada',
             )
         publicar(
             destino,
@@ -585,7 +605,11 @@ def rotas(raiz, baixar=False, gravar=False):
                 'neogeo': neo,
                 'legado': doador,
                 'rotas': mapa,
+                'receitas': receitas,
             },
+        )
+        publicar(
+            filho(raiz, '.retrodata-local/rotas-44.json'), relatorio
         )
     return relatorio
 
@@ -653,7 +677,14 @@ def main():
         action='store_true',
         help='gerar instalador para a TV',
     )
+    cli.add_argument(
+        '--recompor',
+        action='store_true',
+        help='validar conversões transitórias',
+    )
     args = cli.parse_args()
+    if args.recompor and not args.rotas:
+        cli.error('--recompor exige --rotas')
     if args.pacote:
         if any(
             (
@@ -670,7 +701,7 @@ def main():
     if args.publicar and not args.rotas:
         cli.error('--publicar exige --rotas')
     if args.rotas:
-        dados = rotas(RAIZ, args.baixar, args.publicar)
+        dados = rotas(RAIZ, args.baixar, args.publicar, args.recompor)
         print(
             Counter(
                 v[0] if isinstance(v, list) else v

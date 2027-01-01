@@ -34,6 +34,10 @@ class Carga(unittest.TestCase):
         self.core = self.criar(
             'usr/lib/libretro/mame078plus_libretro.so', b'core'
         )
+        self.info = self.criar(
+            'usr/share/libretro/info/mame078plus_libretro.info',
+            b'info',
+        )
         self.args = [
             '-p1index',
             '0',
@@ -58,6 +62,12 @@ class Carga(unittest.TestCase):
     def sessao(self):
         return a.sessao(self.base, self.rom, self.args)
 
+    def test_info_ausente(self):
+        """A biblioteca isolada não satisfaz o gerador 44."""
+        self.info.unlink()
+        with self.sessao() as cmd:
+            self.assertNotIn('-core', cmd)
+
     def test_alternativa(self):
         """Sem FBNeo usa MAME e conserva controles e original."""
         with self.sessao() as cmd:
@@ -69,6 +79,41 @@ class Carga(unittest.TestCase):
             self.assertIn('-p1index', cmd)
         self.assertFalse(p.exists())
         self.assertEqual(self.rom.read_bytes(), b'original')
+
+    def test_alias(self):
+        """Alias monta o ZIP com um doador e recusa sua alteração."""
+        import zipfile
+
+        fonte = self.rom.with_name('original.zip')
+        with zipfile.ZipFile(fonte, 'w') as z:
+            z.writestr('pasta/entrada', b'abc')
+        self.rom = self.criar(
+            'userdata/roms/fbneo/alias.7z', b'alias'
+        )
+        chave = a.sha(self.rom)
+        dados = [
+            'mame078plus',
+            'jogo',
+            [[fonte.name, a.sha(fonte)]],
+            [['chip', 3, '352441c2', None]],
+        ]
+        mapa = {
+            'versao': 44,
+            'rotas': {chave: [self.rota]},
+            'receitas': {chave: dados},
+        }
+        self.criar(
+            a.ES + '/arcade-44.json', json.dumps(mapa).encode()
+        )
+        with self.sessao() as cmd:
+            p = Path(cmd[2])
+            self.assertEqual(p.name, 'jogo.zip')
+            with zipfile.ZipFile(p) as z:
+                self.assertEqual(z.read('chip'), b'abc')
+        self.assertFalse(p.exists())
+        fonte.write_bytes(b'divergente')
+        with self.sessao() as cmd:
+            self.assertNotIn('-core', cmd)
 
     def test_dependencia(self):
         """O pai só acompanha o clone com o mesmo conteúdo."""

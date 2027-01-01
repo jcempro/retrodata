@@ -1,0 +1,1295 @@
+{
+ "drivers": {
+  "atari/d_atarig1.cpp": "5d8696646d86ba636b79226ee0361679f160c9d1ff5f8ae5a78d969667172e6a",
+  "atari/d_atarisy1.cpp": "d3c051267b400b14e177ed957a8156073e3cdeeb841c6c9ea20deae92e5cb59a",
+  "atari/d_gauntlet.cpp": "9b412961b937f44de507c082de5b1d8e33137192980b52f30ca110417b03542c",
+  "capcom/d_cps1.cpp": "6a1178e221c759aeab08d5bca4f1c514c8068f69ae0582194975e7e9318ae81e",
+  "dataeast/d_boogwing.cpp": "1b8804ee21290a6afdf1effa399295131b209e248d02483de74309eeae467a7d",
+  "dataeast/d_deco32.cpp": "422be4b33352b2366dbba75b36026922a5c5a6944501987c3d433602755db88a",
+  "irem/d_m52.cpp": "66b22d0b07b9e636e045276fcf92b373adca66c71a6170a33887bc7c99115bab",
+  "irem/d_m92.cpp": "560433ee7bf5528c5339eb6f2297f984b12f31286d8e68ca5de7a571b8d8cb03",
+  "irem/d_travrusa.cpp": "ef26637dfe868ce7a1a8e3e091f6a062516aa7a5660668de3210b72a152c6afe",
+  "konami/d_asterix.cpp": "a4b13efd630eff2fbcc29deb90bcceddff5ba1ae67f5c76226b20e9e0bfbbffb",
+  "konami/d_moo.cpp": "bf45afe6b4d59d0292ac34254252393688c991b43a9a8b6ea862d45f2402618f",
+  "konami/d_rocnrope.cpp": "2127677df5286fc3133fef35f63d9aa8b40d9734189f1afda128edbbf463a116",
+  "pre90s/d_1943.cpp": "369bc9eff0cdcee8068609b9a9c7dedd5129a2e891dfa2bbd3581b72e44549f0",
+  "pre90s/d_blktiger.cpp": "2c2aef881e6ecbe75ce9b506eedebb02d852ff1e77f40ef29d1341a2969bbc64",
+  "pre90s/d_commando.cpp": "722b00e8d25fcad135baf72707adbd441e80a7d173feb3c17177e4ceefa978df",
+  "pre90s/d_exedexes.cpp": "82c45d849d57d761318e6e09b1431dafad14c029ba4b53bf1c2fad5a4af7e305",
+  "pre90s/d_exidy.cpp": "caa81f914e6edf0e1b7962d2c5c72561803aa93473725fc89392bd75127d9292",
+  "pre90s/d_firetrap.cpp": "a96fcf4b272e4451c315fc6bcc1f4493fafa905316cc485e0d7af9c8c9ba0ca5",
+  "pre90s/d_gng.cpp": "30658c575540fd875bd8c76dc3cf0185aeebcea10f98fcda2bf2d654fb43d8ad",
+  "pre90s/d_gunsmoke.cpp": "98f5026b577c9ccb5755cc29395b448f7e2e79a8a2ac53c4b9dd3983fd11c535",
+  "pre90s/d_lwings.cpp": "8321c96b10b414be56f7fe6d81c2ee1eca51c84dfc667968dffec33462a0cdf9",
+  "pre90s/d_matmania.cpp": "e6bd371e489ce7435f8b9097864c8caa660f90885b631f552adbbc87e8d3b45a",
+  "pre90s/d_megasys1.cpp": "ab6fbadc036bed4f13069398f5ee14ed2ae4450f627944729108022f797b3978",
+  "pre90s/d_mrdo.cpp": "e01a9c8c482c861c9b666da88b88de5426353befffa4d8a122492da85a443194",
+  "pre90s/d_mystston.cpp": "99de11086ffce361a173a403483dda41081c11af96ccef8aa99a977054d198cc",
+  "pre90s/d_pacman.cpp": "5ef9c8e9456a1006ac917d24261b73ef03cb29d9df650276b13cd856573412ad",
+  "pre90s/d_punchout.cpp": "ade1228c16bc000c745b8ec1d2ab5b2aacac966c7b453a2405e6db4064cd3aa6",
+  "pre90s/d_scregg.cpp": "d2f7389c02967191320035e690a7a168a3c157528f21457c8a7199c23f3fe48b",
+  "pre90s/d_seicross.cpp": "854ed63817835773bca2e84862454d3e4a236245a66967635435b57fe3b1ceeb",
+  "pre90s/d_sidearms.cpp": "a87e50c824238f6c39ac7991840a9c3f2ef25e09b65cdc58fd30611dd1f92911",
+  "pre90s/d_srumbler.cpp": "2b1b197e37e04bb7c2b9e4eb101da57d01a46180001a10a82a7e0ac324aa1ba3",
+  "pre90s/d_tigeroad.cpp": "5ce95b833a928a8f2e3bed74ea8b3615515418150b2b6a03c77b370d93c2b7c7",
+  "pre90s/d_williams.cpp": "8d802b5081308a3ebb83ef6ca747ed1c61cc1a65dfefb3b9043976469ae87549",
+  "pst90s/d_gaelco2.cpp": "6e5c88b33664a320a936468cb00398116a226085e47cff2a5fde0c9a45eed422",
+  "sega/d_segag80v.cpp": "d8f3597a090aea9ef323c5672202cae830f41099834ae78b62900b7d84178544",
+  "sega/d_sys1.cpp": "45652b77883b56423f93b0190e9d917e8fcae3abd4c01033c0da8564b0a9e250",
+  "taito/d_slapshot.cpp": "1987722dd0c66cf87d766d22de49cfc360a825cf11edce935da28e96abb7fc6b",
+  "taito/d_taitosj.cpp": "3ecbe87b3a0fcfc77cb06f21d8eeb30272038ee60d23a228e4e0ab9580681932",
+  "toaplan/d_toaplan1.cpp": "f5972dac0b43b9667de2bbdfb2452aa28df800f57d0d3d098a4678b54b693609"
+ },
+ "opcionais": {
+  "1941r1": [
+   "capcom/d_cps1.cpp",
+   [
+    "3004dcdf",
+    "3abc0700",
+    "41dc73b9",
+    "59c7ee3b",
+    "84f4b2fe",
+    "eb122de7",
+    "f1129744"
+   ]
+  ],
+  "1943": [
+   "pre90s/d_1943.cpp",
+   [
+    "cf4781bf"
+   ]
+  ],
+  "1943j": [
+   "pre90s/d_1943.cpp",
+   [
+    "cf4781bf"
+   ]
+  ],
+  "1943ja": [
+   "pre90s/d_1943.cpp",
+   [
+    "cf4781bf"
+   ]
+  ],
+  "1943jah": [
+   "pre90s/d_1943.cpp",
+   [
+    "cf4781bf"
+   ]
+  ],
+  "1943u": [
+   "pre90s/d_1943.cpp",
+   [
+    "cf4781bf"
+   ]
+  ],
+  "1943ua": [
+   "pre90s/d_1943.cpp",
+   [
+    "cf4781bf"
+   ]
+  ],
+  "64street": [
+   "pre90s/d_megasys1.cpp",
+   [
+    "c6f509ac"
+   ]
+  ],
+  "64streetj": [
+   "pre90s/d_megasys1.cpp",
+   [
+    "c6f509ac"
+   ]
+  ],
+  "64streetja": [
+   "pre90s/d_megasys1.cpp",
+   [
+    "c6f509ac"
+   ]
+  ],
+  "asterix": [
+   "konami/d_asterix.cpp",
+   [
+    "490085c8"
+   ]
+  ],
+  "asterixaad": [
+   "konami/d_asterix.cpp",
+   [
+    "bcca86a7"
+   ]
+  ],
+  "asterixeaa": [
+   "konami/d_asterix.cpp",
+   [
+    "30275de0"
+   ]
+  ],
+  "asterixeac": [
+   "konami/d_asterix.cpp",
+   [
+    "490085c8"
+   ]
+  ],
+  "asterixj": [
+   "konami/d_asterix.cpp",
+   [
+    "84229f2c"
+   ]
+  ],
+  "bang": [
+   "pst90s/d_gaelco2.cpp",
+   [
+    "e5868379"
+   ]
+  ],
+  "banga": [
+   "pst90s/d_gaelco2.cpp",
+   [
+    "e5868379"
+   ]
+  ],
+  "bangb": [
+   "pst90s/d_gaelco2.cpp",
+   [
+    "e5868379"
+   ]
+  ],
+  "bangj": [
+   "pst90s/d_gaelco2.cpp",
+   [
+    "e5868379"
+   ]
+  ],
+  "bangja": [
+   "pst90s/d_gaelco2.cpp",
+   [
+    "e5868379"
+   ]
+  ],
+  "bangjb": [
+   "pst90s/d_gaelco2.cpp",
+   [
+    "e5868379"
+   ]
+  ],
+  "bigstrik": [
+   "pre90s/d_megasys1.cpp",
+   [
+    "dbda258a"
+   ]
+  ],
+  "blaster": [
+   "pre90s/d_williams.cpp",
+   [
+    "83faf25e",
+    "e6631c23"
+   ]
+  ],
+  "blkdrgon": [
+   "pre90s/d_blktiger.cpp",
+   [
+    "27201c75",
+    "29b459e5",
+    "8b741e66",
+    "e5490b68"
+   ]
+  ],
+  "blktiger": [
+   "pre90s/d_blktiger.cpp",
+   [
+    "27201c75",
+    "29b459e5",
+    "8b741e66",
+    "e5490b68"
+   ]
+  ],
+  "blktigerb1": [
+   "pre90s/d_blktiger.cpp",
+   [
+    "27201c75",
+    "29b459e5",
+    "8b741e66",
+    "e5490b68"
+   ]
+  ],
+  "blktigerb2": [
+   "pre90s/d_blktiger.cpp",
+   [
+    "27201c75",
+    "29b459e5",
+    "8b741e66",
+    "e5490b68"
+   ]
+  ],
+  "boogwing": [
+   "dataeast/d_boogwing.cpp",
+   [
+    "add4d50b"
+   ]
+  ],
+  "boogwinga": [
+   "dataeast/d_boogwing.cpp",
+   [
+    "add4d50b"
+   ]
+  ],
+  "boogwingu": [
+   "dataeast/d_boogwing.cpp",
+   [
+    "add4d50b"
+   ]
+  ],
+  "captaven": [
+   "dataeast/d_deco32.cpp",
+   [
+    "6f26528c",
+    "c776a980",
+    "ebc2908e"
+   ]
+  ],
+  "captavena": [
+   "dataeast/d_deco32.cpp",
+   [
+    "6f26528c",
+    "c776a980",
+    "ebc2908e"
+   ]
+  ],
+  "captavene": [
+   "dataeast/d_deco32.cpp",
+   [
+    "6f26528c",
+    "c776a980",
+    "ebc2908e"
+   ]
+  ],
+  "captavenj": [
+   "dataeast/d_deco32.cpp",
+   [
+    "6f26528c",
+    "c776a980",
+    "ebc2908e"
+   ]
+  ],
+  "captcomm": [
+   "capcom/d_cps1.cpp",
+   [
+    "0fbd9270",
+    "3abc0700",
+    "41dc73b9",
+    "59c7ee3b",
+    "84f4b2fe",
+    "a399772d",
+    "cae8f0f9",
+    "e1c225c4",
+    "eb122de7",
+    "f1129744"
+   ]
+  ],
+  "choplift": [
+   "sega/d_sys1.cpp",
+   [
+    "2c9229b4",
+    "648350b8",
+    "943d91b0",
+    "dd223015"
+   ]
+  ],
+  "chopliftbl": [
+   "sega/d_sys1.cpp",
+   [
+    "2c9229b4",
+    "afa7425d",
+    "dd223015",
+    "e1628a8e"
+   ]
+  ],
+  "chopliftu": [
+   "sega/d_sys1.cpp",
+   [
+    "2c9229b4",
+    "648350b8",
+    "943d91b0",
+    "dd223015"
+   ]
+  ],
+  "commando": [
+   "pre90s/d_commando.cpp",
+   [
+    "0eaf5158",
+    "712ac508",
+    "b388c246"
+   ]
+  ],
+  "commandob": [
+   "pre90s/d_commando.cpp",
+   [
+    "0eaf5158",
+    "712ac508",
+    "b388c246"
+   ]
+  ],
+  "commandob3": [
+   "pre90s/d_commando.cpp",
+   [
+    "0eaf5158",
+    "712ac508",
+    "b388c246"
+   ]
+  ],
+  "commandoj": [
+   "pre90s/d_commando.cpp",
+   [
+    "0eaf5158",
+    "712ac508",
+    "b388c246"
+   ]
+  ],
+  "commandou": [
+   "pre90s/d_commando.cpp",
+   [
+    "0eaf5158",
+    "712ac508",
+    "b388c246"
+   ]
+  ],
+  "commandou2": [
+   "pre90s/d_commando.cpp",
+   [
+    "0eaf5158",
+    "712ac508",
+    "b388c246"
+   ]
+  ],
+  "crush2": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "dino": [
+   "capcom/d_cps1.cpp",
+   [
+    "27b7410d",
+    "31793da7",
+    "3abc0700",
+    "41dc73b9",
+    "4386879a",
+    "539fc7da",
+    "59c7ee3b",
+    "6619c494",
+    "a399772d",
+    "cd85a156",
+    "eb122de7",
+    "ef72e902"
+   ]
+  ],
+  "dinoj": [
+   "capcom/d_cps1.cpp",
+   [
+    "27b7410d",
+    "31793da7",
+    "3abc0700",
+    "41dc73b9",
+    "4386879a",
+    "539fc7da",
+    "59c7ee3b",
+    "6619c494",
+    "a399772d",
+    "cd85a156",
+    "eb122de7",
+    "ef72e902"
+   ]
+  ],
+  "dynwar": [
+   "capcom/d_cps1.cpp",
+   [
+    "41dc73b9",
+    "59c7ee3b",
+    "84f4b2fe",
+    "ad52b90c",
+    "ae4a7645",
+    "eb122de7",
+    "f1129744"
+   ]
+  ],
+  "eggs": [
+   "pre90s/d_scregg.cpp",
+   [
+    "7cc4824b"
+   ]
+  ],
+  "elevatora": [
+   "taito/d_taitosj.cpp",
+   [
+    "c3ec20d6"
+   ]
+  ],
+  "elevatorb": [
+   "taito/d_taitosj.cpp",
+   [
+    "c3ec20d6"
+   ]
+  ],
+  "exedexes": [
+   "pre90s/d_exedexes.cpp",
+   [
+    "0d968558",
+    "0eaf5158",
+    "1acee376",
+    "712ac508"
+   ]
+  ],
+  "eyes": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "ffightj2": [
+   "capcom/d_cps1.cpp",
+   [
+    "41dc73b9",
+    "59c7ee3b",
+    "6d86b45e",
+    "84f4b2fe",
+    "ad52b90c",
+    "eb122de7",
+    "f1129744"
+   ]
+  ],
+  "fireshrk": [
+   "toaplan/d_toaplan1.cpp",
+   [
+    "a1e17492",
+    "bc88cced"
+   ]
+  ],
+  "fireshrka": [
+   "toaplan/d_toaplan1.cpp",
+   [
+    "a1e17492",
+    "bc88cced"
+   ]
+  ],
+  "fireshrkd": [
+   "toaplan/d_toaplan1.cpp",
+   [
+    "a1e17492",
+    "bc88cced"
+   ]
+  ],
+  "firetrap": [
+   "pre90s/d_firetrap.cpp",
+   [
+    "6340a4d7",
+    "d67f3514"
+   ]
+  ],
+  "firetrapa": [
+   "pre90s/d_firetrap.cpp",
+   [
+    "6340a4d7",
+    "d67f3514"
+   ]
+  ],
+  "firetrapbl": [
+   "pre90s/d_firetrap.cpp",
+   [
+    "d67f3514"
+   ]
+  ],
+  "firetrapj": [
+   "pre90s/d_firetrap.cpp",
+   [
+    "d67f3514",
+    "e531a633"
+   ]
+  ],
+  "gauntlet": [
+   "atari/d_gauntlet.cpp",
+   [
+    "2964f76f",
+    "4d4fec6c",
+    "6c5ccf08"
+   ]
+  ],
+  "gauntlet2p": [
+   "atari/d_gauntlet.cpp",
+   [
+    "2964f76f",
+    "4d4fec6c",
+    "6c5ccf08"
+   ]
+  ],
+  "gauntlet2pg": [
+   "atari/d_gauntlet.cpp",
+   [
+    "2964f76f",
+    "4d4fec6c",
+    "6c5ccf08"
+   ]
+  ],
+  "geostorm": [
+   "irem/d_m92.cpp",
+   [
+    "09f57872",
+    "52ecf083",
+    "5730b25a",
+    "5e87fd01",
+    "92d477cf",
+    "fc718efe"
+   ]
+  ],
+  "gngb": [
+   "pre90s/d_gng.cpp",
+   [
+    "0eaf5158",
+    "4a1285a4",
+    "87f1b7e0"
+   ]
+  ],
+  "gngt": [
+   "pre90s/d_gng.cpp",
+   [
+    "0eaf5158",
+    "4a1285a4"
+   ]
+  ],
+  "gunforc2": [
+   "irem/d_m92.cpp",
+   [
+    "09f57872",
+    "52ecf083",
+    "5730b25a",
+    "5e87fd01",
+    "92d477cf",
+    "fc718efe"
+   ]
+  ],
+  "gunforce": [
+   "irem/d_m92.cpp",
+   [
+    "3bab14ee",
+    "5730b25a",
+    "5de0795b",
+    "92d477cf",
+    "fc718efe"
+   ]
+  ],
+  "gunforcej": [
+   "irem/d_m92.cpp",
+   [
+    "3bab14ee",
+    "5730b25a",
+    "5de0795b",
+    "92d477cf",
+    "fc718efe"
+   ]
+  ],
+  "gunforceu": [
+   "irem/d_m92.cpp",
+   [
+    "3bab14ee",
+    "5730b25a",
+    "5de0795b",
+    "92d477cf",
+    "fc718efe"
+   ]
+  ],
+  "gunsmoke": [
+   "pre90s/d_gunsmoke.cpp",
+   [
+    "0eaf5158",
+    "25c90c2a"
+   ]
+  ],
+  "gunsmokej": [
+   "pre90s/d_gunsmoke.cpp",
+   [
+    "0eaf5158",
+    "25c90c2a"
+   ]
+  ],
+  "gunsmokeu": [
+   "pre90s/d_gunsmoke.cpp",
+   [
+    "0eaf5158",
+    "25c90c2a"
+   ]
+  ],
+  "gunsmokeuc": [
+   "pre90s/d_gunsmoke.cpp",
+   [
+    "0eaf5158",
+    "25c90c2a"
+   ]
+  ],
+  "hangly": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "lethalth": [
+   "irem/d_m92.cpp",
+   [
+    "3f336904",
+    "5730b25a",
+    "92d477cf",
+    "9ec35216",
+    "fc718efe"
+   ]
+  ],
+  "lwingsj": [
+   "pre90s/d_lwings.cpp",
+   [
+    "d96bcc98"
+   ]
+  ],
+  "lwingsja": [
+   "pre90s/d_lwings.cpp",
+   [
+    "d96bcc98"
+   ]
+  ],
+  "makaimur": [
+   "pre90s/d_gng.cpp",
+   [
+    "0eaf5158",
+    "4a1285a4"
+   ]
+  ],
+  "maketrax": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "maniach": [
+   "pre90s/d_matmania.cpp",
+   [
+    "424547af",
+    "5f6fdf22",
+    "76640daa",
+    "bca7cae2"
+   ]
+  ],
+  "maniach2": [
+   "pre90s/d_matmania.cpp",
+   [
+    "424547af",
+    "5f6fdf22",
+    "76640daa",
+    "bca7cae2"
+   ]
+  ],
+  "marble5": [
+   "atari/d_atarisy1.cpp",
+   [
+    "7e84972a",
+    "92d6a0b4",
+    "ebf1e0ae"
+   ]
+  ],
+  "moomesa": [
+   "konami/d_moo.cpp",
+   [
+    "7bd904a8"
+   ]
+  ],
+  "moomesaaab": [
+   "konami/d_moo.cpp",
+   [
+    "7bd904a8"
+   ]
+  ],
+  "moomesauab": [
+   "konami/d_moo.cpp",
+   [
+    "a5cb137a"
+   ]
+  ],
+  "moomesauac": [
+   "konami/d_moo.cpp",
+   [
+    "a5cb137a"
+   ]
+  ],
+  "motorace": [
+   "irem/d_travrusa.cpp",
+   [
+    "2f98ddf0",
+    "adea1297"
+   ]
+  ],
+  "mpatrol": [
+   "irem/d_m52.cpp",
+   [
+    "cf1fd9d0"
+   ]
+  ],
+  "mrdot": [
+   "pre90s/d_mrdo.cpp",
+   [
+    "badf5876"
+   ]
+  ],
+  "mrdu": [
+   "pre90s/d_mrdo.cpp",
+   [
+    "badf5876"
+   ]
+  ],
+  "mspacmab": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "mspacmbe": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "mspacmbmc": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "mspacpls": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "myststonoi": [
+   "pre90s/d_mystston.cpp",
+   [
+    "2d4d034c",
+    "c57555d0"
+   ]
+  ],
+  "nbbat1v2": [
+   "irem/d_m92.cpp",
+   [
+    "3bab14ee",
+    "5730b25a",
+    "59d86225",
+    "92d477cf",
+    "fc718efe"
+   ]
+  ],
+  "nbbat1v4": [
+   "irem/d_m92.cpp",
+   [
+    "3bab14ee",
+    "5730b25a",
+    "59d86225",
+    "92d477cf",
+    "fc718efe"
+   ]
+  ],
+  "nbbat1v8": [
+   "irem/d_m92.cpp",
+   [
+    "3bab14ee",
+    "5730b25a",
+    "59d86225",
+    "92d477cf",
+    "fc718efe"
+   ]
+  ],
+  "nbbatman": [
+   "irem/d_m92.cpp",
+   [
+    "3bab14ee",
+    "5730b25a",
+    "59d86225",
+    "92d477cf",
+    "fc718efe"
+   ]
+  ],
+  "nbbatmano": [
+   "irem/d_m92.cpp",
+   [
+    "3bab14ee",
+    "5730b25a",
+    "59d86225",
+    "92d477cf",
+    "fc718efe"
+   ]
+  ],
+  "nbbatmanu": [
+   "irem/d_m92.cpp",
+   [
+    "3bab14ee",
+    "5730b25a",
+    "59d86225",
+    "92d477cf",
+    "fc718efe"
+   ]
+  ],
+  "nbbatmbh": [
+   "irem/d_m92.cpp",
+   [
+    "3bab14ee",
+    "5730b25a",
+    "59d86225",
+    "92d477cf",
+    "fc718efe"
+   ]
+  ],
+  "nbbatmx2": [
+   "irem/d_m92.cpp",
+   [
+    "3bab14ee",
+    "5730b25a",
+    "59d86225",
+    "92d477cf",
+    "fc718efe"
+   ]
+  ],
+  "newpuckx": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "nslasher": [
+   "dataeast/d_deco32.cpp",
+   [
+    "53692426",
+    "5e83eaf3"
+   ]
+  ],
+  "nslasherj": [
+   "dataeast/d_deco32.cpp",
+   [
+    "53692426",
+    "5e83eaf3"
+   ]
+  ],
+  "nslashers": [
+   "dataeast/d_deco32.cpp",
+   [
+    "53692426",
+    "5e83eaf3"
+   ]
+  ],
+  "nslasheru": [
+   "dataeast/d_deco32.cpp",
+   [
+    "109613c8",
+    "384d316c",
+    "53692426",
+    "5e83eaf3"
+   ]
+  ],
+  "opwolf3": [
+   "taito/d_slapshot.cpp",
+   [
+    "6965e38a",
+    "c52df77c",
+    "c9ce583a",
+    "f1bf65c3"
+   ]
+  ],
+  "opwolf3j": [
+   "taito/d_slapshot.cpp",
+   [
+    "6965e38a",
+    "c52df77c",
+    "c9ce583a",
+    "f1bf65c3"
+   ]
+  ],
+  "opwolf3u": [
+   "taito/d_slapshot.cpp",
+   [
+    "6965e38a",
+    "c52df77c",
+    "c9ce583a",
+    "f1bf65c3"
+   ]
+  ],
+  "pacman": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "pacmanfm": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "pacmanug": [
+   "pre90s/d_pacman.cpp",
+   [
+    "deadc015"
+   ]
+  ],
+  "pacmod": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "pengo": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "pengoja": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "pengojb": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "penta": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "piranhah": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "pitfight": [
+   "atari/d_atarig1.cpp",
+   [
+    "20839904",
+    "20dc296a",
+    "38b22b2c",
+    "45f0cb5f",
+    "535c4d2e",
+    "649d9c0d",
+    "68440ab1",
+    "6b3d2669",
+    "d16e8d6e"
+   ]
+  ],
+  "pitfight3": [
+   "atari/d_atarig1.cpp",
+   [
+    "20839904",
+    "20dc296a",
+    "38b22b2c",
+    "45f0cb5f",
+    "535c4d2e",
+    "649d9c0d",
+    "68440ab1",
+    "6b3d2669",
+    "d16e8d6e"
+   ]
+  ],
+  "puckman": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "puckmanb": [
+   "pre90s/d_pacman.cpp",
+   [
+    "77245b66"
+   ]
+  ],
+  "punchouta": [
+   "pre90s/d_punchout.cpp",
+   [
+    "1682dd30",
+    "846c6261",
+    "a3037155",
+    "c3d5d71f",
+    "ddac5f0e",
+    "fddaa777"
+   ]
+  ],
+  "punchoutah": [
+   "pre90s/d_punchout.cpp",
+   [
+    "1682dd30",
+    "846c6261",
+    "a3037155",
+    "c3d5d71f",
+    "ddac5f0e",
+    "fddaa777"
+   ]
+  ],
+  "punchoutj": [
+   "pre90s/d_punchout.cpp",
+   [
+    "1682dd30",
+    "846c6261",
+    "a3037155",
+    "c3d5d71f",
+    "ddac5f0e",
+    "fddaa777"
+   ]
+  ],
+  "ragtime": [
+   "dataeast/d_boogwing.cpp",
+   [
+    "add4d50b"
+   ]
+  ],
+  "ragtimea": [
+   "dataeast/d_boogwing.cpp",
+   [
+    "add4d50b"
+   ]
+  ],
+  "ropeman": [
+   "konami/d_rocnrope.cpp",
+   [
+    "82e98da9",
+    "a0e1b7a0",
+    "baebe804"
+   ]
+  ],
+  "rushcrsh": [
+   "pre90s/d_srumbler.cpp",
+   [
+    "1a89a7ff"
+   ]
+  ],
+  "samesame": [
+   "toaplan/d_toaplan1.cpp",
+   [
+    "a1e17492",
+    "bc88cced"
+   ]
+  ],
+  "samesame2": [
+   "toaplan/d_toaplan1.cpp",
+   [
+    "a1e17492",
+    "bc88cced"
+   ]
+  ],
+  "sectrzon": [
+   "pre90s/d_seicross.cpp",
+   [
+    "e1a6a86d"
+   ]
+  ],
+  "seicross": [
+   "pre90s/d_seicross.cpp",
+   [
+    "e1a6a86d"
+   ]
+  ],
+  "sfach": [
+   "capcom/d_cps1.cpp",
+   [
+    "f5a351da"
+   ]
+  ],
+  "sfzbch": [
+   "capcom/d_cps1.cpp",
+   [
+    "f5a351da"
+   ]
+  ],
+  "sfzch": [
+   "capcom/d_cps1.cpp",
+   [
+    "f5a351da"
+   ]
+  ],
+  "sidearms": [
+   "pre90s/d_sidearms.cpp",
+   [
+    "75af3553",
+    "a6e4d68f",
+    "c47c182a",
+    "c5817816"
+   ]
+  ],
+  "sidearmsj": [
+   "pre90s/d_sidearms.cpp",
+   [
+    "75af3553",
+    "a6e4d68f",
+    "c47c182a",
+    "c5817816"
+   ]
+  ],
+  "sidearmsu": [
+   "pre90s/d_sidearms.cpp",
+   [
+    "75af3553",
+    "a6e4d68f",
+    "c47c182a",
+    "c5817816"
+   ]
+  ],
+  "sidearmsur1": [
+   "pre90s/d_sidearms.cpp",
+   [
+    "75af3553",
+    "a6e4d68f",
+    "c47c182a",
+    "c5817816"
+   ]
+  ],
+  "spnchouta": [
+   "pre90s/d_punchout.cpp",
+   [
+    "4c7e3a67",
+    "71dc0d48",
+    "8b493c09",
+    "ec659313"
+   ]
+  ],
+  "srumbler": [
+   "pre90s/d_srumbler.cpp",
+   [
+    "1a89a7ff"
+   ]
+  ],
+  "srumbler2": [
+   "pre90s/d_srumbler.cpp",
+   [
+    "1a89a7ff"
+   ]
+  ],
+  "srumbler3": [
+   "pre90s/d_srumbler.cpp",
+   [
+    "1a89a7ff"
+   ]
+  ],
+  "stargate": [
+   "pre90s/d_williams.cpp",
+   [
+    "e6631c23",
+    "f921c5fe"
+   ]
+  ],
+  "startrek": [
+   "sega/d_segag80v.cpp",
+   [
+    "adcb81d0",
+    "c609b79e"
+   ]
+  ],
+  "thndblst": [
+   "irem/d_m92.cpp",
+   [
+    "5730b25a",
+    "67a4cc04",
+    "92d477cf",
+    "ebea28fe",
+    "fc718efe"
+   ]
+  ],
+  "tigeroad": [
+   "pre90s/d_tigeroad.cpp",
+   [
+    "ec80ae36"
+   ]
+  ],
+  "tigeroadu": [
+   "pre90s/d_tigeroad.cpp",
+   [
+    "ec80ae36"
+   ]
+  ],
+  "toramich": [
+   "pre90s/d_tigeroad.cpp",
+   [
+    "ec80ae36"
+   ]
+  ],
+  "travrusa": [
+   "irem/d_travrusa.cpp",
+   [
+    "2f98ddf0",
+    "adea1297"
+   ]
+  ],
+  "trojanb": [
+   "pre90s/d_lwings.cpp",
+   [
+    "5052fa9d",
+    "d96bcc98"
+   ]
+  ],
+  "trojanj": [
+   "pre90s/d_lwings.cpp",
+   [
+    "5052fa9d",
+    "d96bcc98"
+   ]
+  ],
+  "trojanjo": [
+   "pre90s/d_lwings.cpp",
+   [
+    "5052fa9d",
+    "d96bcc98"
+   ]
+  ],
+  "trojanlt": [
+   "pre90s/d_lwings.cpp",
+   [
+    "5052fa9d",
+    "d96bcc98"
+   ]
+  ],
+  "trojanr": [
+   "pre90s/d_lwings.cpp",
+   [
+    "5052fa9d",
+    "d96bcc98"
+   ]
+  ],
+  "varth": [
+   "capcom/d_cps1.cpp",
+   [
+    "3abc0700",
+    "41dc73b9",
+    "59c7ee3b",
+    "84f4b2fe",
+    "cc476650",
+    "eb122de7",
+    "f1129744"
+   ]
+  ],
+  "venture5a": [
+   "pre90s/d_exidy.cpp",
+   [
+    "43b35bb7",
+    "e26f9053",
+    "f76b4fcf"
+   ]
+  ],
+  "venture5b": [
+   "pre90s/d_exidy.cpp",
+   [
+    "e26f9053",
+    "f76b4fcf"
+   ]
+  ]
+ },
+ "origem": "https://github.com/libretro/FBNeo",
+ "regra": "Somente BRF_OPT exclusivo por nome, tamanho e CRC no driver fixado",
+ "revisao": "a251c76229f1637e433b93e29845039752771b6d",
+ "versao": 44
+}
