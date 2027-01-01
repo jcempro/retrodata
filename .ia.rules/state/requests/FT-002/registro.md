@@ -71,3 +71,7 @@ Chat do desenvolvedor · SHA-256 08d7bf23881e3bcf3ab601aa02ead26f2f801956045816e
 1. Integrar Scrapy, validar o ambiente privado, instalar e reparar requisitos sem alterar dependências do sistema.
 2. Conectar coleta e seleção de mercados ao fluxo de nomeação, deduplicação, hash e publicação reversível, preservando as referências e originais.
 3. Exercitar o caminho real e os controles negativos em Windows e Ubuntu WSL, distinguindo testes no Batocera.
+
+## [Adendo 15](adendo-15.md) · 2027-01-01
+
+Chat do desenvolvedor · SHA-256 d6751870614999d2231dcef7e3bf63a7cb81f963310b6f1982b4fb3fb38b440b. Refinamento do adendo 14. Preservar a seleção de mídia ativa e a estrutura do projeto. Conferir a instalação automática do scraper, as particularidades de exFAT e Linux e a reversão. Entregar guia para iniciantes. SSD dedicado ao Batocera. A consulta sobre o sistema de arquivos não solicita reparticionamento.
