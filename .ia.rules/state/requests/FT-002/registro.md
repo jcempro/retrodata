@@ -154,3 +154,11 @@ F15 em 1b66f88606. [Instalação pelo Windows](../../../../GUIA-HOMOLOGACAO.md).
 F16 em 9c5c8a58d6. [Acesso e configuração](../../../../GUIA-SCRAPER.md) e [manual](../../../../GUIA-FERRAMENTAS.md). API2 testada com XML e imagens sintéticos, incluindo cota, mercado, ID, hash, ausência de acesso, preferência por caixa 3D e recuo para 2D. Publicação via Scrapy em cópia isolada com duas referências, um arquivo e um controle. Sem credenciais de desenvolvedor no ambiente. Conferência real do provedor pendente.
 
 Paridade de 177 casos sem omissão. Windows Python 3.14.0 em 47.72 s e Ubuntu WSL2 Python 3.12.3 em 369.06 s. SHA-256 das entradas f0150c179cbac096e8be4503f05009ff441e87ed2b383cb2099deb48cf80e694. Relatórios locais testes-windows.json e testes-linux.json. Nenhum jogo, BIOS, credencial, catálogo ou log privado incluído no Git.
+
+## [Adendo 21](adendo-21.md) · 2027-01-01
+
+Chat do desenvolvedor · SHA-256 a818ae8f78b69b65d72ec279d0ee5dea5e92fdb01d02c845e9643e293a0f8733. FT-002. _RCF/ferramentas.md. Implementação da alternativa pública de caixas 3D autorizada.
+
+1. Conferir fontes públicas de caixas dos seis consoles e identidade por mercado, sistema e edição.
+2. Encaixar fontes gratuitas depois do ScreenScraper 3D e antes de capas planas, com validação de origem, limites, cache e importação única.
+3. Ensaiar correspondências, rejeições, falhas, preservação, repetição e reversão. Atualizar guias e conferir Windows e WSL.

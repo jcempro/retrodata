@@ -1,0 +1,1 @@
+Pesquise alternativas gratuitas para obter as caixas 3D sem necessidade de credenciais de desenvolvedor do ScreenScraper (que deve permanecer) e implemente como fallback automático, respeitando nossas regras de organização e deduplicação.
