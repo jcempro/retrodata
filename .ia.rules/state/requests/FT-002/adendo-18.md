@@ -1,0 +1,2 @@
+Amplie o script de homologação para testar automaticamente no próprio Batocera 44 todos os scripts e configurações, incluindo GPU, HDMI, áudio, controles, Wine, ext4 e emuladores, gerando relatório e corrigindo as falhas possíveis, gerando um arquivo de log centralizado que possa, posteriormente ser lido aqui no chatgpt do windows, por você mesmo para rastrear e corrigir eventuais erros.
+O log central, seria copiado/enviado a partir do share, já que usarei ext4 no batocera.

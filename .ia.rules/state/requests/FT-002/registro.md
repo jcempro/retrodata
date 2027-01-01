@@ -115,3 +115,11 @@ Chat do desenvolvedor · SHA-256 80ee30c8a88926bf0352277d2501724b6a9a9583211542e
 Suíte final de 144 casos idênticos, sem falha ou omissão nas duas execuções. Windows Python 3.14.0 em 35.87 s e Ubuntu 24.04 WSL2 Python 3.12.3 em 264.1 s. Assinatura SHA-256 das entradas monitoradas 20e949b6a6d4d10b544fe5ac3f1ffd2012327b3d950437d54fde528871db5e24. Incremento de 19 testes de entrega e três com 7-Zip real. Relatórios por caso em .retrodata-local/testes-windows.json e testes-linux.json.
 
 Também conferidos no WSL os nove hashes do perfil de BIOS, a simulação de N64, o conjunto CloneCD de PS1, um arquivo 7z de arcade e a abertura de 13 interfaces de linha de comando e do instalador. O diagnóstico do acervo continua sinalizando nomes de arcade para confronto com o DAT, assinaturas de contêineres CP2 e MVS, o arquivo 7z de PS1 e a suspensão de segurança. As ferramentas de destino recusaram corretamente a instalação de teste ausente no Ubuntu. O volume compartilhado do WSL usa 9p sobre exFAT. Não houve homologação funcional de ext4, GPU, TVs, núcleos, Wine, controles ou saves no Batocera físico.
+
+## [Adendo 18](adendo-18.md) · 2027-01-01
+
+Chat do desenvolvedor · SHA-256 7d17b38b0f52a50f287fdd76cad075362d8ab479c4d54ae3fc4f0b024a85e956. FT-002. _RCF/ferramentas.md. Autorização de implementação e correções compatíveis com preservação.
+
+1. Estender o pacote e a homologação no alvo para verificar instalação, hardware, armazenamento, configurações, scripts e emuladores. Reutilizar diagnóstico Windows, arcade e perfil de TV.
+2. Automatizar o diagnóstico, isolar falhas, reservar alterações e conferir os reparos. Manter um log central de suporte em SHARE para coleta pelo Windows.
+3. Exercitar pacote, simulações, falhas e reversão. Documentar comandos, coleta e limites do aceite físico.
