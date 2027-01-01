@@ -1,0 +1,1 @@
+Verifique potenciais de aprimoramento, recursos e fratures que facilitem, em especial mecanismo e gatilhos automático e automatizadores. Aplique.

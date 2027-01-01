@@ -13,7 +13,7 @@ aceite=Referências íntegras, testes por sistema, sem perda ou mudança de bin�
   1/5 Conferir DAT de referência, mapas Windows, controles órfãos, datas qualificadas e cópia CCD [concluído]
   2/5 Integrar comando do Windows ao frontend 44 e validar 22 encaminhadores em cópia [concluído]
   3/5 Implementar e testar o diagnóstico offline por jogo, com relatórios locais e modo sem escrita [concluído]
-  4/5 Regularizar os 504 casos restantes do adendo 12 após perfil de TV e arcade. Esclarecer bloqueio de segurança local de 81459, conjuntos de arcade, CRC e datas restantes [em andamento]
+  4/5 Automatizar a manutenção e os diagnósticos do adendo 13. Regularizar os 504 casos restantes do adendo 12 após perfil de TV e arcade. Esclarecer bloqueio de segurança local de 81459, conjuntos de arcade, CRC e datas restantes [em andamento]
   5/5 Confirmar DAT instalado e testar frontend, Wine, temas, CCD, saves e emuladores no Batocera 44 [pendente]
 decisoes=Scripts determinísticos. Wikidata e Steam opcionais. LocalWorker em leitura para ambiguidades. Preservar os originais e manter Atari fora dos commits. Sem merge antes da homologação.
 verificacoes=LocalWorker conferiu pacote, CSV e 994 fontes em leitura, Q8S 10/10 no adendo 12. 72 testes, 49 requisitos, 920 rotas padrão, 63 condicionais e 255 pendentes em 1.238 entradas de arcade em arcade-12.md, 22 pares .pc/EXE conferidos e uma suspensão. Evidências em .ia.rules/state/requests/FT-002/homologacao-44.md, windows-44.md e validacao-02.md. 188 controles em reserva e 26 datas pendentes.

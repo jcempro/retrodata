@@ -53,3 +53,11 @@ Chat do desenvolvedor · SHA-256 1f2b2f43bb20dfe38884dab741765025800a10271934b20
 3. Testar contra amostras reais, revisar com LocalWorker, verificar regressão, reproduzir o pacote e registrar o saldo.
 
 [Resultado do adendo 12 e conferência do LocalWorker](arcade-12.md).
+
+## [Adendo 13](adendo-13.md) · 2027-01-01
+
+Chat do desenvolvedor · SHA-256 5cdebf8d238bc51dc75a40a8f3c4f5a86f13a801374eeccc5224e9f52daefd0e. FT-002, item 3/3, tarefa 4/5. Base 8dfdf809d9. Aplicação autorizada sem custos.
+
+1. Compor os scripts existentes para observar alterações estáveis, verificar a fila de mídias e atualizar mapa e instalador de arcade sem duplicações.
+2. Registrar falhas de lançamento no dispositivo sem interromper a sessão. Preservar originais, funcionamento offline, escopo local e controle sobre a importação.
+3. Conferir repetição, falhas, concorrência e custo de execução em cópia isolada e no projeto. Entregar os comandos de operação e reversão.
