@@ -395,6 +395,8 @@ def completar(precisa, tem, fontes):
 
 def duplicata(p, hashes, listar7):
     """Um CP2 em 7z só referencia a cópia direta se for idêntico."""
+    from arcade import executavel7
+
     itens = listar7(p)
     exigir(
         len(itens) == 1
@@ -404,7 +406,7 @@ def duplicata(p, hashes, listar7):
     )
     proc = subprocess.run(
         [
-            r'C:/Program Files/7-Zip/7z.exe',
+            executavel7(),
             'x',
             '-so',
             '-spd',

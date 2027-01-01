@@ -5,7 +5,9 @@
 import argparse
 import hashlib
 import json
+import os
 import re
+import shutil
 import subprocess
 import sys
 import zipfile
@@ -86,10 +88,39 @@ def indexar(dat):
     return jogos, indice
 
 
+def executavel7():
+    """Localiza o 7-Zip nativo."""
+    if os.name == 'nt':
+        padrao = Path('C:/Program Files/7-Zip/7z.exe')
+        if padrao.is_file():
+            return str(padrao)
+        nomes = ('7z.exe', '7zz.exe')
+    else:
+        nomes = ('7zz', '7z', '7za')
+    for nome in nomes:
+        binario = shutil.which(nome)
+        if binario and Path(binario).is_absolute():
+            return binario
+    if sys.platform.startswith('linux'):
+        p = filho(RAIZ, '.retrodata-local/7zip-linux/7zz')
+        if p.is_file() and os.access(p, os.X_OK):
+            # Executável x64 do pacote oficial 26.07.
+            esperado = (
+                '8e9f57e616fb166609aef388eef3908f'
+                'd9e4c319d78506e3800db75e85fb7ceb'
+            )
+            exigir(
+                hashlib.sha256(p.read_bytes()).hexdigest()
+                == esperado,
+                '7-Zip privado divergente',
+            )
+            return str(p)
+    raise ValueError('Instale 7-Zip nativo e inclua no PATH')
+
+
 def sete(p, *opcoes):
     """Chama 7-Zip sem shell, prompt, curingas ou extração."""
-    exe = Path('C:/Program Files/7-Zip/7z.exe')
-    exigir(exe.is_file(), '7-Zip ausente')
+    exe = executavel7()
     proc = subprocess.run(
         [str(exe), *opcoes, '-sccUTF-8', '-spd', '--', str(p)],
         stdin=subprocess.DEVNULL,

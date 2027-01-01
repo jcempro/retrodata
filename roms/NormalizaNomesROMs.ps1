@@ -2298,7 +2298,8 @@ function Write-AtomicTextFile {
       throw "OP=WRITE_ATOMIC PATH=[$Path] CAUSE=TMP não criado"
     }
 
-    $tmpInfo = Get-Item -LiteralPath $tmp -ErrorAction Stop
+    # No Linux o ponto inicial torna o temporario oculto.
+    $tmpInfo = Get-Item -LiteralPath $tmp -Force -ErrorAction Stop
 
     # FIX-BUG: valida arquivo temporário estruturalmente
     if ($tmpInfo.Length -eq 0 -and $Content.Length -gt 0) {

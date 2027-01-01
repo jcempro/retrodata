@@ -8,7 +8,7 @@ import uuid
 import zlib
 from pathlib import Path
 
-from arcade import listar7, sete
+from arcade import executavel7, listar7, sete
 from catalogo import Catalogo, exigir, filho
 from midias import digest
 
@@ -63,7 +63,7 @@ def preparar(raiz, origem, gravar=False):
     # Cada fluxo vai para um nome validado e aberto exclusivamente pelo script.
     for n, t, _ in itens:
         with filho(tmp,n).open('xb') as saida:
-            subprocess.run(['C:/Program Files/7-Zip/7z.exe','x','-so','-spd','--',str(origem),n],
+            subprocess.run([executavel7(),'x','-so','-spd','--',str(origem),n],
                            stdin=subprocess.DEVNULL,stdout=saida,timeout=180,check=True)
     hashes = conferir(tmp,itens)
     exigir(digest(origem)==antes and not destino.exists(), 'origem ou destino alterado')
