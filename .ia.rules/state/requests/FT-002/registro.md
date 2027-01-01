@@ -61,3 +61,13 @@ Chat do desenvolvedor · SHA-256 5cdebf8d238bc51dc75a40a8f3c4f5a86f13a801374eecc
 1. Compor os scripts existentes para observar alterações estáveis, verificar a fila de mídias e atualizar mapa e instalador de arcade sem duplicações.
 2. Registrar falhas de lançamento no dispositivo sem interromper a sessão. Preservar originais, funcionamento offline, escopo local e controle sobre a importação.
 3. Conferir repetição, falhas, concorrência e custo de execução em cópia isolada e no projeto. Entregar os comandos de operação e reversão.
+
+Adendo 13 implementado em a7dae5072b. 84 testes passaram. A primeira aplicação revalidou o mapa sem perda e publicou o pacote a46f4e9d067e67fa51bd5c8770132649b440997b553f1bc02d7d16985e3c12e3. A repetição indicou ausência de mudanças. [Operação](../../../../MANUTENCAO.md#monitor-local-e-gatilhos).
+
+## [Adendo 14](adendo-14.md) · 2027-01-01
+
+Chat do desenvolvedor · SHA-256 08d7bf23881e3bcf3ab601aa02ead26f2f801956045816e9fe371c6ee4022815. FT-002, continuação da automação. Scraper configurável, instalação automática e testes em Windows e Linux autorizados sem custos.
+
+1. Integrar Scrapy, validar o ambiente privado, instalar e reparar requisitos sem alterar dependências do sistema.
+2. Conectar coleta e seleção de mercados ao fluxo de nomeação, deduplicação, hash e publicação reversível, preservando as referências e originais.
+3. Exercitar o caminho real e os controles negativos em Windows e Ubuntu WSL, distinguindo testes no Batocera.

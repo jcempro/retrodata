@@ -3,6 +3,34 @@
 
 Use Python 3.12 ou posterior, Git e PowerShell 7 na raiz. Os testes usam a biblioteca padrão do Python e o executável `pwsh`. Feche o EmulationStation, scrapers e sincronizadores antes de aplicar alterações. Mantenha uma cópia externa do acervo. As reservas locais permitem desfazer trocas, mas compartilham o volume de origem.
 
+## Monitor local e gatilhos
+
+No Windows, abra [Monitorar.cmd](scripts/Monitorar.cmd) com Python disponível no PATH. Deixe a janela aberta enquanto copia ou organiza os arquivos. Use Ctrl+C para encerrar. O monitor fica em primeiro plano e não cria tarefas agendadas. A execução normal é offline. Prepare os catálogos conforme [Arcade por conteúdo](#arcade-por-conteúdo) se o cache estiver ausente.
+
+| Objetivo | Comando na raiz |
+| --- | --- |
+| Consultar o plano sem gravar | `python -B -X utf8 scripts/automatizar.py` |
+| Processar uma vez | `python -B -X utf8 scripts/automatizar.py --aplicar` |
+| Observar a cada 90 segundos | `python -B -X utf8 scripts/automatizar.py --observar --aplicar` |
+| Revalidar mesmo com tamanho e data iguais | `python -B -X utf8 scripts/automatizar.py --aplicar --forcar` |
+
+Na primeira execução com aplicação, o monitor recompõe as rotas. As próximas leem metadados de ZIP, 7z, MVS, CP2 e CHD na raiz de `roms/fbneo`, das BIOS consultadas e das referências. Também comparam o conteúdo dos scripts, do catálogo, das configurações e das saídas. Mudanças de data ou tamanho disparam a auditoria, que confere os bytes reais. Uma troca que conserva os dois atributos em arquivos grandes requer `--forcar`. Mudou o código Python do monitor durante a execução? Reinicie a janela.
+
+Antes de publicar, o monitor aguarda cinco segundos de estabilidade, revalida as entradas e recusa a perda de opções ou receitas. Uma trava do sistema operacional impede dois ciclos de gravação simultâneos. Erros de gravação capturados acionam a reversão das trocas já concluídas, sem sobrescrever edição concorrente. Depois de interrupção brusca, confira o plano e use `--forcar`. Em falha, a observação espaça as tentativas até 15 minutos com os parâmetros padrão. Ajuste `--intervalo` e `--estabilizar` em segundos. O mínimo é 15 e 1, respectivamente.
+
+| Evento | Ação |
+| --- | --- |
+| Alteração do acervo de arcade, da ponte ou das referências | Revalidar, montar e conferir as rotas, atualizar o mapa, o relatório e o instalador |
+| Alteração exclusiva do perfil de TV, da sobreposição ou do pacote | Recriar o instalador sem remontar os jogos |
+| Recebimento em `.retrodata-local/entrada/<sistema>/media/` | Comparar conteúdo no sistema, simular o manifesto quando presente e salvar `.retrodata-local/triagem-<sistema>.json` |
+| Queda para o comando nativo, falha ao iniciar ou saída diferente de zero no Batocera | Registrar ocorrência em `/userdata/system/.retrodata-arcade.json` |
+
+A triagem não importa imagens nem modifica catálogos. Para efetivar um lote, siga a [integração por manifesto](#integração-por-manifesto-de-scraper). A lista de sistemas vem das pastas com `gamelist.xml`. Uma nova execução avulsa repete a triagem da entrada disponível. Com a janela aberta, o monitor memoriza os lotes conferidos e reage a mudanças na entrada, no manifesto ou no XML. Para reavaliar depois de mudar apenas imagens de destino, repita a execução avulsa.
+
+Saída 0 indica ciclo concluído, 3 indica atualização de arcade prevista na simulação e 1 indica falha. A cobertura atual está em `.retrodata-local/rotas-44.json`. A contagem de jogos validados é independente do sucesso da atualização. O CSV das 504 entradas é um retrato com população fixa.
+
+O instalador atualizado fica em `.retrodata-local/retrodata44.pyz`. Para ativar a ponte no aparelho, siga [Instalação e reversão](#instalação-e-reversão). O histórico guarda até 128 ocorrências distintas por nome, núcleo, retorno e avisos. É possível ter retorno zero com rota nativa. Isso só informa a saída do processo. A simulação com `--verificar` não alimenta o histórico. Uma falha ao gravar o diagnóstico não dispara nova partida.
+
 ## Rotina offline
 
 ```powershell

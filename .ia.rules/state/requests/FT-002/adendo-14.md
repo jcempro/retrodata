@@ -1,0 +1,5 @@
+Verifique possibilidade de instalar biblioteca opensource mantida e bem avaliada, para fazer scealer automático, e que consiga seguir as diretrizes de nomeação, e mercados, hash, e dedicação,.mesmo que mediante gatilhos, para os nossos Scripts permitindo que os Scripts .py nossos, que organizam, cria hash, e tudo mais, seja acionados. A biblioteca opensource não precisa implementar o que fazemos, mas permiti hooks por exemplo, neste caso, adapta oi crie interface para os nossos Scripts. Faça testes exqutirvos no nosso windows tentando detectar erros, inclusive aqueles que podem ocorrer no barocera/Linux. O scrapper deve permitir configuração, e permitir que haja alteração do nome, conforme emregras do nosso script, bem como o ajuste automático dos mercados e assetsz seguindo os critérios do nosso script, oi seja, idealmente, teria que haver hooks.
+
+A biblioteca deve auromatica ser instalada, caso inexistente, e instalar dependências de forma automática, ou seja,toda as etapas desde detectar o ambiente, ausência até o funcionamento completo, deve ser automático 
+
+Scealer = scraper
