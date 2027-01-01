@@ -835,13 +835,13 @@
         "system/configs/emulationstation/retrodata_arcade.py",
         "tests/test_conversao.py"
       ],
-      "commit": "",
+      "commit": "e2d402728e99d589a9c14b942e29e6cac37943e7",
       "ft": "FT-002",
       "id": "86f55341ddf6ec472ca23bc0",
       "line": 121,
       "rcf": "_RCF/sistemas.md",
       "sentenceSha256": "f2edabcecff3610e332632c48b4efe4a6521c786e180a071e403e16a432c1f70",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
