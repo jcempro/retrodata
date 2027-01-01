@@ -510,13 +510,13 @@
         "system/configs/emulationstation/homologar_44.py",
         "tests/test_diagnostico.py"
       ],
-      "commit": "",
+      "commit": "c7b6b857d10bf50feb8f79a7cd69bf104051bd61",
       "ft": "FT-002",
       "id": "b4c40fa9dd7fd54ba631fbbd",
       "line": 53,
       "rcf": "_RCF/ferramentas.md",
       "sentenceSha256": "ec9f51aa48087b042b489ad9f35dc3ba5930caceab2a0d3008276c0ee2f3ccca",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
