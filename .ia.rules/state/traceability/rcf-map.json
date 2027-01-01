@@ -521,6 +521,21 @@
     },
     {
       "artifacts": [
+        "scripts/alvo_44.py",
+        "scripts/implantar.py",
+        "tests/test_implantar.py"
+      ],
+      "commit": "",
+      "ft": "FT-002",
+      "id": "b180d220ce211d7a056bab57",
+      "line": 57,
+      "rcf": "_RCF/ferramentas.md",
+      "sentenceSha256": "e8f7f96bd5a27f34119ac681a9ed5e1baa695797548f271b220f746b43b812d8",
+      "state": "pending",
+      "syncCommit": ""
+    },
+    {
+      "artifacts": [
         "system/batocera.conf"
       ],
       "commit": "",

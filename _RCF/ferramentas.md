@@ -51,3 +51,7 @@ A descrição do fluxo identifica o código observado. Os requisitos numerados d
 ## Homologação central · FT-002, adendo 18
 
 **F14.** A homologação no Batocera 44 DEVE agregar hardware, montagem e gravação, scripts e configurações do alvo, catálogos, BIOS, emuladores e diagnósticos Windows e arcade. Separar evidência automática, falha e teste físico pendente. Publicar de forma atômica log central limitado, sem credenciais ou saída bruta privada, em SHARE, legível pelo Windows. Automação recorrente NÃO DEVE iniciar jogos ou alterar preferências. Correção explícita DEVE exigir alvo válido, restringir mudanças a arquivos conhecidos, preservar originais, admitir reversão e verificar o efeito. [051bd61]
+
+## Instalação pelo Windows · FT-002, adendo 19
+
+**F15.** A distribuição pelo Windows DEVE autenticar o destino por SSH, conferir o Batocera 44 antes de instalar, usar SHARE com alternativa por SSH e verificar a integridade antes da execução. DEVE preservar originais, proteger atualizações concorrentes, reverter falha de instalação, confirmar a habilitação do serviço e recolher somente diagnóstico completo novo do pacote verificado. A repetição NÃO DEVE duplicar arquivos idênticos, expor credenciais ou alterar preferências de jogo. [PENDENTE-CODIGO]
