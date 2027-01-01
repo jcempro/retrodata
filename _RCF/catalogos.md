@@ -29,4 +29,4 @@ O perfil de escrita abaixo restringe o conjunto aceito por [EmulationStation](ht
 
 ## Coleções · FT-002, adendo 16
 
-**C10.** A classificação DEVE cobrir os jogos dos catálogos por gênero, reunir os sinônimos de Beat 'em up e permitir associações independentes a Coop e Versus com quantidades suportadas por modo e edição. A contagem isolada NÃO DEVE provar cooperação ou disputa. Separar alternância e simultaneidade, registrar fontes, divergências e lacunas. Coleções personalizadas DEVEM referenciar caminhos exatos, sem duplicar ROMs ou entradas, preservar escolhas manuais, admitir simulação, reversão e repetição estável. [PENDENTE-CODIGO]
+**C10.** A classificação DEVE cobrir os jogos dos catálogos por gênero, reunir os sinônimos de Beat 'em up e permitir associações independentes a Coop e Versus com quantidades suportadas por modo e edição. A contagem isolada NÃO DEVE provar cooperação ou disputa. Separar alternância e simultaneidade, registrar fontes, divergências e lacunas. Coleções personalizadas DEVEM referenciar caminhos exatos, sem duplicar ROMs ou entradas, preservar escolhas manuais, admitir simulação, reversão e repetição estável. [0d8dc46]

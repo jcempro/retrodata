@@ -194,13 +194,13 @@
         "scripts/colecoes.py",
         "tests/test_colecoes.py"
       ],
-      "commit": "",
+      "commit": "53e93f453a62352c44970ff53154bfcfa0d8dc46",
       "ft": "FT-002",
       "id": "4687bf2453f7c137109bcc03",
       "line": 32,
       "rcf": "_RCF/catalogos.md",
       "sentenceSha256": "c713d004882edcce282cf43acd1268a4113820df6bf7f4f6bc0fb6d9e39c795f",
-      "state": "pending",
+      "state": "synchronized",
       "syncCommit": ""
     },
     {
