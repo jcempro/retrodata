@@ -27,6 +27,10 @@ O resultado depende dos sistemas disponíveis. A presença do XML em um clone n�
 - Em `bios/`, compare o requisito do núcleo com a verificação de BIOS da instalação. Em `music/`, confira o conteúdo destinado ao menu.
 - Em `roms/`, [bindBRs.ps1](roms/bindBRs.ps1) refaz o índice de nomes BR. Use `-VerifyOnly` para conferir. [NormalizaNomesROMs.ps1](roms/NormalizaNomesROMs.ps1) simula por padrão. Reserve `-Fix` para uma cópia de teste com seleção explícita.
 
+## Capas dos jogos
+
+No Windows, abra [Scraper.cmd](scripts/Scraper.cmd) e escolha **1** para simular. O programa prepara as dependências e mostra o que encontrou sem alterar a biblioteca. O [guia passo a passo](GUIA-SCRAPER.md) explica como aplicar, desfazer e transferir o resultado para o Batocera.
+
 ## Monitor de manutenção
 
 Abra [Monitorar.cmd](scripts/Monitorar.cmd) para acompanhar o arcade e conferir a entrada de mídias enquanto trabalha. A janela mostra quando o instalador foi atualizado. Use Ctrl+C para parar. Veja [gatilhos, simulação e diagnóstico](MANUTENCAO.md#monitor-local-e-gatilhos).

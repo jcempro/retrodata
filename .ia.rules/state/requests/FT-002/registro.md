@@ -75,3 +75,11 @@ Chat do desenvolvedor · SHA-256 08d7bf23881e3bcf3ab601aa02ead26f2f801956045816e
 ## [Adendo 15](adendo-15.md) · 2027-01-01
 
 Chat do desenvolvedor · SHA-256 d6751870614999d2231dcef7e3bf63a7cb81f963310b6f1982b4fb3fb38b440b. Refinamento do adendo 14. Preservar a seleção de mídia ativa e a estrutura do projeto. Conferir a instalação automática do scraper, as particularidades de exFAT e Linux e a reversão. Entregar guia para iniciantes. SSD dedicado ao Batocera. A consulta sobre o sistema de arquivos não solicita reparticionamento.
+
+### Entrega dos adendos 13 a 15
+
+Em dev, a7dae5072b introduziu o monitor de arcade, a triagem de mídias e o diagnóstico de sessão. O segundo ciclo após a publicação local preservou a entrega sem reprocessamento. 71a1fb1a26 integrou o Scrapy ao fluxo de entrada, com instalação privada, verificação, menu, observação, controle de identidade e recuperação. F12 e F13 vinculados em 8fb1bf511a e 8c61a15fb2. Uso em [GUIA-SCRAPER.md](../../../../GUIA-SCRAPER.md) e [MANUTENCAO.md](../../../../MANUTENCAO.md).
+
+- Passaram 106 testes no Windows e 34 específicos no Ubuntu WSL (22 do scraper e 12 do monitor). Instalação exercitada sem Python no PATH, por cache, em exFAT e no Linux com cópias em vez de links. Ensaios em áreas descartáveis nos dois ambientes usaram o catálogo N64 e imagens reais. Dez associações, dez arquivos únicos com controles, repetição e reversão integral. Normalizador de cartuchos testado em verificação no N64.
+- Simulação nos seis catálogos do acervo. 39 capas propostas (10 N64, 21 NES, 3 PSX e 5 PS2), 27 campos sem correspondência segura e três propostas de região SNES. Os relatórios locais por sistema registram a última rodada. Sem publicação de mídias nos originais ou renomeação das ROMs. Exemplos de configuração e caminhos da documentação conferidos.
+- Git preserva ROMs, BIOS e exclusões do Atari fora dos commits desta entrega. Sem reparticionar o SSD. A validação no Batocera 44 físico e as pendências anteriores da FT-002 continuam abertas. Os testes determinísticos desta entrega não usam nova inferência ou nova avaliação do job anterior.

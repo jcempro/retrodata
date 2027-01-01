@@ -1,7 +1,7 @@
 <!-- JeanCarloEM · https://github.com/jcempro/retrodata · MPL-2.0 https://www.mozilla.org/MPL/2.0/ · Uso e distribuição sob os termos da licença, sem garantia. Referência RCF.md. -->
 # Manutenção do acervo
 
-Use Python 3.12 ou posterior, Git e PowerShell 7 na raiz. Os testes usam a biblioteca padrão do Python e o executável `pwsh`. Feche o EmulationStation, scrapers e sincronizadores antes de aplicar alterações. Mantenha uma cópia externa do acervo. As reservas locais permitem desfazer trocas, mas compartilham o volume de origem.
+Para manutenção geral, use Python 3.12, Git e PowerShell 7 na raiz. Para o [scraper integrado](#scraper-integrado), use o lançador automático. Execute os testes de coleta no ambiente privado que ele prepara. Feche o EmulationStation, scrapers e sincronizadores antes de aplicar alterações. Mantenha uma cópia externa do acervo. As reservas locais permitem desfazer trocas, mas compartilham o volume de origem.
 
 ## Monitor local e gatilhos
 
@@ -192,6 +192,63 @@ O [saldo das 504 entradas](.ia.rules/state/requests/FT-002/arcade-12.md) usa o r
 - `python -B -X utf8 scripts/controles.py --detalhes` confronta controles avulsos com controles de nomes atuais e SHA-256 integral do jogo. `--aplicar` reserva os antigos comprovados e corrige nomes internos confirmados. Ambiguidades ou hashes divergentes ficam pendentes.
 - `python -B -X utf8 scripts/restaurar.py ID_DO_LOTE` verifica o plano e simula a reversão. `--aplicar` reabre o lote para desfazê-lo. O identificador é o nome hexadecimal da pasta de backup. Reverta primeiro os lotes mais recentes que afetaram os mesmos arquivos. Em caso de erro, verifique o marcador e os hashes antes de repetir. A restauração local não desfaz commits do Git.
 
+## Scraper integrado
+
+Comece pelo [guia com exemplos do menu](GUIA-SCRAPER.md). O [Scrapy](https://github.com/scrapy/scrapy) fornece o mecanismo de coleta. A [etapa de processamento de itens](https://docs.scrapy.org/en/latest/topics/item-pipeline.html) valida imagens e encaminha uma entrada temporária a `entrada.comparar` e `entrada.importar`. Os repositórios de imagens são os de [Libretro Thumbnails](https://github.com/libretro-thumbnails/libretro-thumbnails). Não há conta ou API paga.
+
+No Windows, execute da raiz do projeto. Cada linha é independente. A primeira valida o ambiente. A segunda simula um console. A terceira força nova consulta ao índice. A quarta inicia o modo de aplicação contínua.
+
+```powershell
+.\scripts\Scraper.cmd --preparar
+.\scripts\Scraper.cmd --sistema n64
+.\scripts\Scraper.cmd --sistema n64 --atualizar
+.\scripts\Scraper.cmd --sistema n64 --observar --aplicar
+```
+
+O lançador procura Python de 3.11 a 3.14. No Windows x64, se necessário, prepara Python portátil via uv com verificação do pacote. No Linux de manutenção, use `python3 -I -B -X utf8 scripts/scraper.py --sistema n64` com Python nessa faixa e o módulo venv. Cada plataforma usa seu próprio ambiente na pasta privada. O instalador confere importações e dependências, tenta o cache de pacotes e recorre ao PyPI. A primeira instalação precisa de internet. O mini PC pode apenas receber o resultado.
+
+### Configuração e identidade
+
+Em [config/scraper.json](config/scraper.json), conserve `versao` igual a 1. Listas de opções precisam de ao menos um valor, sem repetição.
+
+| Opção | Efeito |
+|---|---|
+| `sistemas` | Ordena o menu e limita os consoles. São aceitos n64, nes, snes, megadrive, psx e ps2. |
+| `mercados` | Prioridade entre regiões declaradas da edição. Ordem inicial br, pt, us, eu, jp, au, wor. |
+| `campos` | `thumbnail` busca a capa em Named_Boxarts e `image` busca a captura em Named_Snaps. Para arquivos novos, mantenha as pastas correspondentes `media/image` e `media/screenshots`. |
+| `limite` | De 1 a 500 imagens de origem distintas por sistema por rodada. Padrão 30. |
+| `dias_cache` | De 0 a 90 dias de validade do índice. Padrão 7. A opção `--atualizar` renova o índice e preserva os campos preenchidos. |
+| `intervalo` | De 60 a 86400 segundos entre verificações de catálogo e configuração. Padrão 180. |
+| `ajustes` | Lista opcional de exceções verificadas, inicialmente vazia. Uma entrada por sistema e caminho. |
+
+Para corrigir um jogo, copie o atributo `id` como texto e o conteúdo exato de `path` do mesmo registro do XML. Obtenha o SHA-256 do arquivo físico indicado, inclusive se for um arquivo compactado. No PowerShell da raiz, substitua o caminho fictício antes de executar.
+
+```powershell
+(Get-FileHash -LiteralPath '.\roms\n64\Exemplo [123].7z' -Algorithm SHA256).Hash.ToLowerInvariant()
+```
+
+Modelo de um objeto para inserir entre os colchetes de `ajustes`. Substitua os quatro valores de identidade. Use só os campos opcionais necessários.
+
+```json
+{
+  "sistema": "n64",
+  "caminho": "./Exemplo [123].7z",
+  "id": "123",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "nome": "Exemplo corrigido [123]",
+  "regiao": "us",
+  "titulo_fonte": "Example"
+}
+```
+
+`nome` altera o nome exibido e deve preservar os identificadores entre colchetes e as marcações entre parênteses. `regiao` requer evidência da edição. `titulo_fonte` determina apenas o título consultado, sem a região final e sem extensão. Uma identidade divergente interrompe a publicação daquele sistema. Para SNES sem região nem ajuste explícito, o coletor pode reconhecer uma edição pelo [cabeçalho](https://snes.nesdev.org/wiki/ROM_header) após conferir a identidade e os dados do cartucho. Uma tradução BR ou PT não basta para definir a região.
+
+A publicação por sistema protege os campos já ocupados. Compara os bytes por SHA-256 entre subpastas do sistema, prioriza as mídias em uso e mantém uma só cópia nova por conteúdo. O nome novo deriva de `title` ou `name`, seguido por hífen e os 12 últimos dígitos hexadecimais do hash em maiúsculas. O arquivo lateral `.sha256` traz o valor completo. As reservas ficam na pasta privada. Os relatórios mais recentes são `.retrodata-local/scraper-<sistema>.txt` e `.json`.
+
+### Nomes físicos dos cartuchos
+
+Se precisar conferir nomes físicos, rode `.\scripts\Scraper.cmd --sistema n64 --organizar-cartuchos`. Esse comando chama o normalizador do projeto em modo de verificação. Ele exige PowerShell 7 e uma única seleção entre n64, nes, snes e megadrive. Depois de revisar e guardar uma cópia externa, acrescentar `--aplicar` permite a correção por `-Fix` após a etapa de mídias e a verificação. Essa operação é separada. A opção 4 do menu restaura somente o lote de mídias e catálogo. O observador não renomeia ROMs.
+
 ## Integração por manifesto de scraper
 
 Para imagens PNG ou JPEG, o scraper externo deposita os arquivos em `.retrodata-local/entrada/<sistema>/media/` e escreve `manifesto.json` ao lado da pasta `media`. Um exemplo fictício mostra a mesma entrada em dois papéis.
@@ -207,4 +264,4 @@ Para imagens PNG ou JPEG, o scraper externo deposita os arquivos em `.retrodata-
 }
 ```
 
-O chamador executa `python -B -X utf8 scripts/entrada.py --sistema nes --manifesto`, verifica o JSON e acrescenta `--aplicar` para efetivar. A pasta de destino deve existir. O script exige mapeamento de todas as mídias reconhecidas da entrada, recusa conflitos e mantém papéis existentes. O arquivo novo usa título e sufixo do hash. A segunda associação reutiliza a mesma imagem. O manifesto e as entradas continuam na área local. Não foi encontrado um processo de scraper versionado para instalar esse chamador automaticamente.
+O chamador executa `python -B -X utf8 scripts/entrada.py --sistema nes --manifesto`, verifica o JSON e acrescenta `--aplicar` para efetivar. A pasta de destino deve existir. O script exige mapeamento de todas as mídias reconhecidas da entrada, recusa conflitos e mantém papéis existentes. O arquivo novo usa título e sufixo do hash. A segunda associação reutiliza a mesma imagem. O manifesto e as entradas continuam na área local. O Scrapy integrado executa a comparação e a importação diretamente em uma área temporária exclusiva. Para outra ferramenta de coleta, configure a chamada acima no evento de conclusão dela.
